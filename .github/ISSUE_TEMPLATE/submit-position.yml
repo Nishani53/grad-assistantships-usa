@@ -1,0 +1,17 @@
+name: Submit a position
+description: Tell us about an MS/PhD position we are missing. The robot checks it on its next daily run.
+title: "New position: "
+labels: ["submission"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link to the posting
+      description: The web address (URL) of the official posting, lab page or PDF.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else? (optional)
