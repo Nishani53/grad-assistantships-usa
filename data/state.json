@@ -2538,12 +2538,11 @@
    "source": "Auburn Forestry, Wildlife & Environment",
    "kind": "page",
    "status": "published",
-   "checked": "2000-01-01",
-   "hash": "",
-   "fails": 1,
-   "reason": "The page lists multiple graduate assistantships, but older positions with past deadlines in 2025 were excluded, leaving the two urban forestry positions with rolling application instructions.",
-   "checked_by": "AI",
-   "last_error": "HTTPSConnectionPool(host='cfwe.auburn.edu', port=443): Read timed out. (read timeout=20)"
+   "checked": "2026-11-28",
+   "hash": "6cb251799712f17b",
+   "fails": 0,
+   "reason": "The page lists several graduate research assistantship openings within the College of Forestry, Wildlife and Environment at Auburn University, each meeting the criteria for inclusion despite some past",
+   "checked_by": "AI"
   },
   "https://jingzhang.wordpress.ncsu.edu/opportunities": {
    "url": "https://jingzhang.wordpress.ncsu.edu/opportunities/",
@@ -2603,11 +2602,15 @@
   },
   "https://jobleads.com/us/job/research-assistant-phd-student-in-forest-science-and-remote-sensing--minnesota--ea1d1cc5327b88fd97770c2206c789b21": {
    "url": "https://www.jobleads.com/us/job/research-assistant-phd-student-in-forest-science-and-remote-sensing--minnesota--ea1d1cc5327b88fd97770c2206c789b21",
-   "status": "error",
-   "fails": 1,
+   "title": "Research Assistant (PhD Student) in Forest Science and Remote Sensing | Minnesota | JobLeads.com",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-11-28",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "4cee89baa3c6ea85",
+   "fails": 0,
+   "reason": "The page describes a fully funded PhD graduate research assistantship in forest science and remote sensing at Michigan Technological University.",
+   "checked_by": "AI"
   },
   "https://applykite.com/positions/funded-phd-assistantship-in-urban-forestry-wood-resources-and-decision-support-91o5ktfzgl": {
    "url": "https://www.applykite.com/positions/funded-phd-assistantship-in-urban-forestry-wood-resources-and-decision-support-91o5ktfzgl",
@@ -2920,7 +2923,7 @@
   "https://applykite.com/positions/phd-graduate-assistantship-in-invasive-cattail-treatment-and-prairie-wetland-ecology-6tgqw6of2r": {
    "url": "https://www.applykite.com/positions/phd-graduate-assistantship-in-invasive-cattail-treatment-and-prairie-wetland-ecology-6tgqw6of2r",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3189,7 +3192,7 @@
    "status": "published",
    "checked": "2000-01-01",
    "hash": "",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page describes two funded graduate research assistantship positions at Marquette University with a valid upcoming deadline.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -3197,7 +3200,7 @@
   "https://owlindex.com/service-explorer/master-explorer/details/48dcc1ff-2857-473e-82b1-e1e98fd24460": {
    "url": "https://www.owlindex.com/service-explorer/master-explorer/details/48dcc1ff-2857-473e-82b1-e1e98fd24460",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3261,7 +3264,7 @@
   "https://slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand": {
    "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 404",
    "source": "Web search"
@@ -3605,7 +3608,7 @@
   "https://applykite.com/positions/fully-funded-phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-usm94fsr0t": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-usm94fsr0t",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3618,7 +3621,7 @@
    "status": "published",
    "checked": "2000-01-01",
    "hash": "",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page describes a specific funded Ph.D. assistantship in biological and agricultural engineering at the University of Arkansas starting in Spring 2027.",
    "checked_by": "AI",
    "last_error": "blocked by robots.txt"
@@ -3706,7 +3709,7 @@
   "https://applykite.com/positions/masters-student-opportunity-in-precision-agriculture-ai-and-remote-sensing-at-montana-state-university-mxi8ebzpp0": {
    "url": "https://www.applykite.com/positions/masters-student-opportunity-in-precision-agriculture-ai-and-remote-sensing-at-montana-state-university-mxi8ebzpp0",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3798,7 +3801,7 @@
   "https://careers.wildlife.org/job/phd-assistantship-bighorn-sheep-population-ecology-and-restoration/86099737": {
    "url": "https://careers.wildlife.org/job/phd-assistantship-bighorn-sheep-population-ecology-and-restoration/86099737",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "The Wildlife Society Career Center"
@@ -3873,10 +3876,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2000-01-01",
-   "hash": "",
+   "checked": "2026-11-28",
+   "hash": "cc10b8e85431a15b",
    "fails": 0,
-   "reason": "The page describes a funded PhD graduate research assistantship in plant breeding and genetics at Kansas State University with an open closing date.",
+   "reason": "The page describes a funded PhD graduate research assistantship at Kansas State University in plant breeding and genetics.",
    "checked_by": "AI"
   },
   "https://applykite.com/positions/phd-student-in-forest-soil-biogeochemistry-and-nitrogen-cycling-at-the-university-of-maine-wv0hjey69t": {
@@ -4173,10 +4176,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2000-01-01",
-   "hash": "",
+   "checked": "2026-11-28",
+   "hash": "a708d4fbc5ac0cc6",
    "fails": 0,
-   "reason": "The page lists two actively recruiting graduate student positions (PhD and MS) in the Dadmo X Lab at Oregon State University with funding and clear application instructions.",
+   "reason": "The page lists multiple open funded graduate positions in a university lab.",
    "checked_by": "AI"
   },
   "https://priorecologylab.com/join-the-lab.html": {
@@ -4199,9 +4202,10 @@
    "status": "published",
    "checked": "2000-01-01",
    "hash": "",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page is a job board listing multiple graduate research opportunities across various US universities matching the required criteria.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://coast.noaa.gov/fellowship/grad_opportunities.html": {
    "url": "https://coast.noaa.gov/fellowship/grad_opportunities.html",
@@ -4538,7 +4542,7 @@
   "https://plantscience.psu.edu/resolveuid/5f313d5b20b94a4d8595ab09a457d213": {
    "url": "https://plantscience.psu.edu/resolveuid/5f313d5b20b94a4d8595ab09a457d213",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 404",
    "source": "Penn State Plant Science"
@@ -5037,11 +5041,15 @@
   },
   "https://academicpositions.com/ad/university-of-cologne/2026/phd-position-in-biogeochemistrysoil-biology-fmx-soil-microbial-nutrient-stoichiometry-and-soil-atmosphere-exchange-in-river-floodplains-wiss2611-05-institute-of-geophysics-and-meteorology/255061": {
    "url": "https://academicpositions.com/ad/university-of-cologne/2026/phd-position-in-biogeochemistrysoil-biology-fmx-soil-microbial-nutrient-stoichiometry-and-soil-atmosphere-exchange-in-river-floodplains-wiss2611-05-institute-of-geophysics-and-meteorology/255061",
-   "status": "error",
-   "fails": 1,
+   "title": "PhD position in Biogeochemistry/Soil Biology (f/m/x) Soil microbial nutrient stoichiometry and soil-atmosphere exchange in river floodplains Wiss2611-05 | Institute of Geophysics and Meteorology - Aca",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
    "checked": "2026-11-28",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "39b95aff8611914a",
+   "fails": 0,
+   "reason": "The posting is for a PhD position outside the US and Canada (Germany), so it fails the geographic eligibility criteria.",
+   "checked_by": "AI"
   },
   "https://careernetwork.msu.edu/jobs/msu-department-of-plant-soil-and-microbial-sciences-undergraduate-research-assistant-wheat-breeding-3": {
    "url": "https://careernetwork.msu.edu/jobs/msu-department-of-plant-soil-and-microbial-sciences-undergraduate-research-assistant-wheat-breeding-3",
@@ -5106,7 +5114,7 @@
   "https://gcq360.com/universities/united-kingdom/university-of-glasgow/medical-genetics-genomics-msc-medsci": {
    "url": "https://gcq360.com/universities/united-kingdom/university-of-glasgow/medical-genetics-genomics-msc-medsci",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5126,7 +5134,7 @@
   "https://applykite.com/positions/three-phd-positions-in-molecular-ecology-insect-vectors-and-emergent-plant-diseases-at-edelab-universit-laval-xyykwr49qc": {
    "url": "https://www.applykite.com/positions/three-phd-positions-in-molecular-ecology-insect-vectors-and-emergent-plant-diseases-at-edelab-universit-laval-xyykwr49qc",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5202,7 +5210,7 @@
   "https://monster.com/job-openings/post-doctoral-associate-environmental-and-resource-economics-md--731da912-717c-4b69-871d-70be40a0040a": {
    "url": "https://www.monster.com/job-openings/post-doctoral-associate-environmental-and-resource-economics-md--731da912-717c-4b69-871d-70be40a0040a",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5270,7 +5278,7 @@
   "https://applykite.com/positions/msphd-graduate-research-opportunity-in-remote-sensing-gis-and-geoai-at-utah-state-university-jdpu1bf70k": {
    "url": "https://www.applykite.com/positions/msphd-graduate-research-opportunity-in-remote-sensing-gis-and-geoai-at-utah-state-university-jdpu1bf70k",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5374,7 +5382,7 @@
   "https://findajob.agu.org/job/8029257/phd-ms-student-positions": {
    "url": "https://findajob.agu.org/job/8029257/phd-ms-student-positions",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5442,7 +5450,7 @@
   "https://applykite.com/search/positions/master/canada/agriculture": {
    "url": "https://www.applykite.com/search/positions/master/canada/agriculture",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5450,7 +5458,7 @@
   "https://applykite.com/positions/msc-opportunities-in-sustainable-agriculture-plant-and-animal-breeding-and-crop-protection-in-germany-ohtqpgp9rg": {
    "url": "https://www.applykite.com/positions/msc-opportunities-in-sustainable-agriculture-plant-and-animal-breeding-and-crop-protection-in-germany-ohtqpgp9rg",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5469,11 +5477,15 @@
   },
   "https://uva.wd1.myworkdayjobs.com/en-US/UVAStudentJobs/job/Law---Policy-Student-Research-Assistant---Urban-Forest-Conservation---Afforestation--Graduate-Student-Wage-_R0088711": {
    "url": "https://uva.wd1.myworkdayjobs.com/en-US/UVAStudentJobs/job/Law---Policy-Student-Research-Assistant---Urban-Forest-Conservation---Afforestation--Graduate-Student-Wage-_R0088711",
-   "status": "error",
-   "fails": 1,
+   "title": "Law & Policy Student Research Assistant - Urban Forest ...",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
    "checked": "2026-11-28",
-   "last_error": "HTTP 429",
-   "source": "Web search"
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The provided web page text is empty and contains no position information.",
+   "checked_by": "AI"
   },
   "https://sites.evergreen.edu/mesweekly/postdoc-fec-assistantship-clemson-university-dept-of-forestry-and-environmental-conservation-clemson-sc": {
    "url": "https://sites.evergreen.edu/mesweekly/postdoc-fec-assistantship-clemson-university-dept-of-forestry-and-environmental-conservation-clemson-sc",
@@ -5482,6 +5494,498 @@
    "checked": "2026-11-28",
    "last_error": "HTTPSConnectionPool(host='sites.evergreen.edu', port=443): Max retries exceeded with url: /mesweekly/postdoc-fec-assista",
    "source": "Web search"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120022": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120022",
+   "title": "Fisheries Seasonal Technician- temporary, seasonal",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "4db0a3cf94099b10",
+   "fails": 0,
+   "reason": "The page describes a seasonal technician job rather than a specific graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120025": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120025",
+   "title": "Environmental Specialist/Engineer (II or III)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "2f0aa5f1f4cc99a1",
+   "fails": 0,
+   "reason": "This webpage advertises a full-time professional staff job (Environmental Specialist/Engineer) rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/graduate-student-services": {
+   "url": "https://cfwe.auburn.edu/graduate-student-services/",
+   "title": "Research & Graduate Programs",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "e3b279ef9ed6908d",
+   "fails": 0,
+   "reason": "The provided webpage is a general program, administrative, and directory page for Auburn University's College of Forestry, Wildlife and Environment and does not list any specific graduate student proj",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/undergraduate-student-services": {
+   "url": "https://cfwe.auburn.edu/undergraduate-student-services/",
+   "title": "Undergraduate Student Services",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "a0e0fc8c53fb0f47",
+   "fails": 0,
+   "reason": "The page is a general undergraduate student services and department information page for Auburn University and does not list any specific graduate student positions.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/graduate-study/graduate-degrees": {
+   "url": "https://cfwe.auburn.edu/graduate-study/graduate-degrees/",
+   "title": "Graduate Degrees",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "b2b1e987b9c53685",
+   "fails": 0,
+   "reason": "The page is a general program overview page describing graduate degree options in forestry, wildlife, and natural resources rather than an announcement for a specific open student position.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/online-graduate-programs": {
+   "url": "https://cfwe.auburn.edu/online-graduate-programs/",
+   "title": "Online Graduate Programs",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "1b31fa823261d12c",
+   "fails": 0,
+   "reason": "The page describes general online graduate degree programs and certificates rather than recruiting a student for a specific research project or assistantship.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/undergraduate-student-achievements": {
+   "url": "https://cfwe.auburn.edu/undergraduate-student-achievements/",
+   "title": "Undergraduate Student Achievements",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "ca5d86f13424ddae",
+   "fails": 0,
+   "reason": "The page is an undergraduate awards and achievements list rather than a graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/experiential-learning": {
+   "url": "https://cfwe.auburn.edu/experiential-learning/",
+   "title": "Experiential Learning",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "cba6a88c74a4ea64",
+   "fails": 0,
+   "reason": "The page is an experiential learning and general information hub for the School of Forestry and Wildlife Sciences at Auburn University and does not list any specific graduate student openings.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/undergraduate-research-opportunities": {
+   "url": "https://cfwe.auburn.edu/undergraduate-research-opportunities/",
+   "title": "Undergraduate Research Positions",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "2ed1d80347374d59",
+   "fails": 0,
+   "reason": "The webpage lists undergraduate research opportunities and internships rather than graduate student positions.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/research/current-research": {
+   "url": "https://cfwe.auburn.edu/research/current-research/",
+   "title": "Current Research",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "c923d24b6ca63e7c",
+   "fails": 0,
+   "reason": "The page is a general faculty research directory listing various projects rather than specific graduate student position openings.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/graduate-students": {
+   "url": "https://cfwe.auburn.edu/graduate-students/",
+   "title": "Graduate Student Directory",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "e8e82fbe0c357579",
+   "fails": 0,
+   "reason": "This page is a graduate student directory listing current students and their advisors rather than a recruitment posting for open positions.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/graduate-student-achievements": {
+   "url": "https://cfwe.auburn.edu/graduate-student-achievements/",
+   "title": "Graduate Student Achievements",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "b9e0c674a71f2b79",
+   "fails": 0,
+   "reason": "The page is an archive of past graduate student achievements, awards, and fellowships rather than an active recruitment posting for open positions.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/undergraduate-awards-and-scholarships": {
+   "url": "https://cfwe.auburn.edu/undergraduate-awards-and-scholarships/",
+   "title": "Undergraduate Student Awards and Scholarships",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "197a6e6d0ae76eb7",
+   "fails": 0,
+   "reason": "The page is an undergraduate scholarship and awards list rather than a graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/graduate-awards-and-fellowships": {
+   "url": "https://cfwe.auburn.edu/graduate-awards-and-fellowships/",
+   "title": "Graduate Student Awards and Fellowships",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "6050764b428d95c4",
+   "fails": 0,
+   "reason": "The page lists general graduate student awards, fellowships, and endowments at Auburn University rather than a specific open position.",
+   "checked_by": "AI"
+  },
+  "https://cfwe.auburn.edu/profile/georgios-arseniou": {
+   "url": "https://cfwe.auburn.edu/profile/georgios-arseniou/",
+   "title": "The Urban Forestry Lab",
+   "source": "Auburn Forestry, Wildlife & Environment",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "a64731b8bc719aa1",
+   "fails": 0,
+   "reason": "This page is a faculty profile and does not advertise a specific open graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://psu.edu/news/agricultural-sciences/story/ag-sciences-undergraduate-research-assistants-program-welcomes-eight": {
+   "url": "https://www.psu.edu/news/agricultural-sciences/story/ag-sciences-undergraduate-research-assistants-program-welcomes-eight",
+   "title": "Ag Sciences Undergraduate Research Assistants Program ...",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "1656c16fea069ff0",
+   "fails": 0,
+   "reason": "This page is a news article reporting on undergraduate research assistants and does not advertise a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://openopportunities.org/opportunities/phd-position-in-analyzing-polymer-degradation-by-soil-enzymes-at-university-of-vienna": {
+   "url": "https://openopportunities.org/opportunities/phd-position-in-analyzing-polymer-degradation-by-soil-enzymes-at-university-of-vienna",
+   "title": "PhD Position in Analyzing Polymer Degradation by Soil Enzymes at University of Vienna – Open Opportunities",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "072fa786bc23da2a",
+   "fails": 0,
+   "reason": "The position is located at the University of Vienna in Austria, which is outside the US and Canada, so it fails the geographic requirement.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/scholarships/phd-position-in-rhizosphere-processes-and-plant-soil-interactions-soil-science-biogeochemistry-agriculture-zixh0dzub8": {
+   "url": "https://www.applykite.com/scholarships/phd-position-in-rhizosphere-processes-and-plant-soil-interactions-soil-science-biogeochemistry-agriculture-zixh0dzub8",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-28",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://academics.com/jobs/phd-position-analyzing-polymer-degradation-by-soil-enzymes-universitaet-wien-wien-1112372": {
+   "url": "https://www.academics.com/jobs/phd-position-analyzing-polymer-degradation-by-soil-enzymes-universitaet-wien-wien-1112372",
+   "title": "PhD Position: Analyzing Polymer Degradation by Soil Enzymes - Universität Wien | academics.com",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "fd113f0f2fcc856f",
+   "fails": 0,
+   "reason": "The position is located at the University of Vienna in Austria, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/positions/phd-position-in-analyzing-polymer-degradation-by-soil-enzymes-and-environmental-analytical-chemistry-km8vmlqbcq": {
+   "url": "https://www.applykite.com/positions/phd-position-in-analyzing-polymer-degradation-by-soil-enzymes-and-environmental-analytical-chemistry-km8vmlqbcq",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-28",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/two-phd-positions-in-wheat-improvement-plant-breeding-genomics-and-crop-physiology-bnio3xhqw2": {
+   "url": "https://www.applykite.com/positions/two-phd-positions-in-wheat-improvement-plant-breeding-genomics-and-crop-physiology-bnio3xhqw2",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-28",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://higheredjobs.com/faculty/details.cfm?JobCode=179545086": {
+   "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179545086",
+   "title": "Post Doctoral Research Fellow (Leng) - HigherEdJobs",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The page is for a postdoctoral research fellow position, which is a staff or postdoc job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://careerplacement.org/?msessid=H3VaeYMLLMjk0fV": {
+   "url": "http://careerplacement.org?msessid=H3VaeYMLLMjk0fV",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-28",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/search/positions/phd/united-states/nutrition": {
+   "url": "https://www.applykite.com/search/positions/phd/united-states/nutrition",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-28",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://poultry.extension.org/tag/poultry-science": {
+   "url": "https://poultry.extension.org/tag/poultry-science",
+   "title": "Poultry Science – Small and backyard poultry",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "6adabf62d0922f28",
+   "fails": 0,
+   "reason": "The page is an informational article about poultry science programs and industry careers, not a graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://gradsmatch.com/programs/cornell-university/master-of-science-m-s-in-nutritional-sciences-33244": {
+   "url": "https://gradsmatch.com/programs/cornell-university/master-of-science-m-s-in-nutritional-sciences-33244",
+   "title": "Master of Science (M.S.) in Nutritional Sciences at Cornell University | GradsMatch",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "3ef2f67de35453ea",
+   "fails": 0,
+   "reason": "The page describes a general graduate program overview and admissions requirements rather than a specific open position or project recruiting a student.",
+   "checked_by": "AI"
+  },
+  "https://gradsmatch.com/programs/cornell-university/master-of-science-m-s-in-biostatistics-and-data-science-33223": {
+   "url": "https://gradsmatch.com/programs/cornell-university/master-of-science-m-s-in-biostatistics-and-data-science-33223",
+   "title": "Master of Science (M.S.) in Biostatistics and Data Science at Cornell University | GradsMatch",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "7892879295c6e168",
+   "fails": 0,
+   "reason": "The page is a general program description and admissions page for a Master of Science degree rather than a specific graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://educations.com/institutions/university-of-minnesota/cognitive-science-ms": {
+   "url": "https://www.educations.com/institutions/university-of-minnesota/cognitive-science-ms",
+   "title": "University of Minnesota Cognitive Science M.S.",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The page is a general graduate program description for a Cognitive Science M.S. rather than a specific project-based graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://sites.dartmouth.edu/satedlab/join-the-lab": {
+   "url": "https://sites.dartmouth.edu/satedlab/join-the-lab",
+   "title": "Join the Lab – SATED Lab",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "24ba20a7603b5137",
+   "fails": 0,
+   "reason": "The page describes graduate positions in mental health, machine learning, and clinical psychology which are classified as not related to agriculture or natural resources, but otherwise meet the criter",
+   "checked_by": "AI"
+  },
+  "https://srisriuniversity.edu.in/courses/msc-agricultural-economics": {
+   "url": "https://srisriuniversity.edu.in/courses/msc-agricultural-economics",
+   "title": "M.Sc. (Ag.) Agricultural Economics - Sri Sri University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "298fc294453ea7f3",
+   "fails": 0,
+   "reason": "This page is an academic program description for an M.Sc. in Agricultural Economics at Sri Sri University in India and does not recruit a specific graduate student for a project or assistantship in th",
+   "checked_by": "AI"
+  },
+  "https://flemingcollege.ca/school/environmental-and-natural-resource-sciences": {
+   "url": "https://flemingcollege.ca/school/environmental-and-natural-resource-sciences",
+   "title": "School of Environmental & Natural Resource Sciences : Fleming College",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "c2444453a5dee162",
+   "fails": 0,
+   "reason": "The page describes a college's general environmental and natural resource programs and certificates rather than recruiting a specific graduate student for an open research position.",
+   "checked_by": "AI"
+  },
+  "https://stanislaomaldonado.org/documents/cv/stanislao-maldonado-cv.pdf": {
+   "url": "https://www.stanislaomaldonado.org/documents/cv/stanislao-maldonado-cv.pdf",
+   "title": "Curriculum Vitae - Stanislao Maldonado",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "8cee9de784950e4f",
+   "fails": 0,
+   "reason": "The page is a personal academic curriculum vitae listing past employment, education, and publications, not an active graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://morgan.peopleadmin.com/postings/9046": {
+   "url": "https://morgan.peopleadmin.com/postings/9046",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-28",
+   "last_error": "blocked by robots.txt",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/fully-funded-phd-assistantship-in-plasma-technologies-for-environmental-and-agricultural-engineering-ry5zkqfkxa": {
+   "url": "https://www.applykite.com/positions/fully-funded-phd-assistantship-in-plasma-technologies-for-environmental-and-agricultural-engineering-ry5zkqfkxa",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-28",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://rcei.rutgers.edu/resources/job-funding-opportunities": {
+   "url": "https://rcei.rutgers.edu/resources/job-funding-opportunities",
+   "title": "Employment & Funding Opportunities - Rutgers Climate and Energy Institute (RCEI)",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "6c4d7bf60721cc5b",
+   "fails": 0,
+   "reason": "The page is a general list of graduate programs, funding notices, and conferences rather than a specific student recruitment posting for an individual project.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/positions/funded-msc-and-phd-positions-in-environmental-chemistry-and-biogeochemistry-at-trent-university-lf3bjz539y": {
+   "url": "https://www.applykite.com/positions/funded-msc-and-phd-positions-in-environmental-chemistry-and-biogeochemistry-at-trent-university-lf3bjz539y",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-28",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/phd-in-rangeland-and-livestock-monitoring-in-wyoming-j6btm78jto": {
+   "url": "https://www.applykite.com/positions/phd-in-rangeland-and-livestock-monitoring-in-wyoming-j6btm78jto",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-28",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://sites.gsu.edu/gkuperminc/current-graduate-students": {
+   "url": "https://sites.gsu.edu/gkuperminc/current-graduate-students",
+   "title": "Current Graduate Students | Social Ecology & Adolescent Development Lab",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "ba7cad067abe1655",
+   "fails": 0,
+   "reason": "The page only lists current graduate students in a lab and does not contain any open graduate positions.",
+   "checked_by": "AI"
+  },
+  "https://uni4edu.com/university/royal-agricultural-university/programs/sustainable-agriculture-and-food-security-msc": {
+   "url": "https://www.uni4edu.com/university/royal-agricultural-university/programs/sustainable-agriculture-and-food-security-msc",
+   "title": "Sustainable Agriculture and Food Security MSc - Royal Agricultural University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "a1ef13e1ecc02108",
+   "fails": 0,
+   "reason": "This page describes a master's degree program in the United Kingdom rather than an open graduate research position or assistantship in the United States or Canada.",
+   "checked_by": "AI"
+  },
+  "https://scribd.com/document/1068670053/Graduate-Student-Dep-of-Ag-and-Bio-Engineering": {
+   "url": "https://www.scribd.com/document/1068670053/Graduate-Student-Dep-of-Ag-and-Bio-Engineering",
+   "title": "Graduate Student - Dep. of Ag. and Bio. Engineering | PDF",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "7889467979ca3429",
+   "fails": 0,
+   "reason": "The page text indicates that the document content could not be loaded.",
+   "checked_by": "AI"
+  },
+  "https://cair.cals.cornell.edu/team-directory/category/Graduate+Student": {
+   "url": "https://www.cair.cals.cornell.edu/team-directory/category/Graduate+Student",
+   "title": "Graduate Student — Team — Cyber-Agricultural Intelligence and Robotics Laboratory",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "027aea3fec01fad2",
+   "fails": 0,
+   "reason": "The page is a team directory listing current graduate students and their research rather than advertising open positions for new students.",
+   "checked_by": "AI"
+  },
+  "https://terra.do/climate-jobs/job-board/2027-new-graduate-engineering-opportunities-for-previous-tc-energy-students-canada-8412813": {
+   "url": "https://www.terra.do/climate-jobs/job-board/2027-new-graduate-engineering-opportunities-for-previous-tc-energy-students-canada-8412813",
+   "title": "2027 New Graduate Engineering Opportunities for Previous TC Energy Students (Canada) at Tc Energy",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "524c96c041d6276f",
+   "fails": 0,
+   "reason": "The page describes an industry engineering job opportunity for previous company students rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://conservationopportunity.org/en/opp-ads/m-s-graduate-assistantship-urban-trees-community-greening-and-watershed-restoration": {
+   "url": "https://conservationopportunity.org/en/opp-ads/m-s-graduate-assistantship-urban-trees-community-greening-and-watershed-restoration",
+   "title": "M.S. Graduate Assistantship – Urban Trees, Community Greening, and Watershed Restoration – Conservation Opportunity",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-11-28",
+   "hash": "8a89599a380881e4",
+   "fails": 0,
+   "reason": "The page describes a funded M.S. graduate assistantship at a US university with clear relevance to natural resources and forestry.",
+   "checked_by": "AI"
+  },
+  "https://frames.gov/announcement/634101": {
+   "url": "https://www.frames.gov/announcement/634101",
+   "title": "Graduate Assistant in Wildfire Workforce Assessment | Fire Research and Management Exchange System",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-11-28",
+   "hash": "6bb0e113ff6a0e2f",
+   "fails": 0,
+   "reason": "The page describes a funded graduate assistantship position at the University of Hawaii at Manoa focusing on wildfire mitigation workforce assessment.",
+   "checked_by": "AI"
   }
  },
  "pending": [],

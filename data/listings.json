@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-11-28 00:09 EST",
- "count": 93,
+ "last_updated": "2026-11-28 13:21 EST",
+ "count": 95,
  "possibly_related": 0,
- "new_this_week": 93,
+ "new_this_week": 95,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -278,13 +278,15 @@
    "advisor": "Dr. Georgios Arseniou",
    "city": "Auburn",
    "state": "Alabama",
+   "country": "United States",
+   "category": "main",
    "degree": "MS",
    "field": "Forestry & Forest Ecology",
    "topics": [
     "urban forestry",
     "laser scanning",
-    "forest inventory",
-    "remote sensing"
+    "remote sensing",
+    "tree inventories"
    ],
    "funding_status": "Not stated",
    "funding": "",
@@ -292,8 +294,8 @@
    "deadline_note": "Apply as soon as possible",
    "start_term": "",
    "international": "Open to international applicants",
-   "how_to_apply": "Email a single PDF containing a resume, personal statement, transcripts, and three references to Dr. Georgios Arseniou.",
-   "summary": "The student will study novel techniques for developing accurate and efficient urban forest inventories in Alabama using terrestrial laser scanners. They will collect and analyze point clouds to inventory trees of different species and functional traits.",
+   "how_to_apply": "Email application materials combined as a single PDF to Dr. Georgios Arseniou.",
+   "summary": "The student will study novel techniques for developing accurate and efficient urban forest inventories using terrestrial laser scanners in Alabama. They will collect and analyze point clouds to inventory urban trees of various species and functional traits.",
    "url": "https://cfwe.auburn.edu/research-assistantships-and-positions/",
    "sources": [
     "Auburn Forestry, Wildlife & Environment"
@@ -311,8 +313,10 @@
    "advisor": "Dr. Georgios Arseniou",
    "city": "Auburn",
    "state": "Alabama",
+   "country": "United States",
+   "category": "main",
    "degree": "MS",
-   "field": "Forestry & Forest Ecology",
+   "field": "Agricultural & Resource Economics, Policy",
    "topics": [
     "urban forestry",
     "human dimensions",
@@ -325,8 +329,43 @@
    "deadline_note": "Apply as soon as possible",
    "start_term": "",
    "international": "Open to international applicants",
-   "how_to_apply": "Email a single PDF containing a resume, personal statement, transcripts, and three references to Dr. Georgios Arseniou.",
-   "summary": "The student will study sociological factors in urban forestry, focusing on challenges and barriers municipalities face in tree planting projects. Research will involve developing surveys and conducting interviews with community leaders in Alabama.",
+   "how_to_apply": "Email application materials combined as a single PDF to Dr. Georgios Arseniou.",
+   "summary": "The student will investigate sociological factors in urban forestry, focusing on challenges and barriers municipalities face in tree planting projects. Responsibilities include developing surveys and conducting interviews with community leaders across Alabama.",
+   "url": "https://cfwe.auburn.edu/research-assistantships-and-positions/",
+   "sources": [
+    "Auburn Forestry, Wildlife & Environment"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "8bc906d18ba3",
+   "title": "MS Research Assistantship - Longleaf Pine Stand Dynamics",
+   "university": "Auburn University",
+   "department": "College of Forestry, Wildlife, and Environment",
+   "advisor": "Dr. Ajay Sharma and Dr. Joshua Puhlick",
+   "city": "Auburn",
+   "state": "Alabama",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "longleaf pine",
+    "stand dynamics",
+    "silviculture",
+    "tree regeneration"
+   ],
+   "funding_status": "Funded",
+   "funding": "Annual stipend of $22,600, tuition support, and on-site housing during fieldwork for two years.",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2025",
+   "international": "Not stated",
+   "how_to_apply": "Submit personal statement, resume, transcripts, and contact information for three references to Dr. Ajay Sharma and Dr. Joshua Puhlick.",
+   "summary": "The student will conduct research to inform management during second entries into longleaf pine stands with selection cutting. Fieldwork involves measuring stand attributes influencing regeneration and coring trees to evaluate growth responses.",
    "url": "https://cfwe.auburn.edu/research-assistantships-and-positions/",
    "sources": [
     "Auburn Forestry, Wildlife & Environment"
@@ -783,22 +822,24 @@
    "advisor": "Dr. Aaron Kusmec",
    "city": "Manhattan",
    "state": "Kansas",
+   "country": "United States",
+   "category": "main",
    "degree": "PhD",
    "field": "Plant Science, Breeding & Genetics",
    "topics": [
+    "plant breeding",
     "deep learning",
     "genomic prediction",
-    "plant breeding",
     "genetics"
    ],
    "funding_status": "Funded",
-   "funding": "Annual Ph.D. stipend is $38,842 with in-state tuition status.",
+   "funding": "Annual Ph.D. stipend is $38,842. Graduate Research Assistants are considered Kansas residents for tuition purposes and are responsible for paying tuition and fees.",
    "deadline": "",
-   "deadline_note": "Screening begins immediately and will continue until position is filled",
+   "deadline_note": "Screening of applicants begins immediately and will continue until position is filled.",
    "start_term": "Summer 2027",
    "international": "Open to international applicants",
-   "how_to_apply": "Applicants should send a statement of educational and career objectives, resume, transcripts, TOEFL scores if applicable, and three references to Dr. Aaron Kusmec.",
-   "summary": "The successful candidate will conduct foundational research utilizing deep learning and genome simulators for genomic prediction of quantitative traits in plant and animal breeding programs. Additional collaborative opportunities are available with breeding programs for crops such as sorghum, wheat, soybean, and pearl millet.",
+   "how_to_apply": "Applicants should send a statement of educational and career objectives, resume, transcripts, TOEFL scores if international, and three references by email.",
+   "summary": "The candidate will conduct foundational research related to deep learning for genomic prediction of quantitative traits in plant and animal breeding programs. Projects will include the use of genome simulators, deep learning, statistics, and formal analysis.",
    "url": "https://www.agronomy.k-state.edu/academics/graduate-programs/future-graduate-students/documents/GRA_1002_Kusmec_PhD_Su27.pdf",
    "sources": [
     "Web search"
@@ -809,13 +850,15 @@
    "confidence": 1.0
   },
   {
-   "id": "e88e29fcf5cc",
-   "title": "PhD Student in Food Science and Technology",
+   "id": "2a0b25ca03a9",
+   "title": "PhD Student in Health and Wellness Consumer Products",
    "university": "Oregon State University",
    "department": "Food Science and Technology",
    "advisor": "Dr. Dadmohammadi",
    "city": "",
    "state": "Oregon",
+   "country": "United States",
+   "category": "main",
    "degree": "PhD",
    "field": "Food Science & Nutrition",
    "topics": [
@@ -824,13 +867,13 @@
     "Health and Wellness"
    ],
    "funding_status": "Funded",
-   "funding": "",
+   "funding": "All graduate and postdoctoral positions in the Dadmo X Lab are fully funded.",
    "deadline": "",
    "deadline_note": "",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "Email Dr. Dadmohammadi with your CV and a 2-page research statement detailing your objectives.",
-   "summary": "The Dadmo X Lab is seeking a PhD student to conduct funded doctoral research featuring interdisciplinary training and industry collaboration. The successful candidate will work on health and wellness consumer products within the Food Science and Technology program.",
+   "how_to_apply": "Email Dr. Dadmohammadi with your CV and a 2-page research statement.",
+   "summary": "The doctoral student will conduct funded research with interdisciplinary training and industry collaboration in the Dadmo X Lab. The project focuses on health and wellness consumer products within food science and technology.",
    "url": "https://agsci.oregonstate.edu/dadmox-lab/open-positions",
    "sources": [
     "Web search"
@@ -838,31 +881,33 @@
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-28",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.95
   },
   {
-   "id": "7b4ff26e620f",
-   "title": "MS Student in Food Science and Technology",
+   "id": "aa3eb58f9fbf",
+   "title": "MS Student in Dairy Innovation",
    "university": "Oregon State University",
    "department": "Food Science and Technology",
    "advisor": "Dr. Dadmohammadi",
    "city": "",
    "state": "Oregon",
+   "country": "United States",
+   "category": "main",
    "degree": "MS",
    "field": "Food Science & Nutrition",
    "topics": [
     "Dairy Innovation",
-    "Bioactives",
-    "Food Engineering"
+    "Precision Delivery",
+    "Bioactives"
    ],
    "funding_status": "Funded",
-   "funding": "",
+   "funding": "All graduate and postdoctoral positions in the Dadmo X Lab are fully funded.",
    "deadline": "",
    "deadline_note": "",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "Email Dr. Dadmohammadi with your CV and a 2-page research statement detailing your objectives.",
-   "summary": "The Dadmo X Lab is offering a funded Master's research position focusing on dairy innovation and the precision delivery of bioactives. The student will join the Food Science and Technology program to engage in hands-on product research.",
+   "how_to_apply": "Email Dr. Dadmohammadi with your CV and a 2-page research statement.",
+   "summary": "The master's student will conduct funded research on dairy innovation and precision delivery of bioactives. The position offers hands-on experience in food science, engineering, and nutrition.",
    "url": "https://agsci.oregonstate.edu/dadmox-lab/open-positions",
    "sources": [
     "Web search"
@@ -870,7 +915,7 @@
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-28",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.95
   },
   {
    "id": "20743663eaed",
@@ -1381,6 +1426,42 @@
    "how_to_apply": "Submit an application indicating pursuit of the MS in Food Science with approval of Dr. Prakash.",
    "summary": "Chapman University is seeking a graduate student to support research activities and product formulation in the Food Processing Laboratory. The selected student will assist with small-batch production trials, equipment operation, and data collection under the supervision of Dr. Prakash.",
    "url": "https://www.jobleads.com/us/job/graduate-research-assistant-food-processing-lab--orange--e42b52737672b29a8f88bc51edd8ebbc7",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "0d577fd1b543",
+   "title": "Research Assistant (PhD Student) in Forest Science and Remote Sensing",
+   "university": "Michigan Technological University",
+   "department": "College of Forest Resources and Environmental Science",
+   "advisor": "",
+   "city": "",
+   "state": "Michigan",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "forest science",
+    "remote sensing",
+    "invasive species",
+    "wetland ash forests",
+    "Sentinel-2"
+   ],
+   "funding_status": "Funded",
+   "funding": "3 academic years of assistantship including tuition",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Visit the department website for more information on the graduate application process.",
+   "summary": "The student will develop invasive species maps using Sentinel-2 imagery and field measurements to support wetland ash forest management. The research aims to improve early detection and management tools in lowland forests across northern Wisconsin, Michigan, and Minnesota.",
+   "url": "https://www.jobleads.com/us/job/research-assistant-phd-student-in-forest-science-and-remote-sensing--minnesota--ea1d1cc5327b88fd97770c2206c789b21",
    "sources": [
     "Web search"
    ],
@@ -2380,6 +2461,38 @@
    "confidence": 1.0
   },
   {
+   "id": "b0a0b02d4f35",
+   "title": "PhD student opportunity in Marine Biogeochemistry",
+   "university": "University of South Florida",
+   "department": "College of Marine Science",
+   "advisor": "Weiyi Tang",
+   "city": "St. Petersburg",
+   "state": "Florida",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "marine biogeochemistry"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "2026-12-15",
+   "deadline_note": "Apply by December 15",
+   "start_term": "Fall",
+   "international": "Not stated",
+   "how_to_apply": "Submit your application through the university admissions link.",
+   "summary": "Weiyi Tang's lab is recruiting a PhD student to study marine biogeochemistry. Applicants should submit their application by December 15 for Fall admission.",
+   "url": "https://www.us-ocb.org/student-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
    "id": "329a05debf1b",
    "title": "PhD Position in Adaptive Socio-Physical Infrastructure",
    "university": "University of Colorado Boulder",
@@ -2406,38 +2519,6 @@
    "how_to_apply": "Apply to the CEAE PhD program and email Raul Rincon with your CV and a short research note.",
    "summary": "This PhD project develops computational and analytical methods for how societies, infrastructure, and environmental stressors interact across scales. The student will work on risk, resilience, and reliability modeling for socio-physical infrastructure and natural hazards.",
    "url": "https://www.inested.com/pub/scholarship",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-11-28",
-   "last_checked": "2026-11-28",
-   "checked_by": "AI",
-   "confidence": 1.0
-  },
-  {
-   "id": "b0a0b02d4f35",
-   "title": "PhD student opportunity in Marine Biogeochemistry",
-   "university": "University of South Florida",
-   "department": "College of Marine Science",
-   "advisor": "Weiyi Tang",
-   "city": "St. Petersburg",
-   "state": "Florida",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [
-    "marine biogeochemistry"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "deadline": "2026-12-15",
-   "deadline_note": "Apply by December 15",
-   "start_term": "Fall",
-   "international": "Not stated",
-   "how_to_apply": "Submit your application through the university admissions link.",
-   "summary": "Weiyi Tang's lab is recruiting a PhD student to study marine biogeochemistry. Applicants should submit their application by December 15 for Fall admission.",
-   "url": "https://www.us-ocb.org/student-opportunities",
    "sources": [
     "Web search"
    ],
@@ -2770,6 +2851,34 @@
    "confidence": 1.0
   },
   {
+   "id": "6b35639865f9",
+   "title": "PhD Researcher in Marine and Environmental Sciences",
+   "university": "Northeastern University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Massachusetts",
+   "degree": "PhD",
+   "field": "Ecology & Conservation",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "2026-12-01",
+   "deadline_note": "Due 12/1/26",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Ries Lab at Northeastern University is seeking a PhD student to investigate the impacts of alkalinity enhancement on marine calcification processes. The successful candidate will conduct rigorous experimental research addressing critical marine environmental challenges.",
+   "url": "https://findajob.agu.org/jobs/geochemistry/academia",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
    "id": "33c6b73219d0",
    "title": "PhD Position in Agricultural and UAV/Satellite Remote Sensing",
    "university": "University of Georgia",
@@ -2838,34 +2947,6 @@
    "last_checked": "2026-11-28",
    "checked_by": "AI",
    "confidence": 1.0
-  },
-  {
-   "id": "6b35639865f9",
-   "title": "PhD Researcher in Marine and Environmental Sciences",
-   "university": "Northeastern University",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Massachusetts",
-   "degree": "PhD",
-   "field": "Ecology & Conservation",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "deadline": "2026-12-01",
-   "deadline_note": "Due 12/1/26",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The Ries Lab at Northeastern University is seeking a PhD student to investigate the impacts of alkalinity enhancement on marine calcification processes. The successful candidate will conduct rigorous experimental research addressing critical marine environmental challenges.",
-   "url": "https://findajob.agu.org/jobs/geochemistry/academia",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-11-28",
-   "last_checked": "2026-11-28",
-   "checked_by": "AI",
-   "confidence": 0.95
   },
   {
    "id": "4b6d985efa06",
@@ -3256,6 +3337,41 @@
    "confidence": 0.95
   },
   {
+   "id": "d31d1f35e55c",
+   "title": "M.S. Graduate Assistantship – Urban Trees, Community Greening, and Watershed Restoration",
+   "university": "Texas A&M University–Kingsville",
+   "department": "",
+   "advisor": "Dr. Weimin Xi",
+   "city": "Kingsville",
+   "state": "Texas",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "urban forestry",
+    "watershed restoration",
+    "vegetation surveys",
+    "geospatial science"
+   ],
+   "funding_status": "Funded",
+   "funding": "Starting at $2,000 per month plus benefits; nonresident tuition waived. Resident tuition and fees apply.",
+   "deadline": "2026-11-15",
+   "deadline_note": "November 15, 2026",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Email Dr. Weimin Xi a single PDF containing a cover letter, CV, two writing samples, unofficial transcripts, and three references with the specified subject line.",
+   "summary": "This M.S. assistantship focuses on watershed restoration in South Texas through vegetation surveys, strategic tree planting, and community engagement. The student will utilize restoration ecology, urban forestry, and geospatial science to improve tree canopy cover and water quality.",
+   "url": "https://conservationopportunity.org/en/opp-ads/m-s-graduate-assistantship-urban-trees-community-greening-and-watershed-restoration",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
    "id": "202b724dd58a",
    "title": "Graduate Research Assistant",
    "university": "University of Georgia",
@@ -3284,6 +3400,41 @@
    "url": "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/graduate-research-assistant.html",
    "sources": [
     "Purdue FNR Job Board"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "04d0008b7de3",
+   "title": "Graduate Assistant in Wildfire Workforce Assessment",
+   "university": "University of Hawaiʻi at Mānoa",
+   "department": "Department of Natural Resources and Environmental Management",
+   "advisor": "Dr. EJ Davis",
+   "city": "Honolulu",
+   "state": "Hawaii",
+   "country": "United States",
+   "category": "main",
+   "degree": "Graduate (unspecified)",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "wildfire",
+    "workforce assessment",
+    "natural resource management",
+    "wildland fire"
+   ],
+   "funding_status": "Funded",
+   "funding": "$2,732 monthly or higher depending on qualification",
+   "deadline": "2026-11-09",
+   "deadline_note": "Application review will begin on Nov. 9th",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit a statement of research interest, curriculum vitae, and three professional references as a single PDF document to Dr. EJ Davis via email.",
+   "summary": "The selected graduate student will work on a collaborative project to define and analyze Hawaii's wildfire mitigation workforce through literature reviews and data analysis. Responsibilities include co-authoring a white paper, publishing in a peer-reviewed journal, and presenting findings at a conference.",
+   "url": "https://www.frames.gov/announcement/634101",
+   "sources": [
+    "Web search"
    ],
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-28",

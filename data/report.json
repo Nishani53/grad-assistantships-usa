@@ -2,22 +2,22 @@
  "date": "2026-11-28",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 100,
- "minutes": 18.5,
+ "listings": 104,
+ "minutes": 5.0,
  "stats": {
-  "opened": 179,
+  "opened": 67,
   "unchanged": 0,
-  "ai_checks": 150,
+  "ai_checks": 41,
   "rule_checks": 0,
-  "published_pages": 71,
-  "rejected_pages": 79,
-  "fetch_errors": 28,
-  "carried_over": 3
+  "published_pages": 6,
+  "rejected_pages": 35,
+  "fetch_errors": 26,
+  "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 111
+   "candidates": 112
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -80,9 +80,8 @@
    "candidates": 6
   },
   "Auburn Forestry, Wildlife & Environment": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTPSConnectionPool(host='cfwe.auburn.edu', port=443): Read timed out. (read timeout=20)"
+   "ok": true,
+   "candidates": 14
   },
   "NCSU Plant Phenomics Lab": {
    "ok": true,
@@ -127,38 +126,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 97,
+   "candidates": 112,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "deadline long past: Graduate Research Assistantship – Crayfish Distribution and ",
-  "deadline long past: PhD Student Position in Environmental Education",
-  "deadline long past: Field & Fork Graduate Assistantship",
-  "deadline long past: PhD Graduate Student Research Assistantship Position – Optim",
-  "low confidence (0.50): PhD position: Using food-web science to improve translocatio",
-  "deadline long past: Graduate (M.S.) position in forest dynamics and landscape ch",
-  "deadline long past: PhD Student: Overwintering Physiology in Insect Pests of Can",
-  "deadline long past: MSc on \"Evidence Synthesis and Meta-Research in Ecotoxicolog",
-  "deadline long past: MSc student in aquatic toxicology",
-  "deadline long past: MSc or PhD student: Avian physiology and behaviour",
-  "deadline long past: Seasonal Changes of the Cardiac Proteome and Heart Functiona",
-  "deadline long past: Msc in Northern Forest Ecology",
-  "deadline long past: MSc student in aquatic toxicology",
-  "deadline long past: MSc in Insect Pest Biology",
-  "deadline long past: MSc. Position in Fish Physiology and Toxicology",
-  "low confidence (0.50): PhD Student: Greenland Halibut Age Estimation and Sclerochro",
-  "deadline long past: PhD student: Insect physiology, muscle regeneration, mitocho",
-  "low confidence (0.20): PhD Position: Analyzing Polymer Degradation by Soil Enzymes",
-  "off-topic: Fully Funded PhD Opportunity in Cancer Metastasis (Fall 2027",
-  "low confidence (0.50): PhD candidate in Molecular Epigenetics in Plant Vernalizatio",
-  "off-topic: Funded PhDs in multi-agent AI safety, security, and privacy",
-  "off-topic: PhD Position in Mechanical Engineering (University at Buffal",
-  "off-topic: MSc/ PhD position in Stem Cell Biology, Brain Development, a",
-  "off-topic: MS Assistantship in Biomedical Polymer Engineering Laborator",
-  "low confidence (0.30): PhD Position: Movement Ecology",
-  "low confidence (0.40): PhD - Landscape Ecology, GIS and Remote Sensing",
-  "low confidence (0.20): PhD position in Biogeochemistry/Soil Biology"
+  "deadline long past: Graduate Research Assistantship: Southern Pine Silviculture ",
+  "deadline long past: MS Research Assistantship - Conservation & Development Local",
+  "low confidence (0.40): PhD Position in Analyzing Polymer Degradation by Soil Enzyme",
+  "off-topic: PhD or Master's Student in SATED Lab",
+  "low confidence (0.50): PhD position in Biogeochemistry/Soil Biology (f/m/x) Soil mi"
  ]
 }
