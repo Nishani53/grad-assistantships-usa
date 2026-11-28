@@ -1,8 +1,8 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-11-27 22:56 EST",
- "count": 42,
- "new_this_week": 42,
+ "last_updated": "2026-11-27 23:27 EST",
+ "count": 81,
+ "new_this_week": 81,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -421,6 +421,743 @@
    "confidence": 1.0
   },
   {
+   "id": "16256f0fdb28",
+   "title": "PhD Position in atmospheric chemistry and air quality measurements",
+   "university": "University at Albany, SUNY",
+   "department": "Atmospheric Sciences Research Center",
+   "advisor": "Dr. Jie Zhang",
+   "city": "Albany",
+   "state": "New York",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [
+    "atmospheric chemistry",
+    "air quality",
+    "aerosols",
+    "wildfire smoke",
+    "field measurements"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Jie Zhang with a CV, academic transcripts, and a statement of research interests, and submit a formal application through the University at Albany.",
+   "summary": "A PhD student is sought to join Dr. Jie Zhang's research group to study atmospheric chemistry, air quality, and aerosol properties through mobile measurements and field campaigns. The successful candidate will work with advanced instrumentation and analyze data related to wildfire smoke, indoor air quality, and vertical profiling.",
+   "url": "https://www.egu.eu/jobs/8845/phd-position-in-atmospheric-chemistry-and-air-quality-measurements-university-at-albany-suny-usa",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "4cfb2ec5ea56",
+   "title": "PhD Position in Plant Science",
+   "university": "Texas Tech University",
+   "department": "Department of Plant and Soil Science",
+   "advisor": "",
+   "city": "Lubbock",
+   "state": "Texas",
+   "degree": "PhD",
+   "field": "Plant Science, Breeding & Genetics",
+   "topics": [
+    "Plant Breeding",
+    "Genetics",
+    "Genomics",
+    "Crop Physiology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "Not specified",
+   "start_term": "",
+   "international": "Open to international applicants",
+   "how_to_apply": "Send your CV, academic transcripts, and a brief statement of research interests to the provided email address with the specified subject line.",
+   "summary": "The successful candidate will conduct research on wheat improvement to enhance crop productivity and resilience against heat and drought stresses. The project integrates plant breeding, genetics, genomics, and high-throughput phenotyping within the Department of Plant and Soil Science.",
+   "url": "https://phdfinder.com/2026/11/14/usa-phd-position-in-plant-science-at-texas-tech-university",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "f5f2b288b025",
+   "title": "Fully Funded PhD Opportunity in Cancer Metastasis (Fall 2027)",
+   "university": "William & Mary",
+   "department": "",
+   "advisor": "The Nair Laboratory",
+   "city": "",
+   "state": "Virginia",
+   "degree": "PhD",
+   "field": "Other related field",
+   "topics": [
+    "Cancer Metastasis",
+    "Applied Science",
+    "Biomedical Research"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Nair Laboratory at William & Mary is seeking motivated students for a fully funded PhD opportunity in the Applied Science PhD Program. The research focuses on exploring mechanisms related to cancer metastasis.",
+   "url": "https://jobrxiv.org/job-category/phd",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "c2e746cb0b27",
+   "title": "PhD student and postdoc positions in aging and age-related diseases",
+   "university": "Louisiana State University",
+   "department": "",
+   "advisor": "The Johnson lab",
+   "city": "",
+   "state": "Louisiana",
+   "degree": "PhD",
+   "field": "Animal, Dairy & Poultry Science",
+   "topics": [
+    "Aging",
+    "Drosophila",
+    "C. elegans",
+    "Genetics"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Johnson lab at Louisiana State University is recruiting PhD students to join their research team. The lab utilizes invertebrate model organisms such as Drosophila and C. elegans to study aging and age-related diseases.",
+   "url": "https://jobrxiv.org/job-category/phd",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "7b27de98446e",
+   "title": "Funded PhDs in multi-agent AI safety, security, and privacy",
+   "university": "University of Miami",
+   "department": "",
+   "advisor": "Guy Zyskind",
+   "city": "",
+   "state": "Florida",
+   "degree": "PhD",
+   "field": "Other related field",
+   "topics": [
+    "AI Safety",
+    "Security",
+    "Privacy",
+    "Multi-agent Systems"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring/Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Miami is offering funded PhD openings focused on multi-agent AI safety, security, and privacy. Students will work in the lab of Principal Investigator Guy Zyskind.",
+   "url": "https://jobrxiv.org/job-category/phd",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "a0f7fa359705",
+   "title": "Fully Funded Ph.D. Position in Carbon Formation and Thermochemical Processe",
+   "university": "Oakland University",
+   "department": "",
+   "advisor": "The E-Carbon Lab",
+   "city": "",
+   "state": "Michigan",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [
+    "Carbon Formation",
+    "Thermochemical Processes",
+    "Pyrolysis",
+    "Energy"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The E-Carbon Lab at Oakland University is recruiting a fully funded Ph.D. student for research in carbon formation and high-temperature systems. Topics include methane and hydrocarbon pyrolysis as well as electrified thermal processes.",
+   "url": "https://jobrxiv.org/job-category/phd",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "c9d4895d8bbf",
+   "title": "PhD Position in Mechanical Engineering (University at Buffalo)",
+   "university": "University at Buffalo",
+   "department": "Department of Mechanical and Aerospace Engineering",
+   "advisor": "Soft Matter and Interfacial Phenomena Laboratory",
+   "city": "",
+   "state": "New York",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "Soft Matter",
+    "Interfacial Phenomena",
+    "Mechanical Engineering"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Soft Matter and Interfacial Phenomena Laboratory at the University at Buffalo is recruiting a fully funded PhD student. Research will take place within the Department of Mechanical and Aerospace Engineering.",
+   "url": "https://jobrxiv.org/job-category/phd",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "3dac2748cf2c",
+   "title": "Graduate Research Assistant: Cotton Insect Ecology & IPM",
+   "university": "University of Georgia",
+   "department": "CAES-Entomology",
+   "advisor": "Jacobson",
+   "city": "Tifton",
+   "state": "Georgia",
+   "degree": "Graduate (unspecified)",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "topics": [
+    "Cotton insect pests",
+    "Insect ecology",
+    "Integrated pest management",
+    "Agricultural research"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Send your resume and cover letter to the employer through the application portal.",
+   "summary": "The successful applicant will conduct field, greenhouse, and laboratory research focusing on cotton insect pests and integrated pest management. The student will also be responsible for data analysis, experimental design, and communicating scientific findings.",
+   "url": "https://www.jobleads.com/us/job/graduate-research-assistant-cotton-insect-ecology-ipm--tifton--ee86935e8f087fe35d7f1b07c5202e9a8",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.85
+  },
+  {
+   "id": "ab83d386ea69",
+   "title": "Ph.D. and M.S. Positions in Synthetic Biology and Nanoengineering",
+   "university": "North Carolina A&T State University",
+   "department": "Joint School of Nanoscience and Nanoengineering",
+   "advisor": "Reza Zadegan",
+   "city": "Greensboro",
+   "state": "North Carolina",
+   "degree": "MS or PhD",
+   "field": "Plant Science, Breeding & Genetics",
+   "topics": [
+    "Synthetic Biology",
+    "DNA Nanotechnology",
+    "Data Storage",
+    "Lab Automation"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded assistantships covering stipend and tuition for competitive candidates.",
+   "deadline": "",
+   "deadline_note": "Not stated",
+   "start_term": "2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Email your CV, unofficial transcripts, and a brief statement of research interests to the advisor.",
+   "summary": "The Synthetic Biology and Molecular Information Lab is seeking M.S. and Ph.D. students in Nanoengineering with a concentration in Synthetic Biology. The research includes DNA nanotechnology, DNA-based data storage, and laboratory automation.",
+   "url": "https://www.inested.com/pub/scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "489142a864ed",
+   "title": "PhD Position in Probabilistic Machine Learning and AI for Science",
+   "university": "Cornell University",
+   "department": "Computer Science",
+   "advisor": "Diana Cai",
+   "city": "Ithaca",
+   "state": "New York",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "Probabilistic Machine Learning",
+    "AI for Science",
+    "Computer Science"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "Not stated",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Apply to the Cornell CS PhD program and list Diana Cai as a potential advisor.",
+   "summary": "Cornell University is recruiting a PhD student to join Assistant Professor Diana Cai's lab focusing on probabilistic machine learning and AI applications in biology, chemistry, and physics. Applicants must apply directly to the Cornell Computer Science PhD program.",
+   "url": "https://www.inested.com/pub/scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "b72933d685c8",
+   "title": "M.S. Graduate Research and Teaching Assistantship in Biomedical Polymer Engineering",
+   "university": "Mississippi State University",
+   "department": "",
+   "advisor": "Seungil Kim",
+   "city": "Starkville",
+   "state": "Mississippi",
+   "degree": "MS",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "Biomaterials",
+    "Tissue Engineering",
+    "Drug Delivery",
+    "Polymer Engineering"
+   ],
+   "funding_status": "Funded",
+   "funding": "Graduate research and teaching assistantship with tuition support.",
+   "deadline": "",
+   "deadline_note": "Not stated",
+   "start_term": "Spring, Summer, or Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send a CV, unofficial transcript, and a statement of research interests to Dr. Seungil Kim.",
+   "summary": "The Biomedical Polymer Engineering Laboratory at Mississippi State University is recruiting an M.S. student for a graduate assistantship. Research focuses on biomaterials, tissue engineering, drug delivery, and regenerative medicine.",
+   "url": "https://www.inested.com/pub/scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "802179c68cb8",
+   "title": "PhD Position in Computing and Information Sciences (Brain Information Flow)",
+   "university": "Rochester Institute of Technology",
+   "department": "Computing and Information Sciences",
+   "advisor": "",
+   "city": "Rochester",
+   "state": "New York",
+   "degree": "PhD",
+   "field": "Other related field",
+   "topics": [
+    "Neuroimaging",
+    "Signal Processing",
+    "Artificial Intelligence",
+    "Brain Information Flow"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "Applications submitted before January 1 receive priority consideration.",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Email the principal investigator with your CV/resume and submit a formal application online.",
+   "summary": "Rochester Institute of Technology offers a PhD position to study information flow in the brain using signal processing, statistics, and AI. The student will work with concurrent EEG-fNIRS recordings in a dedicated lab.",
+   "url": "https://www.inested.com/pub/scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "a3724ad994d4",
+   "title": "PhD Graduate Research and Teaching Assistantship – Watershed Management and Water Resources",
+   "university": "New Mexico State University",
+   "department": "Animal and Range Sciences",
+   "advisor": "Henrique Haas",
+   "city": "Las Cruces",
+   "state": "New Mexico",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "watershed hydrology",
+    "water quality",
+    "climate impacts",
+    "eco-hydrologic modeling",
+    "semi-arid ecosystems"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring or Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Email Henrique Haas with an introduction, CV, and a statement of research interests and career goals.",
+   "summary": "The Watershed Management and Water Quality Lab at New Mexico State University is seeking a PhD student to research watershed hydrology, water quality, and sustainable management in semi-arid environments. The selected candidate will be supported by a teaching assistantship and can tailor their dissertation around topics like climate variability, hydrologic modeling, and precision rangeland management.",
+   "url": "https://www.joshswaterjobs.com/jobs/387336",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "b2bba434ab59",
+   "title": "Graduate Research Assistantships in AI and Remote Sensing for Water Resources",
+   "university": "Marquette University",
+   "department": "Civil, Construction, and Environmental Engineering",
+   "advisor": "Dr. Walter McDonald",
+   "city": "",
+   "state": "Wisconsin",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Department of Civil, Construction, and Environmental Engineering is seeking graduate students for research focusing on artificial intelligence and remote sensing applications for water resources. Students will work under the supervision of Dr. Walter McDonald.",
+   "url": "https://findajob.agu.org/jobs/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "e48c542c9d6b",
+   "title": "Graduate Research Assistantships in Urban Water Systems",
+   "university": "Marquette University",
+   "department": "Civil, Construction, and Environmental Engineering",
+   "advisor": "Dr. Walter McDonald",
+   "city": "",
+   "state": "Wisconsin",
+   "degree": "Graduate (unspecified)",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Graduate research positions are available to study urban water systems within the department. The project is led by Dr. Walter McDonald.",
+   "url": "https://findajob.agu.org/jobs/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "8e6e6905c785",
+   "title": "Gund Institute for Environment Funded PhD Opportunities",
+   "university": "University of Vermont",
+   "department": "Gund Institute for Environment",
+   "advisor": "",
+   "city": "",
+   "state": "Vermont",
+   "degree": "PhD",
+   "field": "Ecology & Conservation",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The institute is seeking exceptional incoming PhD students to conduct research addressing critical and interconnected environmental challenges. Selected students will receive funding to pursue independent or collaborative environmental problem-solving.",
+   "url": "https://findajob.agu.org/jobs/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "19e20a263b62",
+   "title": "PhD assistantships (Teaching assistant and Research assistant positions available)",
+   "university": "Syracuse University",
+   "department": "Department of Earth and Environmental Sciences",
+   "advisor": "",
+   "city": "",
+   "state": "New York",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Department of Earth and Environmental Sciences is inviting applicants for its doctoral program with teaching and research assistantships available. Students will engage in advanced research within earth and environmental disciplines.",
+   "url": "https://findajob.agu.org/jobs/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "ce26815ee28a",
+   "title": "Funded PhD Opportunity in Hydrologic and Water-Quality Modeling",
+   "university": "University of Maryland Center for Environmental Science",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Maryland",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "hydrology",
+    "water quality",
+    "watershed management",
+    "modeling"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "A funded PhD position is available at the Appalachian Lab focusing on hydrologic and water-quality modeling. The research will investigate floods, droughts, best management practices, and watershed management starting in Fall 2027.",
+   "url": "https://findajob.agu.org/jobs/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "a439b62c9a89",
+   "title": "Doctoral (Ph.D.) Student",
+   "university": "University of Idaho",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Idaho",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "wildfire",
+    "sediment",
+    "watersheds",
+    "reservoirs"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The university is seeking a motivated doctoral student to investigate how wildfire alters sediment delivery from source watersheds to drinking-water reservoirs. The project connects wildfire impacts with aquatic resource management.",
+   "url": "https://findajob.agu.org/jobs/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "2fcf62953c15",
+   "title": "Graduate Research Assistantship in Rangeland Ecology",
+   "university": "South Dakota State University",
+   "department": "Department of Natural Resource Management",
+   "advisor": "Dr. Sean Di Stefano",
+   "city": "Brookings",
+   "state": "South Dakota",
+   "degree": "MS",
+   "field": "Rangeland & Grassland Science",
+   "topics": [
+    "Rangeland Ecology",
+    "Plant Community Change",
+    "Grazing Effects",
+    "Drought",
+    "Vegetation Monitoring"
+   ],
+   "funding_status": "Funded",
+   "funding": "Annual stipend of $20,000–$23,500 with a full tuition waiver",
+   "deadline": "",
+   "deadline_note": "Applications reviewed as received",
+   "start_term": "Spring or Summer 2027",
+   "international": "Not stated",
+   "how_to_apply": "Email Dr. Sean Di Stefano with a CV or resume, unofficial transcripts, and a brief cover letter.",
+   "summary": "This Master's student will utilize more than 80 years of vegetation, grazing, and climate records to study long-term ecological changes in Northern Great Plains rangelands. The project involves campus-based research in Brookings alongside fieldwork at field stations in western South Dakota.",
+   "url": "https://www.conservation-careers.com/job/graduate-research-assistantship-in-rangeland-ecology-m-s",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "0cf4f436a57a",
+   "title": "GRA Position # 1002 – Plant Breeding & Genetics",
+   "university": "Kansas State University",
+   "department": "Agronomy",
+   "advisor": "Dr. Aaron Kusmec",
+   "city": "Manhattan",
+   "state": "Kansas",
+   "degree": "PhD",
+   "field": "Plant Science, Breeding & Genetics",
+   "topics": [
+    "deep learning",
+    "genomic prediction",
+    "plant breeding",
+    "genetics"
+   ],
+   "funding_status": "Funded",
+   "funding": "Annual Ph.D. stipend is $38,842 with in-state tuition status.",
+   "deadline": "",
+   "deadline_note": "Screening begins immediately and will continue until position is filled",
+   "start_term": "Summer 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Applicants should send a statement of educational and career objectives, resume, transcripts, TOEFL scores if applicable, and three references to Dr. Aaron Kusmec.",
+   "summary": "The successful candidate will conduct foundational research utilizing deep learning and genome simulators for genomic prediction of quantitative traits in plant and animal breeding programs. Additional collaborative opportunities are available with breeding programs for crops such as sorghum, wheat, soybean, and pearl millet.",
+   "url": "https://www.agronomy.k-state.edu/academics/graduate-programs/future-graduate-students/documents/GRA_1002_Kusmec_PhD_Su27.pdf",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "e88e29fcf5cc",
+   "title": "PhD Student in Food Science and Technology",
+   "university": "Oregon State University",
+   "department": "Food Science and Technology",
+   "advisor": "Dr. Dadmohammadi",
+   "city": "",
+   "state": "Oregon",
+   "degree": "PhD",
+   "field": "Food Science & Nutrition",
+   "topics": [
+    "Food Science",
+    "Consumer Products",
+    "Health and Wellness"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Email Dr. Dadmohammadi with your CV and a 2-page research statement detailing your objectives.",
+   "summary": "The Dadmo X Lab is seeking a PhD student to conduct funded doctoral research featuring interdisciplinary training and industry collaboration. The successful candidate will work on health and wellness consumer products within the Food Science and Technology program.",
+   "url": "https://agsci.oregonstate.edu/dadmox-lab/open-positions",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "7b4ff26e620f",
+   "title": "MS Student in Food Science and Technology",
+   "university": "Oregon State University",
+   "department": "Food Science and Technology",
+   "advisor": "Dr. Dadmohammadi",
+   "city": "",
+   "state": "Oregon",
+   "degree": "MS",
+   "field": "Food Science & Nutrition",
+   "topics": [
+    "Dairy Innovation",
+    "Bioactives",
+    "Food Engineering"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Email Dr. Dadmohammadi with your CV and a 2-page research statement detailing your objectives.",
+   "summary": "The Dadmo X Lab is offering a funded Master's research position focusing on dairy innovation and the precision delivery of bioactives. The student will join the Food Science and Technology program to engage in hands-on product research.",
+   "url": "https://agsci.oregonstate.edu/dadmox-lab/open-positions",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
    "id": "c3c04aafeca7",
    "title": "PhD Research Project Assistantship: Urban FIA Wood Resources and Decision Support",
    "university": "SUNY College of Environmental Science and Forestry",
@@ -485,6 +1222,39 @@
    "last_checked": "2026-11-28",
    "checked_by": "AI",
    "confidence": 0.9
+  },
+  {
+   "id": "09cca3f0a98f",
+   "title": "M.S. Student Positions in Chemical Oceanography",
+   "university": "San José State University",
+   "department": "Moss Landing Marine Laboratories",
+   "advisor": "",
+   "city": "Moss Landing",
+   "state": "California",
+   "degree": "MS",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "chemical oceanography",
+    "analytical chemistry",
+    "autonomous instrumentation",
+    "ocean observing"
+   ],
+   "funding_status": "Funded",
+   "funding": "Tuition and stipend support are available.",
+   "deadline": "2027-02-15",
+   "deadline_note": "Applications due February 15",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Apply directly to the MLML M.S. Program by the deadline.",
+   "summary": "Students will work on an NSF-funded project focused on developing and applying new analytical approaches to improve spatial and temporal resolution of nutrient and trace-metal measurements in the ocean. Tuition and stipend support are provided.",
+   "url": "https://www.us-ocb.org/student-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
   },
   {
    "id": "bac2cac06ff9",
@@ -884,6 +1654,42 @@
    "confidence": 0.95
   },
   {
+   "id": "e984ceb8e940",
+   "title": "Graduate Research Assistantship in Aquatic Animal Health and Sustainable Aquaculture",
+   "university": "University of Georgia",
+   "department": "Warnell School of Forestry and Natural Resources",
+   "advisor": "Dr. J. Jessie Ma",
+   "city": "Athens",
+   "state": "Georgia",
+   "degree": "MS or PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "aquatic animal health",
+    "sustainable aquaculture",
+    "pathogen detection",
+    "disease diagnosis"
+   ],
+   "funding_status": "Funded",
+   "funding": "Competitive stipend, tuition support, and graduate student benefits including health insurance.",
+   "deadline": "2027-01-01",
+   "deadline_note": "Review is rolling until filled",
+   "start_term": "Spring or Summer 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Send a single email containing your cover letter, CV, and contact information for two professional references to Dr. J. Jessie Ma.",
+   "summary": "The Aquatic One Health Lab at the University of Georgia seeks a graduate student to conduct research in aquatic animal health and sustainable aquaculture. The successful applicant will focus on areas such as aquatic disease diagnosis, pathogen detection, and vaccine development.",
+   "url": "https://nextgenscholarship.com/university-of-georgia-graduate-research-assistantship-2027-fully-funded-masters-and-phd-study-in-the-usa",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.scholarshipregion.com/georgia-graduate-research-assistantship"
+   ]
+  },
+  {
    "id": "4df400d9e8ff",
    "title": "MS Student - Bay Area Raccoon Project",
    "university": "Illinois State University",
@@ -943,6 +1749,72 @@
    "url": "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/graduate-student-opportunities.html",
    "sources": [
     "Purdue FNR Job Board"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "2818296c8bb1",
+   "title": "PhD Student 1 (Hydrologic-Hydraulic Modeling)",
+   "university": "University of Missouri",
+   "department": "",
+   "advisor": "Dr. Binbin Wang and Dr. Brandon Sansom",
+   "city": "",
+   "state": "Missouri",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "Hydrologic Modeling",
+    "GIS",
+    "Flood Simulation",
+    "Python"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "2026-12-31",
+   "deadline_note": "December 31, 2026",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Submit the application through the provided online link.",
+   "summary": "This PhD position focuses on advancing hydraulic and hydrologic modeling as well as GIS applications for studying water resources along the Lower Missouri River. The student will work with multi-source datasets to support flood prediction and simulation efforts.",
+   "url": "https://www.egu.eu/jobs/8846/postdoctoral-research-associate-and-phd-assistantship-cluster-hiring",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "b5cee7722cb9",
+   "title": "PhD Student 2 (PFAS Fate & Transport)",
+   "university": "University of Missouri",
+   "department": "",
+   "advisor": "Dr. Baolin Deng",
+   "city": "",
+   "state": "Missouri",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "PFAS",
+    "Contaminant Fate",
+    "Environmental Chemistry",
+    "Water Quality"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "2026-12-31",
+   "deadline_note": "December 31, 2026",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Submit the application through the provided online link.",
+   "summary": "This PhD project investigates the environmental fate, transport, and behavior of emerging contaminants like PFAS in river and wetland systems. The student will engage in environmental chemistry and contaminant transport research.",
+   "url": "https://www.egu.eu/jobs/8846/postdoctoral-research-associate-and-phd-assistantship-cluster-hiring",
+   "sources": [
+    "Web search"
    ],
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-28",
@@ -1048,6 +1920,39 @@
    "confidence": 0.9
   },
   {
+   "id": "ff650f6ac62c",
+   "title": "PhD & MS Student Positions in Land-Sea Connectivity & Remote Sensing",
+   "university": "Cleveland State University",
+   "department": "",
+   "advisor": "Dr. Brice Grunert",
+   "city": "Cleveland",
+   "state": "Ohio",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "aquatic biogeochemistry",
+    "phytoplankton ecology",
+    "carbon cycling",
+    "remote sensing"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "2026-12-18",
+   "deadline_note": "Priority given to applications received by December 18, 2026",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit a single PDF with a cover letter, CV, transcripts, and three references to Dr. Brice Grunert via email.",
+   "summary": "Students are sought for research opportunities focusing on aquatic biogeochemistry, phytoplankton ecology, carbon cycling, and remote sensing within the Carbon & H2Optics Lab. Applicants should submit a single PDF containing a cover letter, CV, unofficial transcripts, and references to Dr. Brice Grunert.",
+   "url": "https://www.us-ocb.org/student-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
    "id": "9d381bb45a44",
    "title": "Graduate Research Assistantship: Remote Sensing of Wetlands and Nature-Based Solutions",
    "university": "Marquette University",
@@ -1073,12 +1978,16 @@
    "summary": "This student will develop scalable methods for monitoring restored wetlands and nature-based solutions using satellite and drone remote sensing. The project integrates high-resolution imagery, machine learning, and field observations to assess vegetation health and surface water dynamics.",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120200",
    "sources": [
-    "Texas A&M Natural Resources Job Board"
+    "Texas A&M Natural Resources Job Board",
+    "Web search"
    ],
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-28",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://careers.asce.org/job/608591/graduate-research-assistantships-in-ai-and-remote-sensing-for-water-resources"
+   ]
   },
   {
    "id": "a3c14e20a2c2",
@@ -1106,12 +2015,16 @@
    "summary": "This student will develop automated methods to assess the condition and maintenance needs of stormwater infrastructure using artificial intelligence and computer vision. The research utilizes drone and satellite imagery to identify issues such as sediment accumulation, erosion, and vegetation overgrowth.",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120200",
    "sources": [
-    "Texas A&M Natural Resources Job Board"
+    "Texas A&M Natural Resources Job Board",
+    "Web search"
    ],
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-28",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://careers.asce.org/job/608591/graduate-research-assistantships-in-ai-and-remote-sensing-for-water-resources"
+   ]
   },
   {
    "id": "af0435b7835f",
@@ -1247,6 +2160,69 @@
    "confidence": 1.0
   },
   {
+   "id": "b0a0b02d4f35",
+   "title": "PhD Student Opportunity in Marine Biogeochemistry",
+   "university": "University of South Florida",
+   "department": "",
+   "advisor": "Weiyi Tang",
+   "city": "Tampa",
+   "state": "Florida",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "marine biogeochemistry",
+    "oceanography"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "2026-12-15",
+   "deadline_note": "Apply by December 15",
+   "start_term": "Fall",
+   "international": "Not stated",
+   "how_to_apply": "Submit an application online through the university admissions portal.",
+   "summary": "A PhD position is available in Weiyi Tang's lab focusing on marine biogeochemistry research. Prospective students must apply by December 15 for Fall admission.",
+   "url": "https://www.us-ocb.org/student-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "329a05debf1b",
+   "title": "PhD Position in Adaptive Socio-Physical Infrastructure",
+   "university": "University of Colorado Boulder",
+   "department": "Department of Civil, Environmental, and Architectural Engineering",
+   "advisor": "Raul Rincon",
+   "city": "Boulder",
+   "state": "Colorado",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "Infrastructure Resilience",
+    "Natural Hazards",
+    "Computational Modeling"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded assistantship.",
+   "deadline": "2026-12-15",
+   "deadline_note": "Dec 15 for domestic; Dec 1 for international",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Apply to the CEAE PhD program and email Raul Rincon with your CV and research statement.",
+   "summary": "The Adaptive Socio-Physical Infrastructure Lab at the University of Colorado Boulder is seeking a PhD student to develop computational methods for modeling infrastructure and environmental stressors. The position is fully funded and involves probabilistic modeling and natural hazard resilience.",
+   "url": "https://www.inested.com/pub/scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
    "id": "961538e56ccf",
    "title": "Graduate Assistantship (M.S.) Amphibian Ecology",
    "university": "University of Wyoming",
@@ -1278,6 +2254,104 @@
    "last_checked": "2026-11-28",
    "checked_by": "AI",
    "confidence": 1.0
+  },
+  {
+   "id": "85b666caadd4",
+   "title": "Graduate Assistantship (M.S.) in Amphibian Ecology",
+   "university": "University of Wyoming",
+   "department": "Zoology & Physiology",
+   "advisor": "Giery and Barrile",
+   "city": "Laramie",
+   "state": "Wyoming",
+   "degree": "MS",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Amphibian Ecology",
+    "Wildlife Conservation",
+    "Zoology"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "2026-12-09",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Giery Lab and Barrile Lab at the University of Wyoming are recruiting a graduate student to study amphibian ecology. The research will take place in locations including Laramie, Pinedale, and local national forests.",
+   "url": "https://www.conservation-careers.com/job/graduate-assistantship-m-s-in-amphibian-ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "396b449cb63c",
+   "title": "Graduate Research Assistantship in Amphibian Ecology and Conservation",
+   "university": "University of Wyoming",
+   "department": "Department of Zoology & Physiology",
+   "advisor": "Sean Giery and Gabriel Barrile",
+   "city": "Laramie",
+   "state": "Wyoming",
+   "degree": "MS or PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Amphibian conservation",
+    "Population status",
+    "Passive monitoring",
+    "High-elevation ecology"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded for 3 years via a Graduate Research Assistantship that covers a full tuition waiver, mandatory fees, student health insurance, and an annual stipend of approximately $20,856 (M.S.).",
+   "deadline": "2026-12-09",
+   "deadline_note": "Review of applications will begin December 9th, 2026.",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Upload a CV, a brief Cover Letter, and Unofficial Transcripts as a single PDF through the provided Google form linked on the lab website.",
+   "summary": "The successful student will assess population status and evaluate passive monitoring methods for high-elevation amphibians of conservation concern in Wyoming. Fieldwork will take place in remote montane habitats in collaboration with the Wyoming Game and Fish Department.",
+   "url": "https://www.seantgiery.com/opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "9a477ff31dee",
+   "title": "PhD Student in Southern Ocean Physics, Biogeochemistry and Plankton Ecology",
+   "university": "University of Pennsylvania",
+   "department": "Earth and Environmental Science Dept",
+   "advisor": "Imarinov",
+   "city": "Philadelphia",
+   "state": "Pennsylvania",
+   "degree": "PhD",
+   "field": "Ecology & Conservation",
+   "topics": [
+    "Southern Ocean",
+    "biogeochemistry",
+    "plankton ecology",
+    "climate"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "2026-12-08",
+   "deadline_note": "Deadline Dec 8 2026",
+   "start_term": "2027",
+   "international": "Not stated",
+   "how_to_apply": "Email your CV to the faculty member.",
+   "summary": "A PhD student is sought for interdisciplinary research projects studying Southern Ocean physics, biogeochemistry, and plankton ecology, and their role in global climate. Interested candidates should email their CV to the listed faculty member.",
+   "url": "https://www.us-ocb.org/student-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
   },
   {
    "id": "283a29bbbfe2",
@@ -1381,6 +2455,137 @@
    "confidence": 1.0
   },
   {
+   "id": "33c6b73219d0",
+   "title": "PhD Position in Agricultural and UAV/Satellite Remote Sensing",
+   "university": "University of Georgia",
+   "department": "Department of Geography and Institute for Artificial Intelligence",
+   "advisor": "Yaping Xu",
+   "city": "Athens",
+   "state": "Georgia",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "Remote Sensing",
+    "Geospatial AI",
+    "Precision Agriculture",
+    "Drought Monitoring"
+   ],
+   "funding_status": "Funded",
+   "funding": "Four years of fully funded PhD support, including at least two years through a NASA-funded project.",
+   "deadline": "2026-12-01",
+   "deadline_note": "Application consideration deadline",
+   "start_term": "Spring or Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "See the attached flyer for instructions and contact Yaping Xu via email.",
+   "summary": "The University of Georgia is recruiting a PhD student in the Department of Geography and Institute for Artificial Intelligence to conduct research on agricultural remote sensing, geospatial AI, and drought monitoring. The student will be supported by a fully funded four-year package utilizing advanced computing infrastructure and commercial UAV fleets.",
+   "url": "https://www.inested.com/pub/scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "d4561ef61b86",
+   "title": "PhD in Communication (Global Journalism and Social Justice)",
+   "university": "University of Miami",
+   "department": "Journalism and Media Management",
+   "advisor": "Rachel Mourão",
+   "city": "Coral Gables",
+   "state": "Florida",
+   "degree": "PhD",
+   "field": "Agricultural & Resource Economics, Policy",
+   "topics": [
+    "Global Journalism",
+    "Social Justice",
+    "Communication"
+   ],
+   "funding_status": "Funded",
+   "funding": "Full tuition, health insurance, and an annual stipend for four years.",
+   "deadline": "2026-12-01",
+   "deadline_note": "December 1, 2026",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the online application links and direct questions to Rachel Mourão.",
+   "summary": "The University of Miami is offering an interdisciplinary PhD in Communication with a focus on global journalism studies and social justice. The selected student will receive four years of full tuition coverage, health insurance, and an annual stipend.",
+   "url": "https://www.inested.com/pub/scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "0159689fdc34",
+   "title": "Graduate Position in Remote Sensing, GIS and GeoAI",
+   "university": "Utah State University",
+   "department": "LEGASYS Lab",
+   "advisor": "Elise Laugier",
+   "city": "Logan",
+   "state": "Utah",
+   "degree": "MS or PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "Remote Sensing",
+    "GIS",
+    "GeoAI",
+    "Landscape Change"
+   ],
+   "funding_status": "Funded",
+   "funding": "Graduate assistantship funding, four-year funding pathway for PhDs, tuition support, and subsidized health insurance.",
+   "deadline": "2026-12-01",
+   "deadline_note": "Date to contact supervisor",
+   "start_term": "January 2027 or Summer 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Elise Laugier via email to discuss the position.",
+   "summary": "Utah State University's LEGASYS Lab is offering a graduate assistantship to study historical land-use and landscape change using remote sensing and GIS. The student will receive tuition support, subsidized health insurance, and a four-year funding pathway for doctoral students.",
+   "url": "https://www.inested.com/pub/scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "e926485310b6",
+   "title": "Graduate Assistantship (PhD/MS) in Spatial Hydrology or Riverscape Assessment",
+   "university": "Texas State University",
+   "department": "Department of Geography and Environmental Studies",
+   "advisor": "Dr. Konrad Hafen",
+   "city": "San Marcos",
+   "state": "Texas",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "Spatial Hydrology",
+    "Riverscape Assessment",
+    "Watershed Science",
+    "GIS"
+   ],
+   "funding_status": "Funded",
+   "funding": "PhD stipends are $31,615.65 per academic year; master's stipends are $15,676.47 per academic year.",
+   "deadline": "2026-12-01",
+   "deadline_note": "Application Deadline: 12/01/2026",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Interested candidates should email Konrad Hafen with a single PDF containing a cover letter, CV or resume, and unofficial academic transcripts.",
+   "summary": "Dr. Konrad Hafen is seeking a PhD or MS student to pursue research in spatial hydrology or riverscape assessment, starting in Fall 2027. The student will join the Department of Geography and Environmental Studies to investigate river systems, watersheds, and aquatic habitats.",
+   "url": "https://jobs.rwfm.tamu.edu/view-job?id=119468",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
    "id": "f358dce3c6ad",
    "title": "Ph.D. Graduate Assistantship – Optimizing Invasive Cattail Treatment Effectiveness for Native Vegetation, Waterfowl, and Marsh Birds in Prairie Wetlands",
    "university": "University of North Dakota",
@@ -1408,6 +2613,73 @@
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119772",
    "sources": [
     "Texas A&M Natural Resources Job Board"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "127859111a5a",
+   "title": "PhD Position - Global effects of grazing on carbon",
+   "university": "University of North Carolina Greensboro",
+   "department": "Predictive Ecology Lab",
+   "advisor": "Dr. Kevin Wilcox and Dr. Ensheng Weng",
+   "city": "Greensboro",
+   "state": "North Carolina",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [
+    "grazing impacts",
+    "carbon storage",
+    "vegetation model",
+    "plant ecology",
+    "grasslands"
+   ],
+   "funding_status": "Funded",
+   "funding": "Tuition coverage, student stipend, and all work travel expenses.",
+   "deadline": "2026-11-30",
+   "deadline_note": "Application close date: November 30, 2026",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send your application package as a single PDF to the provided email address with the specified subject line.",
+   "summary": "The Predictive Ecology Lab at the University of North Carolina Greensboro is seeking a PhD student to research the global effects of grazing on carbon storage in grasslands and drylands using demographic vegetation models. The selected student will receive tuition coverage, a stipend, and travel support starting in Fall 2027.",
+   "url": "https://eeb.uconn.edu/2026/11/09/phd-position-global-effects-of-grazing-on-carbon",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "efbb1c05ccd3",
+   "title": "PhD student position in environmental hydrology",
+   "university": "Texas State University",
+   "department": "Biology Department",
+   "advisor": "Dr. Somsubhra Chattopadhyay",
+   "city": "San Marcos",
+   "state": "Texas",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "hydrology",
+    "ecohydrology",
+    "modelling",
+    "biodiversity"
+   ],
+   "funding_status": "Funded",
+   "funding": "up to $37,000 per year for 4.5 years",
+   "deadline": "2026-11-30",
+   "deadline_note": "Application Deadline: 11/30/2026",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Complete the online application form with your CV, short answers, and reference contacts.",
+   "summary": "The Chattopadhyay Hydroecology Lab is recruiting a PhD student to investigate how changing climate and land use affect Texas rivers using ecohydrologic modeling and fieldwork. The successful candidate will collaborate on research related to stream drying, hydrological forecasting, or linking river flow to aquatic biodiversity.",
+   "url": "https://jobs.rwfm.tamu.edu/view-job?id=119845",
+   "sources": [
+    "Web search"
    ],
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-28",

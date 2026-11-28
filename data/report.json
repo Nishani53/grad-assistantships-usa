@@ -2,17 +2,17 @@
  "date": "2026-11-28",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 42,
- "minutes": 19.9,
+ "listings": 81,
+ "minutes": 9.2,
  "stats": {
-  "opened": 235,
+  "opened": 155,
   "unchanged": 0,
-  "ai_checks": 220,
+  "ai_checks": 97,
   "rule_checks": 0,
-  "published_pages": 37,
-  "rejected_pages": 183,
-  "fetch_errors": 15,
-  "carried_over": 93
+  "published_pages": 20,
+  "rejected_pages": 77,
+  "fetch_errors": 58,
+  "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
@@ -113,19 +113,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 122,
+   "candidates": 121,
    "searches": 30
   }
  },
- "pending": 93,
+ "pending": 0,
  "sample_drops": [
-  "deadline passed: Phd research position",
-  "low confidence (0.50): Graduate Research Assistant (GRA)",
-  "deadline passed: Ph.D. Student Positions in Plant Pathology",
-  "deadline passed: M.S. Position in Social Insect Immunity",
-  "low confidence (0.50): PhD Graduate Research Assistantship: eDNA Monitoring and Co-",
-  "deadline passed: STREAM Project Graduate Assistantships (MS or PhD)",
-  "low confidence (0.30): MS Graduate Assistantship – Urban Trees, Community Greening,",
-  "deadline passed: Graduate (PhD) Assistantship Studying Indirect Impacts of Ca"
+  "low confidence (0.20): PhD position in Agricultural Science",
+  "low confidence (0.30): PhD Position: Ecology of Waterway Management",
+  "low confidence (0.50): Graduate (M.S.) position in forest dynamics and landscape ch"
  ]
 }
