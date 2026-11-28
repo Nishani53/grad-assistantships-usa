@@ -2,17 +2,17 @@
  "date": "2026-11-28",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 91,
- "minutes": 2.7,
+ "listings": 100,
+ "minutes": 18.5,
  "stats": {
-  "opened": 62,
+  "opened": 179,
   "unchanged": 0,
-  "ai_checks": 18,
+  "ai_checks": 150,
   "rule_checks": 0,
-  "published_pages": 6,
-  "rejected_pages": 12,
-  "fetch_errors": 44,
-  "carried_over": 0
+  "published_pages": 71,
+  "rejected_pages": 79,
+  "fetch_errors": 28,
+  "carried_over": 3
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
@@ -21,7 +21,7 @@
   },
   "UGA Warnell Job Board": {
    "ok": true,
-   "candidates": 0
+   "candidates": 10
   },
   "Raven's Roles (Graduate)": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "Oregon State Forestry Job Board": {
    "ok": true,
-   "candidates": 0
+   "candidates": 1
   },
   "Michigan State Forestry Jobs": {
    "ok": true,
@@ -42,30 +42,6 @@
   "Purdue FNR Job Board": {
    "ok": true,
    "candidates": 7
-  },
-  "ASA-CSSA-SSSA Career Center (agronomy, crops, soils)": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTP 403"
-  },
-  "ASA-CSSA-SSSA Career Center (assistantships)": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTP 403"
-  },
-  "The Wildlife Society Career Center": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTP 403"
-  },
-  "American Fisheries Society Job Board": {
-   "ok": true,
-   "candidates": 1
-  },
-  "Society of American Foresters Career Center": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTPSConnectionPool(host='careers.eforester.org', port=443): Max retries exceeded with url: /jobs/?keywords=graduate (Caused by NameResolutionError(\"HTTPSConnec"
   },
   "APS Plant Pathology Jobs": {
    "ok": true,
@@ -85,44 +61,104 @@
   },
   "University of Maine Forest Resources": {
    "ok": true,
-   "candidates": 1
+   "candidates": 2
   },
   "University of Maine Cooperative Fish & Wildlife Unit": {
    "ok": true,
-   "candidates": 1
+   "candidates": 5
   },
   "Clemson Plant & Environmental Sciences": {
    "ok": true,
-   "candidates": 1
+   "candidates": 6
   },
   "Kansas State Urban Food Systems": {
    "ok": true,
-   "candidates": 1
+   "candidates": 2
   },
   "Penn State Plant Science": {
    "ok": true,
-   "candidates": 1
+   "candidates": 6
   },
   "Auburn Forestry, Wildlife & Environment": {
-   "ok": true,
-   "candidates": 1
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTPSConnectionPool(host='cfwe.auburn.edu', port=443): Read timed out. (read timeout=20)"
   },
   "NCSU Plant Phenomics Lab": {
    "ok": true,
    "candidates": 1
   },
+  "University of Florida Forest, Fisheries & Geomatics": {
+   "ok": true,
+   "candidates": 3
+  },
+  "Virginia Tech Sustainable Biomaterials": {
+   "ok": true,
+   "candidates": 5
+  },
+  "UConn EEB Job Opportunities List": {
+   "ok": true,
+   "candidates": 7
+  },
+  "Canadian Society for Ecology and Evolution Job Board": {
+   "ok": true,
+   "candidates": 0
+  },
+  "Canadian Society of Zoologists Job Postings": {
+   "ok": true,
+   "candidates": 14
+  },
+  "Canadian Society of Soil Science Opportunities": {
+   "ok": true,
+   "candidates": 2
+  },
+  "Entomological Society of Canada Opportunities": {
+   "ok": true,
+   "candidates": 1
+  },
+  "University of Alberta ALES Graduate Positions": {
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTPSConnectionPool(host='gradpositions.ales.ualberta.ca', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='gra"
+  },
+  "UBC Forestry Career Opportunities": {
+   "ok": true,
+   "candidates": 3
+  },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 115,
+   "candidates": 97,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "deadline long past: M.S. Position in Social Insect Immunity",
-  "deadline long past: PhD Graduate Research Assistantship: eDNA Monitoring and Co-",
-  "deadline long past: PhD Assistantship in Carnivore-Livestock Interactions and Ra",
-  "low confidence (0.50): Graduate Students (Master's or PhD) – Whelan Lab",
-  "low confidence (0.40): Tenure-track Assistant Professor position in Hydrologic Syst"
+  "deadline long past: Graduate Research Assistantship – Crayfish Distribution and ",
+  "deadline long past: PhD Student Position in Environmental Education",
+  "deadline long past: Field & Fork Graduate Assistantship",
+  "deadline long past: PhD Graduate Student Research Assistantship Position – Optim",
+  "low confidence (0.50): PhD position: Using food-web science to improve translocatio",
+  "deadline long past: Graduate (M.S.) position in forest dynamics and landscape ch",
+  "deadline long past: PhD Student: Overwintering Physiology in Insect Pests of Can",
+  "deadline long past: MSc on \"Evidence Synthesis and Meta-Research in Ecotoxicolog",
+  "deadline long past: MSc student in aquatic toxicology",
+  "deadline long past: MSc or PhD student: Avian physiology and behaviour",
+  "deadline long past: Seasonal Changes of the Cardiac Proteome and Heart Functiona",
+  "deadline long past: Msc in Northern Forest Ecology",
+  "deadline long past: MSc student in aquatic toxicology",
+  "deadline long past: MSc in Insect Pest Biology",
+  "deadline long past: MSc. Position in Fish Physiology and Toxicology",
+  "low confidence (0.50): PhD Student: Greenland Halibut Age Estimation and Sclerochro",
+  "deadline long past: PhD student: Insect physiology, muscle regeneration, mitocho",
+  "low confidence (0.20): PhD Position: Analyzing Polymer Degradation by Soil Enzymes",
+  "off-topic: Fully Funded PhD Opportunity in Cancer Metastasis (Fall 2027",
+  "low confidence (0.50): PhD candidate in Molecular Epigenetics in Plant Vernalizatio",
+  "off-topic: Funded PhDs in multi-agent AI safety, security, and privacy",
+  "off-topic: PhD Position in Mechanical Engineering (University at Buffal",
+  "off-topic: MSc/ PhD position in Stem Cell Biology, Brain Development, a",
+  "off-topic: MS Assistantship in Biomedical Polymer Engineering Laborator",
+  "low confidence (0.30): PhD Position: Movement Ecology",
+  "low confidence (0.40): PhD - Landscape Ecology, GIS and Remote Sensing",
+  "low confidence (0.20): PhD position in Biogeochemistry/Soil Biology"
  ]
 }
