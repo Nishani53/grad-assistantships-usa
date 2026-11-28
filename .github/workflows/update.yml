@@ -48,6 +48,14 @@ jobs:
             python -m pipeline.run
           fi
 
+      - name: Post new positions to Facebook
+        if: success()
+        continue-on-error: true   # a Facebook problem never stops the website update
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python -m pipeline.facebook
+
       - name: Save updated data
         run: |
           git config user.name "github-actions[bot]"
