@@ -1,8 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-11-27 23:27 EST",
- "count": 81,
- "new_this_week": 81,
+ "last_updated": "2026-11-27 23:41 EST",
+ "count": 87,
+ "past_deadline": 4,
+ "new_this_week": 87,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -930,7 +931,10 @@
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-28",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://findajob.agu.org/jobs/geochemistry/academia"
+   ]
   },
   {
    "id": "19e20a263b62",
@@ -1156,6 +1160,150 @@
    "last_checked": "2026-11-28",
    "checked_by": "AI",
    "confidence": 0.9
+  },
+  {
+   "id": "20743663eaed",
+   "title": "Funded Ph.D. Graduate Assistantship in Biological & Agricultural Engineering",
+   "university": "University of Arkansas",
+   "department": "Biological & Agricultural Engineering",
+   "advisor": "Dr. Yiting Xiao",
+   "city": "Fayetteville",
+   "state": "Arkansas",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "environmental remediation",
+    "renewable energy",
+    "waste valorization"
+   ],
+   "funding_status": "Funded",
+   "funding": "$33,000+ stipend, full tuition waiver, and health insurance",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Yiting Xiao or apply to the department.",
+   "summary": "The University of Arkansas is seeking a Ph.D. student to conduct funded research in environmental remediation, renewable energy, and waste valorization. The position provides a stipend of over $33,000, a full tuition waiver, and health insurance starting in Spring 2027.",
+   "url": "https://www.threads.com/@jobnewstimescom/post/DfsVCGJI5NQ/funded-ph-d-graduate-assistantship-in-biological-agricultural-engineering-at",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "039f45103783",
+   "title": "Three MS Graduate Research Assistantships in Geothermal Exploration",
+   "university": "New Mexico State University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "New Mexico",
+   "degree": "MS",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Two funded MS positions are available at New Mexico State University focusing on geothermal exploration, structural geology, geophysics, petrophysics, and travertine dating. Students will gain hands-on research experience in energy resource exploration and related Earth science methodologies.",
+   "url": "https://findajob.agu.org/jobs/geochemistry/academia",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "0f3471633081",
+   "title": "Funded Ph.D. Positions in Earth Sciences",
+   "university": "The Ohio State University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Ohio",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Shang Group at The Ohio State University is seeking PhD students to study Earth and life systems through laboratory experiments, theoretical modeling, computational simulations, and AI applications. Selected researchers will receive full funding support.",
+   "url": "https://findajob.agu.org/jobs/geochemistry/academia",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "8c3a99349b50",
+   "title": "PhD assistantships (Teaching and Research assistant positions)",
+   "university": "Syracuse University",
+   "department": "Department of Earth and Environmental Sciences",
+   "advisor": "",
+   "city": "",
+   "state": "New York",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Department of Earth and Environmental Sciences at Syracuse University invites applications for its PhD program, with both teaching and research assistantships available. Students will engage in advanced environmental and geological research projects.",
+   "url": "https://findajob.agu.org/jobs/geochemistry/academia",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "fc9ba342331d",
+   "title": "Multiple Ph.D. positions in Earth and Atmospheric Sciences",
+   "university": "Cornell University",
+   "department": "Department of Earth and Atmospheric Sciences",
+   "advisor": "",
+   "city": "",
+   "state": "New York",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Department of Earth and Atmospheric Sciences at Cornell University is offering multiple PhD student projects beginning in Fall 2027. Students will work across diverse topics within earth sciences, receiving comprehensive support.",
+   "url": "https://findajob.agu.org/jobs/geochemistry/academia",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
   },
   {
    "id": "c3c04aafeca7",
@@ -1888,38 +2036,6 @@
    "confidence": 1.0
   },
   {
-   "id": "ba9a3da8fb7c",
-   "title": "USDA-ARS Soil Health Alliance for Research and Engagement Fellowship",
-   "university": "USDA Agricultural Research Service",
-   "department": "Agricultural Research Service",
-   "advisor": "Heathcliffe Riday",
-   "city": "Madison",
-   "state": "Wisconsin",
-   "degree": "MS or PhD",
-   "field": "Soil Science",
-   "topics": [
-    "soil health",
-    "agricultural research",
-    "on-farm implementation"
-   ],
-   "funding_status": "Funded",
-   "funding": "$5,250.00 – $6,250.00 Monthly",
-   "deadline": "2026-12-18",
-   "deadline_note": "Applications are reviewed on a rolling-basis",
-   "start_term": "",
-   "international": "US citizens / permanent residents only",
-   "how_to_apply": "Apply through the online Zintellect opportunity posting referenced in the details section.",
-   "summary": "This fellowship provides an opportunity to engage in soil health research and translate management practices into on-farm implementation with the USDA-ARS in Madison, Wisconsin. The researcher will collaborate with multi-institutional partners to support farmer-led research and communicate findings to stakeholders.",
-   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120340",
-   "sources": [
-    "Texas A&M Natural Resources Job Board"
-   ],
-   "first_seen": "2026-11-28",
-   "last_checked": "2026-11-28",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
    "id": "ff650f6ac62c",
    "title": "PhD & MS Student Positions in Land-Sea Connectivity & Remote Sensing",
    "university": "Cleveland State University",
@@ -1951,6 +2067,38 @@
    "last_checked": "2026-11-28",
    "checked_by": "AI",
    "confidence": 0.95
+  },
+  {
+   "id": "ba9a3da8fb7c",
+   "title": "USDA-ARS Soil Health Alliance for Research and Engagement Fellowship",
+   "university": "USDA Agricultural Research Service",
+   "department": "Agricultural Research Service",
+   "advisor": "Heathcliffe Riday",
+   "city": "Madison",
+   "state": "Wisconsin",
+   "degree": "MS or PhD",
+   "field": "Soil Science",
+   "topics": [
+    "soil health",
+    "agricultural research",
+    "on-farm implementation"
+   ],
+   "funding_status": "Funded",
+   "funding": "$5,250.00 – $6,250.00 Monthly",
+   "deadline": "2026-12-18",
+   "deadline_note": "Applications are reviewed on a rolling-basis",
+   "start_term": "",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Apply through the online Zintellect opportunity posting referenced in the details section.",
+   "summary": "This fellowship provides an opportunity to engage in soil health research and translate management practices into on-farm implementation with the USDA-ARS in Madison, Wisconsin. The researcher will collaborate with multi-institutional partners to support farmer-led research and communicate findings to stakeholders.",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120340",
+   "sources": [
+    "Texas A&M Natural Resources Job Board"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.9
   },
   {
    "id": "9d381bb45a44",
@@ -2025,6 +2173,69 @@
    "also_at": [
     "https://careers.asce.org/job/608591/graduate-research-assistantships-in-ai-and-remote-sensing-for-water-resources"
    ]
+  },
+  {
+   "id": "329a05debf1b",
+   "title": "PhD Position in Adaptive Socio-Physical Infrastructure",
+   "university": "University of Colorado Boulder",
+   "department": "Department of Civil, Environmental, and Architectural Engineering",
+   "advisor": "Raul Rincon",
+   "city": "Boulder",
+   "state": "Colorado",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "Infrastructure Resilience",
+    "Natural Hazards",
+    "Computational Modeling"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded assistantship.",
+   "deadline": "2026-12-15",
+   "deadline_note": "Dec 15 for domestic; Dec 1 for international",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Apply to the CEAE PhD program and email Raul Rincon with your CV and research statement.",
+   "summary": "The Adaptive Socio-Physical Infrastructure Lab at the University of Colorado Boulder is seeking a PhD student to develop computational methods for modeling infrastructure and environmental stressors. The position is fully funded and involves probabilistic modeling and natural hazard resilience.",
+   "url": "https://www.inested.com/pub/scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "b0a0b02d4f35",
+   "title": "PhD Student Opportunity in Marine Biogeochemistry",
+   "university": "University of South Florida",
+   "department": "",
+   "advisor": "Weiyi Tang",
+   "city": "Tampa",
+   "state": "Florida",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "marine biogeochemistry",
+    "oceanography"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "deadline": "2026-12-15",
+   "deadline_note": "Apply by December 15",
+   "start_term": "Fall",
+   "international": "Not stated",
+   "how_to_apply": "Submit an application online through the university admissions portal.",
+   "summary": "A PhD position is available in Weiyi Tang's lab focusing on marine biogeochemistry research. Prospective students must apply by December 15 for Fall admission.",
+   "url": "https://www.us-ocb.org/student-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
   },
   {
    "id": "af0435b7835f",
@@ -2158,69 +2369,6 @@
    "last_checked": "2026-11-28",
    "checked_by": "AI",
    "confidence": 1.0
-  },
-  {
-   "id": "b0a0b02d4f35",
-   "title": "PhD Student Opportunity in Marine Biogeochemistry",
-   "university": "University of South Florida",
-   "department": "",
-   "advisor": "Weiyi Tang",
-   "city": "Tampa",
-   "state": "Florida",
-   "degree": "PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [
-    "marine biogeochemistry",
-    "oceanography"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "deadline": "2026-12-15",
-   "deadline_note": "Apply by December 15",
-   "start_term": "Fall",
-   "international": "Not stated",
-   "how_to_apply": "Submit an application online through the university admissions portal.",
-   "summary": "A PhD position is available in Weiyi Tang's lab focusing on marine biogeochemistry research. Prospective students must apply by December 15 for Fall admission.",
-   "url": "https://www.us-ocb.org/student-opportunities",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-11-28",
-   "last_checked": "2026-11-28",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "329a05debf1b",
-   "title": "PhD Position in Adaptive Socio-Physical Infrastructure",
-   "university": "University of Colorado Boulder",
-   "department": "Department of Civil, Environmental, and Architectural Engineering",
-   "advisor": "Raul Rincon",
-   "city": "Boulder",
-   "state": "Colorado",
-   "degree": "PhD",
-   "field": "Agricultural & Biological Engineering",
-   "topics": [
-    "Infrastructure Resilience",
-    "Natural Hazards",
-    "Computational Modeling"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded assistantship.",
-   "deadline": "2026-12-15",
-   "deadline_note": "Dec 15 for domestic; Dec 1 for international",
-   "start_term": "Fall 2027",
-   "international": "Open to international applicants",
-   "how_to_apply": "Apply to the CEAE PhD program and email Raul Rincon with your CV and research statement.",
-   "summary": "The Adaptive Socio-Physical Infrastructure Lab at the University of Colorado Boulder is seeking a PhD student to develop computational methods for modeling infrastructure and environmental stressors. The position is fully funded and involves probabilistic modeling and natural hazard resilience.",
-   "url": "https://www.inested.com/pub/scholarship",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-11-28",
-   "last_checked": "2026-11-28",
-   "checked_by": "AI",
-   "confidence": 0.95
   },
   {
    "id": "961538e56ccf",
@@ -2421,40 +2569,6 @@
    "confidence": 1.0
   },
   {
-   "id": "4b6d985efa06",
-   "title": "Ph.D. Assistantships (3) – Wild Pig Ecology and Damage Management",
-   "university": "University of Georgia",
-   "department": "Warnell School of Forestry & Natural Resources",
-   "advisor": "James Beasley, Travis DeVault, and Jessy Patterson",
-   "city": "Aiken",
-   "state": "South Carolina",
-   "degree": "PhD",
-   "field": "Wildlife & Fisheries",
-   "topics": [
-    "wild pig ecology",
-    "damage management",
-    "spatial ecology",
-    "population dynamics",
-    "wildlife conservation"
-   ],
-   "funding_status": "Funded",
-   "funding": "Commensurate / Negotiable",
-   "deadline": "2026-12-01",
-   "deadline_note": "Application Deadline: 12/01/2026",
-   "start_term": "Summer 2027",
-   "international": "Not stated",
-   "how_to_apply": "Submit a letter of interest, CV, and contact information for three references in a single PDF to Dr. Jessy Patterson.",
-   "summary": "Three PhD positions are available at the University of Georgia to study wild pig ecology, population dynamics, spatial ecology, and damage management. Students will be stationed at the Savannah River Ecology Laboratory in South Carolina and will work as part of an interdisciplinary team.",
-   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120132",
-   "sources": [
-    "Texas A&M Natural Resources Job Board"
-   ],
-   "first_seen": "2026-11-28",
-   "last_checked": "2026-11-28",
-   "checked_by": "AI",
-   "confidence": 1.0
-  },
-  {
    "id": "33c6b73219d0",
    "title": "PhD Position in Agricultural and UAV/Satellite Remote Sensing",
    "university": "University of Georgia",
@@ -2553,6 +2667,40 @@
    "confidence": 0.95
   },
   {
+   "id": "4b6d985efa06",
+   "title": "Ph.D. Assistantships (3) – Wild Pig Ecology and Damage Management",
+   "university": "University of Georgia",
+   "department": "Warnell School of Forestry & Natural Resources",
+   "advisor": "James Beasley, Travis DeVault, and Jessy Patterson",
+   "city": "Aiken",
+   "state": "South Carolina",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "wild pig ecology",
+    "damage management",
+    "spatial ecology",
+    "population dynamics",
+    "wildlife conservation"
+   ],
+   "funding_status": "Funded",
+   "funding": "Commensurate / Negotiable",
+   "deadline": "2026-12-01",
+   "deadline_note": "Application Deadline: 12/01/2026",
+   "start_term": "Summer 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit a letter of interest, CV, and contact information for three references in a single PDF to Dr. Jessy Patterson.",
+   "summary": "Three PhD positions are available at the University of Georgia to study wild pig ecology, population dynamics, spatial ecology, and damage management. Students will be stationed at the Savannah River Ecology Laboratory in South Carolina and will work as part of an interdisciplinary team.",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120132",
+   "sources": [
+    "Texas A&M Natural Resources Job Board"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
    "id": "e926485310b6",
    "title": "Graduate Assistantship (PhD/MS) in Spatial Hydrology or Riverscape Assessment",
    "university": "Texas State University",
@@ -2584,6 +2732,34 @@
    "last_checked": "2026-11-28",
    "checked_by": "AI",
    "confidence": 1.0
+  },
+  {
+   "id": "6b35639865f9",
+   "title": "PhD Researcher in Marine and Environmental Sciences",
+   "university": "Northeastern University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Massachusetts",
+   "degree": "PhD",
+   "field": "Ecology & Conservation",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "deadline": "2026-12-01",
+   "deadline_note": "Due 12/1/26",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Ries Lab at Northeastern University is seeking a PhD student to investigate the impacts of alkalinity enhancement on marine calcification processes. The successful candidate will conduct rigorous experimental research addressing critical marine environmental challenges.",
+   "url": "https://findajob.agu.org/jobs/geochemistry/academia",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
   },
   {
    "id": "f358dce3c6ad",
@@ -2680,6 +2856,138 @@
    "url": "https://jobs.rwfm.tamu.edu/view-job?id=119845",
    "sources": [
     "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "202b724dd58a",
+   "title": "Graduate Research Assistant",
+   "university": "University of Georgia",
+   "department": "",
+   "advisor": "Dr. Brian Irwin",
+   "city": "Athens",
+   "state": "Georgia",
+   "degree": "MS",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Sicklefin Redhorse",
+    "fish monitoring",
+    "stream ecology",
+    "quantitative modeling"
+   ],
+   "funding_status": "Funded",
+   "funding": "Approximately $24,000 / year, plus full tuition waiver and benefits.",
+   "deadline": "2026-11-11",
+   "deadline_note": "Review of materials will begin by 11 November 2026. Open until filled.",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send a cover letter, resume, unofficial transcripts, and contact information for 3 references to Dr. Irwin via email.",
+   "summary": "The student will conduct monitoring and quantitative modeling for Sicklefin Redhorse while collaborating with state and university partners. Responsibilities include fieldwork, data analysis, presenting results, and publishing a peer-reviewed article.",
+   "url": "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/graduate-research-assistant.html",
+   "sources": [
+    "Purdue FNR Job Board"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "f66321372b6d",
+   "title": "PhD Research Position in Wildlife Ecology and Disease",
+   "university": "Michigan State University",
+   "department": "Department of Fisheries and Wildlife",
+   "advisor": "Dr. Sonja Christensen",
+   "city": "East Lansing",
+   "state": "Michigan",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "deer management",
+    "chronic wasting disease",
+    "wildlife ecology",
+    "population modeling"
+   ],
+   "funding_status": "Funded",
+   "funding": "Minimum annual stipend of $34,789 plus full tuition remission and health benefits.",
+   "deadline": "2026-10-30",
+   "deadline_note": "Application deadline was October 30, 2026",
+   "start_term": "January 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Send a cover letter, CV, transcripts, references, and supporting materials as a single PDF to Dr. Sonja Christensen with the subject line Wildlife Health PhD Application.",
+   "summary": "The Christensen Lab at Michigan State University is seeking a doctoral student to evaluate deer population responses and disease outcomes associated with community-based management interventions. The student will use field sampling and quantitative modeling to assess deer density, harvest, demographics, and chronic wasting disease prevalence.",
+   "url": "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/phd-research-position.html",
+   "sources": [
+    "Purdue FNR Job Board"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "0b659cb93ee8",
+   "title": "Graduate Research Assistant (GRA)",
+   "university": "Oklahoma State University",
+   "department": "Department of Entomology and Plant Pathology",
+   "advisor": "Dr. Francisco Ochoa Corona",
+   "city": "Stillwater",
+   "state": "Oklahoma",
+   "degree": "MS",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "topics": [
+    "Plant Pathology",
+    "Bioinformatics",
+    "Microbial Forensics",
+    "Biosecurity"
+   ],
+   "funding_status": "Funded",
+   "funding": "USDA NIFA NextGen PaCoN program",
+   "deadline": "2026-10-16",
+   "deadline_note": "Oct 16, 2026",
+   "start_term": "Spring 2027",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Send an email with the subject PaCoN MSc Application containing a concise expression of interest and an updated CV with three referee contact details to Dr. Francisco Ochoa Corona.",
+   "summary": "Two Master of Science graduate research assistant positions are available at Oklahoma State University focusing on biosecurity, microbial forensics, and bioinformatics. The students will participate in the USDA-NIFA-sponsored Pacific Continental Network project within an interdisciplinary research and training environment.",
+   "url": "https://jobs.apsnet.org/job/graduate-research-assistant-gra-at-oklahoma-state-university-osu-stillwater-oklahoma-1637",
+   "sources": [
+    "APS Plant Pathology Jobs"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-28",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "a183ce93910e",
+   "title": "Graduate Assistantships - STREAM Project",
+   "university": "University of Maine",
+   "department": "Department of Wildlife, Fisheries, and Conservation Biology / School of Food and Agriculture",
+   "advisor": "Rachel Schattman, Christina Murphy, and Noah Charney",
+   "city": "Orono",
+   "state": "Maine",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "floodplain mapping",
+    "hydrologic modeling",
+    "GIS",
+    "watershed science"
+   ],
+   "funding_status": "Funded",
+   "funding": "Minimum $28,000 MS / $31,333.33 PhD per year, minimum 65% of medical insurance for students and 50% for one dependent, minimum 50% of dental insurance, and minimum 13 credit hours of tuition.",
+   "deadline": "2026-09-30",
+   "deadline_note": "Application deadline: September 30, 2026",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Please send a cover letter, CV, transcripts, and three references via the provided Google Form link.",
+   "summary": "Students will develop mapped floodplains in rural and low-population areas of Maine using high-resolution elevation data and advanced modeling techniques. The positions involve community engagement, participatory research, and frequent coordination with state and federal agencies.",
+   "url": "https://umaine.edu/mainecoopunit/positions-available/",
+   "sources": [
+    "University of Maine Cooperative Fish & Wildlife Unit"
    ],
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-28",

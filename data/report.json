@@ -2,16 +2,16 @@
  "date": "2026-11-28",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 81,
- "minutes": 9.2,
+ "listings": 91,
+ "minutes": 2.7,
  "stats": {
-  "opened": 155,
+  "opened": 62,
   "unchanged": 0,
-  "ai_checks": 97,
+  "ai_checks": 18,
   "rule_checks": 0,
-  "published_pages": 20,
-  "rejected_pages": 77,
-  "fetch_errors": 58,
+  "published_pages": 6,
+  "rejected_pages": 12,
+  "fetch_errors": 44,
   "carried_over": 0
  },
  "sources": {
@@ -113,14 +113,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 121,
+   "candidates": 115,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): PhD position in Agricultural Science",
-  "low confidence (0.30): PhD Position: Ecology of Waterway Management",
-  "low confidence (0.50): Graduate (M.S.) position in forest dynamics and landscape ch"
+  "deadline long past: M.S. Position in Social Insect Immunity",
+  "deadline long past: PhD Graduate Research Assistantship: eDNA Monitoring and Co-",
+  "deadline long past: PhD Assistantship in Carnivore-Livestock Interactions and Ra",
+  "low confidence (0.50): Graduate Students (Master's or PhD) – Whelan Lab",
+  "low confidence (0.40): Tenure-track Assistant Professor position in Hydrologic Syst"
  ]
 }

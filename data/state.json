@@ -1185,7 +1185,7 @@
    "checked": "2026-11-28",
    "hash": "a8bfcd39c4bc53e8",
    "fails": 0,
-   "reason": "This is a full-time staff job (Assistant Farm Manager) rather than a graduate student position, and its deadline has already passed.",
+   "reason": "This is a full-time staff job (Assistant Farm Manager) rather than a graduate student position.",
    "checked_by": "AI"
   },
   "https://jobs.rwfm.tamu.edu/view-job?id=120102": {
@@ -1469,11 +1469,11 @@
    "title": "PhD Research Position",
    "source": "Purdue FNR Job Board",
    "kind": "posting",
-   "status": "rejected",
+   "status": "published",
    "checked": "2026-11-28",
    "hash": "91d06583bf74e3eb",
    "fails": 0,
-   "reason": "The page describes an open PhD research assistantship at a US university with a specific deadline in the future relative to today's date.",
+   "reason": "The page describes a funded PhD position at Michigan State University starting in January 2027, and although the deadline has passed recently, it meets the inclusion criteria for graduate openings wit",
    "checked_by": "AI"
   },
   "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/graduate-research-assistant.html": {
@@ -1481,11 +1481,11 @@
    "title": "Graduate Research Assistant",
    "source": "Purdue FNR Job Board",
    "kind": "posting",
-   "status": "rejected",
+   "status": "published",
    "checked": "2026-11-28",
    "hash": "d0243b44f812b579",
    "fails": 0,
-   "reason": "The application deadline was 2026-11-11, which has passed relative to today's date of 2026-11-28.",
+   "reason": "The page describes a single funded MS graduate research assistantship at the University of Georgia within the application window.",
    "checked_by": "AI"
   },
   "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/masters-position.html": {
@@ -1553,11 +1553,11 @@
    "title": "Graduate Research Assistant (GRA) at Oklahoma State University (OSU)",
    "source": "APS Plant Pathology Jobs",
    "kind": "posting",
-   "status": "rejected",
+   "status": "published",
    "checked": "2026-11-28",
-   "hash": "c45d3af5f1d40fd4",
+   "hash": "3874459dcb58799e",
    "fails": 0,
-   "reason": "The page describes a specific graduate assistantship opening at a US university, though the deadline has technically passed, the posting itself is clearly targeted at graduate students.",
+   "reason": "The page describes a specific graduate student assistantship opening at a US university in an eligible field with an acceptable past deadline.",
    "checked_by": "AI"
   },
   "https://jobs.apsnet.org/job/ph-d-student-positions-in-plant-pathology-at-university-of-florida-gainesville-florida-1636": {
@@ -1773,7 +1773,7 @@
    "checked": "2026-11-28",
    "hash": "0a2dd930de4cb02f",
    "fails": 0,
-   "reason": "The deadline of April 30, 2025 has passed, making this position closed based on today's date of November 28, 2026. However, the schema requires capturing the details if it represents a position postin",
+   "reason": "The page describes a specific funded MS position at a US university with a stated application deadline.",
    "checked_by": "AI"
   },
   "https://mail-archive.com/ecolog-l@community.esa.org/msg01506.html": {
@@ -1905,7 +1905,7 @@
    "checked": "2026-11-28",
    "hash": "6f16ef616acab7e5",
    "fails": 0,
-   "reason": "The page describes research grants for plant-related studies rather than a specific graduate student assistantship or position opening, and the deadline has already passed.",
+   "reason": "The page describes research grants for plant research rather than a specific graduate student position or assistantship.",
    "checked_by": "AI"
   },
   "https://mail-archive.com/ecolog-l@community.esa.org/msg01444.html": {
@@ -2085,7 +2085,7 @@
    "checked": "2026-11-28",
    "hash": "8942e76a829c4340",
    "fails": 0,
-   "reason": "The position is located at the University of Zurich in Switzerland, which is outside the United States, and the deadline has already passed.",
+   "reason": "The position is located at the University of Zurich in Switzerland, which is outside the United States.",
    "checked_by": "AI"
   },
   "https://evol.mcmaster.ca/brian/evoldir/GradStudentPositions//StockholmU.EpidemiologyMeetsSexualSelection": {
@@ -2409,7 +2409,7 @@
    "checked": "2026-11-28",
    "hash": "362777a04ddc341c",
    "fails": 0,
-   "reason": "The page describes a specific funded PhD assistantship in North Carolina with an explicit application deadline that has passed relative to the current date, but the position meets all criteria and is ",
+   "reason": "The page describes a single funded PhD graduate research assistantship at North Carolina State University within the field of wildlife and fisheries, and includes all necessary details for a valid pos",
    "checked_by": "AI"
   },
   "https://evol.mcmaster.ca/brian/evoldir/GradStudentPositions//ULille.IntegrativeEvolutionaryBiology": {
@@ -2489,11 +2489,11 @@
    "title": "Positions Available - USGS Maine Cooperative Fish and Wildlife Research Unit - University of Maine",
    "source": "University of Maine Cooperative Fish & Wildlife Unit",
    "kind": "page",
-   "status": "rejected",
+   "status": "published",
    "checked": "2026-11-28",
    "hash": "ab0a104249a023ce",
    "fails": 0,
-   "reason": "The page describes graduate assistantships for MS or PhD students at the University of Maine with an application deadline in the past (September 30, 2026), but since today is November 28, 2026, the po",
+   "reason": "The page lists funded graduate assistantships for MS and PhD students at the University of Maine focused on hydrological modeling and flood hazard assessment.",
    "checked_by": "AI"
   },
   "https://clemson.edu/cafls/plant-environmental-sciences/students/assistantships.html": {
@@ -2571,7 +2571,7 @@
   "https://applykite.com/search/positions/phd/united-states/ecology": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/ecology",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2611,7 +2611,7 @@
   "https://applykite.com/positions/funded-phd-assistantship-in-urban-forestry-wood-resources-and-decision-support-91o5ktfzgl": {
    "url": "https://www.applykite.com/positions/funded-phd-assistantship-in-urban-forestry-wood-resources-and-decision-support-91o5ktfzgl",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2624,22 +2624,10 @@
    "last_error": "blocked by robots.txt",
    "source": "Web search"
   },
-  "https://conservationopportunity.org/en/opp-ads/m-s-graduate-assistantship-urban-trees-community-greening-and-watershed-restoration": {
-   "url": "https://conservationopportunity.org/en/opp-ads/m-s-graduate-assistantship-urban-trees-community-greening-and-watershed-restoration",
-   "title": "Urban Trees, Community Greening, and Watershed Restoration",
-   "source": "Web search",
-   "kind": "page",
-   "status": "rejected",
-   "checked": "2026-11-28",
-   "hash": "cfd945dea5fcebba",
-   "fails": 0,
-   "reason": "The application deadline of November 15, 2026 has passed relative to today's date of November 28, 2026, so the position is expired.",
-   "checked_by": "AI"
-  },
   "https://applykite.com/positions/forest-science-phd-program-in-ecology-silviculture-natural-resources-and-forest-biology-ov5jok51mi": {
    "url": "https://www.applykite.com/positions/forest-science-phd-program-in-ecology-silviculture-natural-resources-and-forest-biology-ov5jok51mi",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2659,7 +2647,7 @@
   "https://applykite.com/positions/phd-or-ms-graduate-research-assistantship-in-cinnamon-teal-movement-ecology-h597wo11ty": {
    "url": "https://www.applykite.com/positions/phd-or-ms-graduate-research-assistantship-in-cinnamon-teal-movement-ecology-h597wo11ty",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2667,7 +2655,7 @@
   "https://applykite.com/positions/phd-graduate-research-assistantship-in-water-quality-environmental-ai-and-environmental-engineering-at-university-of-florida-u8jh3834by": {
    "url": "https://www.applykite.com/positions/phd-graduate-research-assistantship-in-water-quality-environmental-ai-and-environmental-engineering-at-university-of-florida-u8jh3834by",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2675,7 +2663,7 @@
   "https://applykite.com/positions/phd-or-ms-graduate-assistantship-in-fisheries-invasive-carp-and-native-fish-ecology-4otv9qlfs8": {
    "url": "https://www.applykite.com/positions/phd-or-ms-graduate-assistantship-in-fisheries-invasive-carp-and-native-fish-ecology-4otv9qlfs8",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2683,7 +2671,7 @@
   "https://applykite.com/positions/fully-funded-phd-assistantship-in-geography-or-urban-planning-on-gas-fuel-deliveries-and-backup-generation-cptkbtprd3": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-assistantship-in-geography-or-urban-planning-on-gas-fuel-deliveries-and-backup-generation-cptkbtprd3",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2691,7 +2679,7 @@
   "https://applykite.com/positions/ms-or-phd-assistantship-in-parks-recreation-and-tourism-management-at-north-carolina-state-university-w6nz1lfsz2": {
    "url": "https://www.applykite.com/positions/ms-or-phd-assistantship-in-parks-recreation-and-tourism-management-at-north-carolina-state-university-w6nz1lfsz2",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2699,7 +2687,7 @@
   "https://applykite.com/positions/ms-or-phd-assistantship-in-food-safety-and-applied-microbiology-4afgyccbtw": {
    "url": "https://www.applykite.com/positions/ms-or-phd-assistantship-in-food-safety-and-applied-microbiology-4afgyccbtw",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2715,7 +2703,7 @@
   "https://applykite.com/search/positions/phd/all/remote-sensing": {
    "url": "https://www.applykite.com/search/positions/phd/all/remote-sensing",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2735,7 +2723,7 @@
   "https://applykite.com/search/positions/master/united-states/remote-sensing": {
    "url": "https://www.applykite.com/search/positions/master/united-states/remote-sensing",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2743,7 +2731,7 @@
   "https://applykite.com/positions/fall-2027-phd-in-forest-ecology-remote-sensing-soil-ecology-and-ecosystem-function-at-university-of-texas-at-el-paso-4r884tzt60": {
    "url": "https://www.applykite.com/positions/fall-2027-phd-in-forest-ecology-remote-sensing-soil-ecology-and-ecosystem-function-at-university-of-texas-at-el-paso-4r884tzt60",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2755,9 +2743,9 @@
    "kind": "page",
    "status": "rejected",
    "checked": "2026-11-28",
-   "hash": "c4c5f2d55af275e6",
+   "hash": "63d6d4a73a72e529",
    "fails": 0,
-   "reason": "The page describes an open PhD assistantship project at Colorado State University with a past deadline, making it expired under current date rules, but it meets all criteria for a graduate position po",
+   "reason": "The page describes a fully funded PhD graduate assistantship at Colorado State University with a specific start date and application instructions.",
    "checked_by": "AI"
   },
   "https://damonlesmeister.com/students-collaborators.html": {
@@ -2779,21 +2767,9 @@
    "kind": "page",
    "status": "rejected",
    "checked": "2026-11-28",
-   "hash": "04bfd64bbedabf10",
+   "hash": "81d93f5baea84d6c",
    "fails": 0,
-   "reason": "The page indicates that this is an archived job with an application deadline of November 15, 2026, which has already passed as of today's date (November 28, 2026).",
-   "checked_by": "AI"
-  },
-  "https://sites.ua.edu/rlearley/prospective-students": {
-   "url": "https://sites.ua.edu/rlearley/prospective-students",
-   "title": "Prospective Students – The Earley Lab",
-   "source": "Web search",
-   "kind": "page",
-   "status": "rejected",
-   "checked": "2026-11-28",
-   "hash": "804b3dbb113f805c",
-   "fails": 0,
-   "reason": "The page is a general prospective student recruitment page for a specific lab rather than an advertisement for a specific open funded position with a deadline.",
+   "reason": "The page describes an archived job posting with a past deadline of November 15, 2026, which is more than 120 days before today's date of November 28, 2026.",
    "checked_by": "AI"
   },
   "https://gsb.stanford.edu/faculty-research/case-studies/forestry-timberland-impact-investment-analysis": {
@@ -2823,7 +2799,7 @@
   "https://applykite.com/positions/phd-in-forest-ecology-and-management-at-the-university-of-alabama-92jjql7cbn": {
    "url": "https://www.applykite.com/positions/phd-in-forest-ecology-and-management-at-the-university-of-alabama-92jjql7cbn",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2831,7 +2807,7 @@
   "https://careers.wildlife.org/job/graduate-research-assistantship-phd-or-ms-cinnamon-teal-movement-ecology/86691484": {
    "url": "https://careers.wildlife.org/job/graduate-research-assistantship-phd-or-ms-cinnamon-teal-movement-ecology/86691484",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2851,7 +2827,7 @@
   "https://iufro.org/fellowships/msu-forestry-distinguished-doctoral-fellows-program": {
    "url": "https://www.iufro.org/fellowships/msu-forestry-distinguished-doctoral-fellows-program",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "blocked by robots.txt",
    "source": "Web search"
@@ -2859,7 +2835,7 @@
   "https://applykite.com/scholarships/funded-masters-opportunities-in-public-policy-natural-resources-development-and-agricultural-research-in-the-united-states-ogmqrbt435": {
    "url": "https://www.applykite.com/scholarships/funded-masters-opportunities-in-public-policy-natural-resources-development-and-agricultural-research-in-the-united-states-ogmqrbt435",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2867,7 +2843,7 @@
   "https://applykite.com/search/positions/phd/united-states/econometrics": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/econometrics",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2875,7 +2851,7 @@
   "https://applykite.com/positions/funded-phd-and-msc-graduate-openings-in-natural-resources-and-fisheries-at-the-university-of-vermont-x8ffoyep0c": {
    "url": "https://www.applykite.com/positions/funded-phd-and-msc-graduate-openings-in-natural-resources-and-fisheries-at-the-university-of-vermont-x8ffoyep0c",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2895,7 +2871,7 @@
   "https://endoffire.com/press/2009-ieee-spectrum.pdf": {
    "url": "https://endoffire.com/press/2009-ieee-spectrum.pdf",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "page too large",
    "source": "Web search"
@@ -2927,7 +2903,7 @@
   "https://careers.wildlife.org/job/graduate-research-assistantship-ms/86953693": {
    "url": "https://careers.wildlife.org/job/graduate-research-assistantship-ms/86953693",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2935,7 +2911,7 @@
   "https://owlindex.com/service-explorer/phd-explorer/details/ff895506-7403-4182-8a41-7cfc602ae761?category-drop=56dfd613-b876-4cdb-b99c-dcea1137c2d8": {
    "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/ff895506-7403-4182-8a41-7cfc602ae761?category-drop=56dfd613-b876-4cdb-b99c-dcea1137c2d8",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2943,7 +2919,7 @@
   "https://applykite.com/positions/phd-graduate-assistantship-in-invasive-cattail-treatment-and-prairie-wetland-ecology-6tgqw6of2r": {
    "url": "https://www.applykite.com/positions/phd-graduate-assistantship-in-invasive-cattail-treatment-and-prairie-wetland-ecology-6tgqw6of2r",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2975,7 +2951,7 @@
   "https://applykite.com/positions/phd-positions-in-fish-ecology-at-purdue-university-vx4ak6utuq": {
    "url": "https://www.applykite.com/positions/phd-positions-in-fish-ecology-at-purdue-university-vx4ak6utuq",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2983,7 +2959,7 @@
   "https://applykite.com/positions/phd-positions-in-sustainable-aquaculture-and-electrochemistry-r0c5ylwm4j": {
    "url": "https://www.applykite.com/positions/phd-positions-in-sustainable-aquaculture-and-electrochemistry-r0c5ylwm4j",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2991,7 +2967,7 @@
   "https://applykite.com/positions/phdms-graduate-assistantships-in-fisheries-conservation-at-the-university-of-illinois-gh890ysofq": {
    "url": "https://www.applykite.com/positions/phdms-graduate-assistantships-in-fisheries-conservation-at-the-university-of-illinois-gh890ysofq",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -2999,7 +2975,7 @@
   "https://applykite.com/positions/fully-funded-phd-in-protection-of-aquatic-ecosystems-and-fishery-english-taught-masters-in-fishery-and-protection-of-waters-8c9z95nfni": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-in-protection-of-aquatic-ecosystems-and-fishery-english-taught-masters-in-fishery-and-protection-of-waters-8c9z95nfni",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3019,7 +2995,7 @@
   "https://applykite.com/positions/fully-funded-ms-or-phd-position-in-fish-ecology-at-the-ohio-state-university-vi0y3qty7t": {
    "url": "https://www.applykite.com/positions/fully-funded-ms-or-phd-position-in-fish-ecology-at-the-ohio-state-university-vi0y3qty7t",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3219,7 +3195,7 @@
   "https://owlindex.com/service-explorer/master-explorer/details/48dcc1ff-2857-473e-82b1-e1e98fd24460": {
    "url": "https://www.owlindex.com/service-explorer/master-explorer/details/48dcc1ff-2857-473e-82b1-e1e98fd24460",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3227,7 +3203,7 @@
   "https://applykite.com/positions/fully-funded-masters-or-phd-graduate-research-assistantship-in-microbial-contributions-to-soil-formation-in-lunar-and-martian-regolith-mhon6g8tp6": {
    "url": "https://www.applykite.com/positions/fully-funded-masters-or-phd-graduate-research-assistantship-in-microbial-contributions-to-soil-formation-in-lunar-and-martian-regolith-mhon6g8tp6",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3283,7 +3259,7 @@
   "https://slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand": {
    "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 404",
    "source": "Web search"
@@ -3291,7 +3267,7 @@
   "https://applykite.com/search/positions/phd/luxembourg/agriculture": {
    "url": "https://www.applykite.com/search/positions/phd/luxembourg/agriculture",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3335,7 +3311,7 @@
   "https://scholarshiptab.com/scholarships/7-fully-funded-phd-student-positions-computational-experimental-plant-sciences-2027": {
    "url": "https://www.scholarshiptab.com/scholarships/7-fully-funded-phd-student-positions-computational-experimental-plant-sciences-2027",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3439,7 +3415,7 @@
   "https://owlindex.com/academic-research-opportunities/hop-pathology-breeding-master-science-graduate-research-assistantship/1fb8f45d-8e38-468c-ac20-b300ef1dcfe0": {
    "url": "https://www.owlindex.com/academic-research-opportunities/hop-pathology-breeding-master-science-graduate-research-assistantship/1fb8f45d-8e38-468c-ac20-b300ef1dcfe0",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3471,7 +3447,7 @@
   "https://tamus.wd1.myworkdayjobs.com/en-US/ETAMU_Student_Employment/job/Work-study-or-Student-Worker--CASNR-Equine-Farm_R-099091": {
    "url": "https://tamus.wd1.myworkdayjobs.com/en-US/ETAMU_Student_Employment/job/Work-study-or-Student-Worker--CASNR-Equine-Farm_R-099091",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 429",
    "source": "Web search"
@@ -3485,7 +3461,7 @@
    "checked": "2026-11-28",
    "hash": "395033beb43c0b13",
    "fails": 0,
-   "reason": "All listed graduate assistantship positions have deadlines in the past relative to the current date of November 28, 2026.",
+   "reason": "The listed graduate assistantship positions are administrative or student affairs roles that do not relate to agriculture, forestry, natural resources, ecology, or other eligible scientific or environ",
    "checked_by": "AI"
   },
   "https://cals.cornell.edu/animal-science": {
@@ -3515,7 +3491,7 @@
   "https://applykite.com/search/positions/master/united-states/food-science": {
    "url": "https://www.applykite.com/search/positions/master/united-states/food-science",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3619,38 +3595,30 @@
   "https://applykite.com/positions/phd-in-agricultural-and-resource-economics-at-the-university-of-california-berkeley-orqtauha3w": {
    "url": "https://www.applykite.com/positions/phd-in-agricultural-and-resource-economics-at-the-university-of-california-berkeley-orqtauha3w",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
   },
-  "https://agecon.uga.edu/graduate/prospective/Admissions.html": {
-   "url": "https://agecon.uga.edu/graduate/prospective/Admissions.html",
-   "title": "Admissions - Graduate | Agricultural & Applied Economics",
-   "source": "Web search",
-   "kind": "page",
-   "status": "rejected",
-   "checked": "2026-11-28",
-   "hash": "7b50c5ce818063f4",
-   "fails": 0,
-   "reason": "This is a general departmental admissions page outlining application requirements and deadlines rather than a specific graduate position posting for a project or lab.",
-   "checked_by": "AI"
-  },
   "https://applykite.com/positions/fully-funded-phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-usm94fsr0t": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-usm94fsr0t",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
   },
   "https://threads.com/@jobnewstimescom/post/DfsVCGJI5NQ/funded-ph-d-graduate-assistantship-in-biological-agricultural-engineering-at": {
    "url": "https://www.threads.com/@jobnewstimescom/post/DfsVCGJI5NQ/funded-ph-d-graduate-assistantship-in-biological-agricultural-engineering-at",
-   "status": "error",
-   "fails": 1,
+   "title": "Funded Ph.D. Graduate Assistantship in Biological & Agricultural Engineering at the University of Arkansas The University of Arkansas seeks motivated Ph.D. students for funded research in environmenta",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-11-28",
-   "last_error": "blocked by robots.txt",
-   "source": "Web search"
+   "hash": "7664a35f7aaed5af",
+   "fails": 0,
+   "reason": "The page describes a specific funded Ph.D. assistantship in biological and agricultural engineering at the University of Arkansas starting in Spring 2027.",
+   "checked_by": "AI"
   },
   "https://jobs.rwfm.tamu.edu/view-job?id=119468": {
    "url": "https://jobs.rwfm.tamu.edu/view-job?id=119468",
@@ -3679,7 +3647,7 @@
   "https://findajob.agu.org/jobs/hydrology/student-graduate/north-america": {
    "url": "https://findajob.agu.org/jobs/hydrology/student-graduate/north-america",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3705,13 +3673,13 @@
    "checked": "2026-11-28",
    "hash": "f21ea9f3a6513f05",
    "fails": 0,
-   "reason": "The page is a job board listing mostly international positions, postdocs, faculty roles, and expired deadlines, with no eligible open US graduate student positions.",
+   "reason": "The page lists several positions globally, but only one is located at a US university, though it is a faculty position rather than a graduate student position.",
    "checked_by": "AI"
   },
   "https://applykite.com/positions/fully-funded-phd-in-remote-sensing-of-species-assembly-in-tropical-dry-forests-4cepuf7xo0": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-in-remote-sensing-of-species-assembly-in-tropical-dry-forests-4cepuf7xo0",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3719,7 +3687,7 @@
   "https://applykite.com/search/positions/phd/united-states/spatial-analysis": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/spatial-analysis",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3727,7 +3695,7 @@
   "https://applykite.com/positions/phd-research-fellow-in-remote-sensing-and-modelling-of-alpine-vegetation-change-btj1sp7crk": {
    "url": "https://www.applykite.com/positions/phd-research-fellow-in-remote-sensing-and-modelling-of-alpine-vegetation-change-btj1sp7crk",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3735,7 +3703,7 @@
   "https://applykite.com/positions/masters-student-opportunity-in-precision-agriculture-ai-and-remote-sensing-at-montana-state-university-mxi8ebzpp0": {
    "url": "https://www.applykite.com/positions/masters-student-opportunity-in-precision-agriculture-ai-and-remote-sensing-at-montana-state-university-mxi8ebzpp0",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3888,18 +3856,6 @@
    "reason": "The university and position are located in the Netherlands, which is outside the United States.",
    "checked_by": "AI"
   },
-  "https://eeb.uconn.edu/2026/11/09/graduate-m-s-position-in-forest-dynamics-and-landscape-change-of-pinyon-juniper-woodlands": {
-   "url": "https://eeb.uconn.edu/2026/11/09/graduate-m-s-position-in-forest-dynamics-and-landscape-change-of-pinyon-juniper-woodlands",
-   "title": "Graduate (M.S.) position in forest dynamics and landscape change ...",
-   "source": "Web search",
-   "kind": "page",
-   "status": "rejected",
-   "checked": "2026-11-28",
-   "hash": "4eb31eca176043d1",
-   "fails": 0,
-   "reason": "The page describes a funded M.S. assistantship position at the University of Nevada, Reno, though the application deadline of November 20 has passed relative to today's date.",
-   "checked_by": "AI"
-  },
   "https://owlindex.com/academic-research-opportunities/fully-funded-phd-research-assistantship-nutrient-management-university/5ef15456-8cd7-4720-b47d-02ef10c59436": {
    "url": "https://www.owlindex.com/academic-research-opportunities/fully-funded-phd-research-assistantship-nutrient-management-university/5ef15456-8cd7-4720-b47d-02ef10c59436",
    "status": "error",
@@ -3923,7 +3879,7 @@
   "https://applykite.com/positions/phd-student-in-forest-soil-biogeochemistry-and-nitrogen-cycling-at-the-university-of-maine-wv0hjey69t": {
    "url": "https://www.applykite.com/positions/phd-student-in-forest-soil-biogeochemistry-and-nitrogen-cycling-at-the-university-of-maine-wv0hjey69t",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -4010,18 +3966,6 @@
    "hash": "9ddf3ca0a621e2f0",
    "fails": 0,
    "reason": "The page is a directory listing current graduate students in the plant breeding department rather than an active position posting.",
-   "checked_by": "AI"
-  },
-  "https://academictransfer.com/en/jobs/364928/phd-position-biodiversity-for-nature-inclusive-dairy-farming": {
-   "url": "https://www.academictransfer.com/en/jobs/364928/phd-position-biodiversity-for-nature-inclusive-dairy-farming",
-   "title": "PhD Position: Biodiversity for Nature-Inclusive Dairy Farming — Radboud University — AcademicTransfer",
-   "source": "Web search",
-   "kind": "page",
-   "status": "rejected",
-   "checked": "2026-11-28",
-   "hash": "dfba9b92d6af6476",
-   "fails": 0,
-   "reason": "The position is located in the Netherlands, which is outside the United States, and the deadline has already passed.",
    "checked_by": "AI"
   },
   "https://openopportunities.org/opportunities/maximizing-use-of-fresh-grass-for-dairy-cows-phd-fellowship-at-aarhus-university": {
@@ -4131,7 +4075,7 @@
   "https://applykite.com/positions/fully-funded-ms-economics-research-assistantship-in-agricultural-conservation-and-sustainable-crop-livestock-systems-sh72gywyiw": {
    "url": "https://www.applykite.com/positions/fully-funded-ms-economics-research-assistantship-in-agricultural-conservation-and-sustainable-crop-livestock-systems-sh72gywyiw",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -4182,18 +4126,6 @@
    "hash": "eef6d0840ce04d2c",
    "fails": 0,
    "reason": "The page is a showcase of past and present graduate student spotlights rather than an active graduate position posting.",
-   "checked_by": "AI"
-  },
-  "https://conservationjobboard.com/job-listing-graduate-assistantship-phdms-in-spatial-hydrology-or-riverscape-assessment-san-marcos-texas/6624640381": {
-   "url": "https://www.conservationjobboard.com/job-listing-graduate-assistantship-phdms-in-spatial-hydrology-or-riverscape-assessment-san-marcos-texas/6624640381",
-   "title": "Job Listing - Graduate Assistantship (PhD/MS) in Spatial Hydrology or Riverscape Assessment in San Marcos, Texas",
-   "source": "Web search",
-   "kind": "page",
-   "status": "rejected",
-   "checked": "2026-11-28",
-   "hash": "e8c16a132fec0b5c",
-   "fails": 0,
-   "reason": "The page states that this job has expired.",
    "checked_by": "AI"
   },
   "https://simmons.edu/admission-aid/financial-aid/scholarships/sshp-graduate-student-assistantship": {
@@ -4252,25 +4184,17 @@
    "reason": "The page is a general lab recruitment and interest page for prospective graduate students rather than a specific open position posting.",
    "checked_by": "AI"
   },
-  "https://ourscienceisfab.com/join": {
-   "url": "https://www.ourscienceisfab.com/join",
-   "title": "Join - The FAB Lab",
-   "source": "Web search",
-   "kind": "page",
-   "status": "rejected",
-   "checked": "2026-11-28",
-   "hash": "d1d89b020d08de59",
-   "fails": 0,
-   "reason": "The listed graduate position has an application deadline of November 1st, 2026, which has already passed.",
-   "checked_by": "AI"
-  },
   "https://findajob.agu.org/jobs/geochemistry/academia": {
    "url": "https://findajob.agu.org/jobs/geochemistry/academia",
-   "status": "error",
-   "fails": 1,
+   "title": "Geochemistry jobs | Academia",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-11-28",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "37c75a9e806e29d5",
+   "fails": 0,
+   "reason": "The page is a job board listing multiple graduate research opportunities across various US universities matching the required criteria.",
+   "checked_by": "AI"
   },
   "https://coast.noaa.gov/fellowship/grad_opportunities.html": {
    "url": "https://coast.noaa.gov/fellowship/grad_opportunities.html",
@@ -4291,7 +4215,44 @@
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
+  },
+  "https://wec.ifas.ufl.edu/graduate-students": {
+   "url": "https://wec.ifas.ufl.edu/graduate-students",
+   "title": "Graduate Students - Wildlife Ecology and Conservation - University of Florida, Institute of Food and Agricultural Sciences - UF/IFAS",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "b0c72aff59bd3457",
+   "fails": 0,
+   "reason": "This is a general departmental graduate program overview page rather than a specific graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://solo.stanford.edu/opportunities/spog-lab-recruiting-undergraduate-research-assistants": {
+   "url": "https://solo.stanford.edu/opportunities/spog-lab-recruiting-undergraduate-research-assistants",
+   "title": "The SPOG Lab is recruiting undergraduate research assistants! | Stanford",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "8252ac9d588a634f",
+   "fails": 0,
+   "reason": "This page is recruiting undergraduate research assistants rather than graduate students.",
+   "checked_by": "AI"
+  },
+  "https://nsf.gov/funding/initiatives/grfp": {
+   "url": "https://www.nsf.gov/funding/initiatives/grfp",
+   "title": "NSF Graduate Research Fellowship Program (NSF GRFP) | NSF - U.S. National Science Foundation",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-28",
+   "hash": "a03878a7dc9f0bba",
+   "fails": 0,
+   "reason": "This is a general national fellowship funding program page rather than a specific graduate position listing by an advisor or lab.",
+   "checked_by": "AI"
   }
  },
- "pending": []
+ "pending": [],
+ "past_deadline_kept": true
 }
