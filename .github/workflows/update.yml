@@ -1,0 +1,71 @@
+name: Daily update
+
+on:
+  schedule:
+    - cron: "17 10 * * *"   # every day at 10:17 UTC (about 5-6 am US Eastern)
+  workflow_dispatch:         # lets you press "Run workflow" by hand
+    inputs:
+      ai_limit:
+        description: "Max AI checks this run (leave empty for the default)"
+        required: false
+
+permissions:
+  contents: write   # to save the updated data files
+  issues: read      # to read positions submitted by visitors
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -t .
+
+      - name: Collect, check and publish positions
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "${{ github.event.inputs.ai_limit }}" ]; then
+            python -m pipeline.run --limit "${{ github.event.inputs.ai_limit }}"
+          else
+            python -m pipeline.run
+          fi
+
+      - name: Save updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes today."
+          else
+            git commit -m "Daily update: $(python -c 'import json;print(json.load(open("data/listings.json"))["count"])') positions"
+            git push
+          fi
+
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f data/report.json ]; then
+            echo '### Run report' >> "$GITHUB_STEP_SUMMARY"
+            echo '```json' >> "$GITHUB_STEP_SUMMARY"
+            cat data/report.json >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
