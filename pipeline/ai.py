@@ -1,0 +1,193 @@
+"""AI checker using the Google Gemini API (free tier).
+
+The AI reads the text of one web page and returns every specific, currently
+open MS/PhD/graduate position it describes, as structured JSON. It returns an
+empty list for anything else (program pages, faculty jobs, news, expired
+posts...).
+
+Needs the GEMINI_API_KEY environment variable. Optional: GEMINI_MODEL to force
+a model name. Without a key the pipeline falls back to rules.py.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import time
+from datetime import date
+
+import requests
+
+from . import config
+
+API = "https://generativelanguage.googleapis.com/v1beta"
+MAX_PAGE_CHARS = 14000
+
+
+class QuotaExhausted(Exception):
+    """Raised when Gemini says the daily/minute quota is used up."""
+
+
+POSITION_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "title": {"type": "STRING", "description": "Short title of the position, as advertised."},
+        "university": {"type": "STRING", "description": "University or institution where the student will enroll."},
+        "department": {"type": "STRING"},
+        "advisor": {"type": "STRING", "description": "Supervising professor(s), if named."},
+        "city": {"type": "STRING"},
+        "state": {"type": "STRING", "description": "Full US state name, e.g. 'Maine'."},
+        "degree": {"type": "STRING", "enum": ["MS", "PhD", "MS or PhD", "Graduate (unspecified)"]},
+        "field": {"type": "STRING", "enum": config.FIELDS},
+        "topics": {"type": "ARRAY", "items": {"type": "STRING"}, "description": "2-5 short research keywords."},
+        "funding_status": {"type": "STRING", "enum": ["Funded", "Partially funded", "Not stated", "Unfunded"]},
+        "funding": {"type": "STRING", "description": "Stipend/tuition details exactly as stated, or empty."},
+        "deadline": {"type": "STRING", "description": "Application deadline as YYYY-MM-DD, or empty if none/rolling."},
+        "deadline_note": {"type": "STRING", "description": "e.g. 'Open until filled', 'Review begins Jan 15'."},
+        "start_term": {"type": "STRING", "description": "e.g. 'Fall 2027'."},
+        "international": {"type": "STRING", "enum": [
+            "Open to international applicants", "US citizens / permanent residents only", "Not stated"]},
+        "how_to_apply": {"type": "STRING", "description": "One sentence: what to send and to whom (no email addresses)."},
+        "summary": {"type": "STRING", "description": "Two plain sentences in your own words describing the project."},
+        "confidence": {"type": "NUMBER", "description": "0-1: how sure you are this is a real, open, US graduate position."},
+    },
+    "required": ["title", "university", "state", "degree", "field", "funding_status", "deadline",
+                 "international", "summary", "confidence"],
+}
+RESPONSE_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "page_type": {"type": "STRING", "enum": [
+            "graduate position posting", "list of several positions", "general program or funding page",
+            "faculty/postdoc/staff job", "non-graduate job or internship", "news or other", "page unreadable"]},
+        "positions": {"type": "ARRAY", "items": POSITION_SCHEMA},
+        "reason": {"type": "STRING", "description": "One short sentence explaining the decision."},
+    },
+    "required": ["page_type", "positions", "reason"],
+}
+
+PROMPT = """You check web pages for a free website that lists graduate student positions for students worldwide.
+Today's date is {today}.
+
+INCLUDE a position only if ALL are true:
+1. It recruits a specific student for an MS, PhD or other graduate degree (a lab/project/advisor is seeking a student). Graduate research/teaching assistantships and graduate fellowships tied to a project count.
+2. The student would enroll at a university or institution in the United States (including Puerto Rico).
+3. The topic is broadly related to agriculture, forestry, natural resources, ecology, wildlife, fisheries, soils, water, plants, animals, food, environment, climate, or the data science/GIS/economics/engineering of those areas. Be inclusive.
+4. It is plausibly still open: the deadline is not before today, and the page does not say it is filled or closed. If no deadline is given, it can still be open.
+
+EXCLUDE: general graduate program/admissions/funding pages that do not describe a specific project or opening; faculty, postdoc, technician, staff, internship, undergraduate or seasonal jobs; positions outside the US; news stories; expired or filled positions.
+
+If a page lists several separate openings, return each one. If nothing qualifies, return an empty positions list.
+Write the summary in your own words. Never invent details: leave a field empty if the page does not say it.
+Dates: convert to YYYY-MM-DD. If only "review begins <date>", use that date as the deadline.
+
+PAGE URL: {url}
+PAGE TITLE: {title}
+PAGE TEXT:
+{text}
+"""
+
+
+class Gemini:
+    def __init__(self, api_key: str | None = None, model: str | None = None):
+        self.key = api_key or os.environ.get("GEMINI_API_KEY", "").strip()
+        self.model = model or os.environ.get("GEMINI_MODEL", "").strip()
+        self.calls = 0
+        self._last = 0.0
+        self.session = requests.Session()
+
+    @property
+    def available(self) -> bool:
+        return bool(self.key)
+
+    def _headers(self):
+        return {"x-goog-api-key": self.key, "Content-Type": "application/json"}
+
+    def pick_model(self) -> str:
+        """Choose the newest free-tier-friendly 'flash-lite' model the key can use."""
+        if self.model:
+            return self.model
+        r = self.session.get(f"{API}/models?pageSize=200", headers=self._headers(), timeout=30)
+        r.raise_for_status()
+        names = [m["name"].split("/", 1)[1] for m in r.json().get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+
+        def rank(name: str):
+            version = [int(x) for x in re.findall(r"\d+", name.split("-flash")[0])] or [0]
+            stable = not re.search(r"preview|exp|latest", name)
+            return (version, stable)
+
+        for family in ("flash-lite", "flash"):
+            pool = [n for n in names if f"gemini" in n and family in n and "image" not in n
+                    and "tts" not in n and "live" not in n and "audio" not in n
+                    and (family != "flash" or "lite" not in n)]
+            if pool:
+                self.model = max(pool, key=rank)
+                print(f"[AI] Using Gemini model: {self.model}")
+                return self.model
+        raise RuntimeError("No Gemini text model available for this key")
+
+    def _throttle(self):
+        gap = 60.0 / max(1, config.AI_REQUESTS_PER_MINUTE)
+        wait = gap - (time.monotonic() - self._last)
+        if wait > 0:
+            time.sleep(wait)
+        self._last = time.monotonic()
+
+    def check_page(self, url: str, title: str, text: str, today: date) -> dict:
+        """Return {'page_type', 'positions', 'reason'} for one page."""
+        model = self.pick_model()
+        prompt = PROMPT.format(today=today.isoformat(), url=url, title=title[:300], text=text[:MAX_PAGE_CHARS])
+        body = {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "temperature": 0.1,
+                "responseMimeType": "application/json",
+                "responseSchema": RESPONSE_SCHEMA,
+            },
+        }
+        for attempt in range(3):
+            self._throttle()
+            try:
+                r = self.session.post(f"{API}/models/{model}:generateContent", headers=self._headers(),
+                                      json=body, timeout=90)
+            except requests.RequestException as exc:
+                if attempt == 2:
+                    raise
+                print(f"[AI] network problem, retrying: {str(exc)[:80]}")
+                time.sleep(5)
+                continue
+            self.calls += 1
+            if r.status_code == 429:
+                detail = r.text[:400]
+                if "PerDay" in detail or "per day" in detail.lower() or attempt == 2:
+                    raise QuotaExhausted(detail)
+                time.sleep(30)  # per-minute limit: wait and retry
+                continue
+            if r.status_code >= 500 and attempt < 2:
+                time.sleep(10)
+                continue
+            r.raise_for_status()
+            return parse_response(r.json())
+        raise QuotaExhausted("repeated rate limiting")
+
+
+def parse_response(payload: dict) -> dict:
+    """Pull the JSON answer out of a Gemini response; tolerate small oddities."""
+    try:
+        parts = payload["candidates"][0]["content"]["parts"]
+        raw = "".join(p.get("text", "") for p in parts)
+    except (KeyError, IndexError, TypeError):
+        return {"page_type": "page unreadable", "positions": [], "reason": "empty AI response"}
+    raw = raw.strip()
+    if raw.startswith("```"):
+        raw = re.sub(r"^```(?:json)?|```$", "", raw, flags=re.M).strip()
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError:
+        return {"page_type": "page unreadable", "positions": [], "reason": "AI returned invalid JSON"}
+    if not isinstance(data, dict):
+        return {"page_type": "page unreadable", "positions": [], "reason": "AI returned unexpected JSON"}
+    positions = [p for p in data.get("positions") or [] if isinstance(p, dict)]
+    return {"page_type": str(data.get("page_type", "")), "positions": positions,
+            "reason": str(data.get("reason", ""))[:300]}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grad Assistantships USA · MS & PhD positions in forestry, agriculture & natural resources</title>
+  <meta name="description" content="Free, daily-updated list of MS and PhD graduate assistantships in forestry, agriculture, soils, plants, wildlife, ecology and related fields at US universities.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Updated every day · Free for every student</p>
+      <h1>Find your MS or PhD assistantship in the USA</h1>
+      <p class="lede">Graduate positions in forestry, agriculture, soils, plants, wildlife, fisheries, ecology, water, food and related fields, gathered from university job boards, professional societies, mailing lists and the open web.</p>
+      <div class="stats" aria-live="polite">
+        <div><strong id="stat-count">–</strong><span>open positions</span></div>
+        <div><strong id="stat-new">–</strong><span>new this week</span></div>
+        <div><strong id="stat-intl">–</strong><span>say international students welcome</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="filters" aria-label="Search and filter">
+      <label class="search">
+        <span class="visually-hidden">Search</span>
+        <input id="q" type="search" placeholder="Search a topic, university, professor or keyword… e.g. LiDAR, soil carbon, deer" autocomplete="off">
+      </label>
+      <div class="row">
+        <label><span>Field</span><select id="field"><option value="">All fields</option></select></label>
+        <label><span>Degree</span><select id="degree">
+          <option value="">Any degree</option><option value="MS">MS</option><option value="PhD">PhD</option>
+          <option value="MS or PhD">MS or PhD</option><option value="Graduate (unspecified)">Not specified</option></select></label>
+        <label><span>State</span><select id="state"><option value="">All states</option></select></label>
+        <label><span>International students</span><select id="intl">
+          <option value="">Show all</option>
+          <option value="welcome">Says international welcome</option>
+          <option value="not-restricted">Hide US-citizens-only</option></select></label>
+        <label><span>Funding</span><select id="funding">
+          <option value="">Any</option><option value="funded">Funding stated</option></select></label>
+        <label><span>Sort by</span><select id="sort">
+          <option value="new">Newest first</option><option value="deadline">Deadline soonest</option></select></label>
+      </div>
+      <div class="row small">
+        <label class="check"><input type="checkbox" id="newonly"> New this week only</label>
+        <label class="check"><input type="checkbox" id="hasdeadline"> Has a deadline</label>
+        <button id="reset" type="button" class="linkish">Clear filters</button>
+        <span class="spacer"></span>
+        <span id="shown" class="muted"></span>
+      </div>
+    </section>
+
+    <p id="notice" class="notice" hidden></p>
+    <section id="list" class="cards" aria-live="polite"></section>
+    <div class="more"><button id="more" type="button" hidden>Show more positions</button></div>
+    <p id="empty" class="empty" hidden>No positions match these filters. Try clearing a filter or searching a broader word.</p>
+
+    <section class="about" id="about">
+      <div>
+        <h2>How this works</h2>
+        <ol>
+          <li><strong>Collect.</strong> Every morning a robot reads more than 20 job boards and mailing-list archives (Texas A&amp;M, UGA Warnell, The Wildlife Society, AFS, SAF, ASA-CSSA-SSSA, APS, ECOLOG-L, EvolDir and university pages), and runs about 30 web searches across all fields.</li>
+          <li><strong>Check.</strong> An AI model reads each new page and keeps it only if it is a specific MS/PhD/graduate opening, at a US institution, in a related field, and not expired. It also pulls out the deadline, funding and eligibility.</li>
+          <li><strong>Publish.</strong> Positions disappear after their deadline. Pages are re-checked weekly, and removed if they go offline.</li>
+        </ol>
+      </div>
+      <div>
+        <h2>Please note</h2>
+        <p>This is an automatic, volunteer-run index, and the AI can make mistakes. <strong>Always confirm details on the original posting</strong> and contact the professor before applying. "Not stated" means the posting did not say.</p>
+        <p><a id="submit-link" href="#" target="_blank" rel="noopener">Know a position we missed? Submit it →</a></p>
+        <p><a href="data/listings.csv" download>Download all positions (CSV)</a> · <span id="updated" class="muted"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>Grad Assistantships USA · built by and for graduate students</span>
+    <a id="repo-link" href="#" target="_blank" rel="noopener">Source code</a>
+  </footer>
+
+  <template id="card-tpl">
+    <article class="card">
+      <div class="badges"></div>
+      <h3 class="title"></h3>
+      <p class="where"></p>
+      <p class="summary"></p>
+      <dl class="facts"></dl>
+      <div class="topics"></div>
+      <div class="actions">
+        <a class="btn" target="_blank" rel="noopener noreferrer">View original posting ↗</a>
+        <a class="report" target="_blank" rel="noopener">Report a problem</a>
+      </div>
+      <p class="meta"></p>
+    </article>
+  </template>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

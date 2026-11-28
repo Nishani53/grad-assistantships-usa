@@ -1,0 +1,11 @@
+# Paste the web address of any MS/PhD posting here, one per line.
+# The robot checks each one (and re-checks it every week) on its next daily run.
+# Lines starting with # are ignored.
+https://jingzhang.wordpress.ncsu.edu/opportunities/
+https://jobs.apsnet.org/job/graduate-research-assistant-gra-at-oklahoma-state-university-osu-stillwater-oklahoma-1637
+https://jobs.apsnet.org/job/ph-d-graduate-research-assistantship-plant-pathogen-metagenomics-and-bioinformatics-stillwater-oklahoma-1643
+https://jobs.apsnet.org/job/ph-d-student-positions-in-plant-pathology-at-university-of-florida-gainesville-florida-1636
+https://olathe.k-state.edu/research/urban-food/employment/
+https://plantscience.psu.edu/graduate/funding-opportunities/assistantships
+https://umaine.edu/mainecoopunit/positions-available/
+https://www.clemson.edu/cafls/plant-environmental-sciences/students/assistantships.html
