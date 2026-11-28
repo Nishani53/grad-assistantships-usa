@@ -1,15 +1,16 @@
-// Grad Assistantships USA - website logic. No frameworks, no build step.
-// Set this to "your-github-name/your-repo-name" so the Submit / Report links work.
-const REPO = "OWNER/REPO";
+// Grad Assistantships USA: website logic. Plain JavaScript, no build step.
+// The GitHub repository that holds this site (used for the Submit / Report links).
+const REPO = "Nishani53/grad-assistantships-usa";
 
-const PAGE_SIZE = 30;
+const PAGE_SIZE = 40;
 const $ = (id) => document.getElementById(id);
 const state = { all: [], shown: [], limit: PAGE_SIZE };
-const FILTERS = ["q", "field", "degree", "state", "intl", "funding", "sort", "newonly", "hasdeadline"];
+const FILTERS = ["q", "field", "degree", "state", "intl", "funding", "sort", "newonly"];
 
+const DAY = 86400000;
 const todayISO = () => new Date().toISOString().slice(0, 10);
-const daysBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400000);
-const weekAgo = () => new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+const weekAgo = () => new Date(Date.now() - 7 * DAY).toISOString().slice(0, 10);
+const daysUntil = (iso) => Math.round((new Date(iso + "T12:00:00") - new Date(todayISO() + "T12:00:00")) / DAY);
 
 function safeUrl(u) {
   try { const x = new URL(u); return ["http:", "https:"].includes(x.protocol) ? x.href : null; }
@@ -21,17 +22,15 @@ function el(tag, cls, text) {
   if (text !== undefined && text !== null) n.textContent = String(text);
   return n;
 }
-function prettyDate(iso) {
-  if (!iso) return "";
+function shortDate(iso, withYear) {
   const d = new Date(iso + "T12:00:00");
-  return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+  return d.toLocaleDateString("en-US", withYear ? { month: "short", day: "numeric", year: "numeric" } : { month: "short", day: "numeric" });
 }
-// Opens one of the issue forms in .github/ISSUE_TEMPLATE (forms apply their labels for every visitor).
 function issueUrl(template, fields) {
-  if (!REPO || REPO.includes("OWNER")) return null;
   const p = new URLSearchParams({ template, ...fields });
   return `https://github.com/${REPO}/issues/new?${p}`;
 }
+const plural = (n, word) => `${n.toLocaleString()} ${word}${n === 1 ? "" : "s"}`;
 
 /* ---------- filters ---------- */
 function readFilters() {
@@ -53,13 +52,13 @@ function restoreFromUrl() {
     if (n.type === "checkbox") n.checked = p.get(id) === "1"; else n.value = p.get(id);
   }
 }
-function matches(x, f) {
+function matches(x, f, skipField) {
   if (f.q) {
     const hay = [x.title, x.university, x.department, x.advisor, x.city, x.state, x.field, x.summary,
       (x.topics || []).join(" ")].join(" ").toLowerCase();
     if (!f.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
   }
-  if (f.field && x.field !== f.field) return false;
+  if (!skipField && f.field && x.field !== f.field) return false;
   if (f.degree) {
     if (f.degree === "MS" && !["MS", "MS or PhD"].includes(x.degree)) return false;
     if (f.degree === "PhD" && !["PhD", "MS or PhD"].includes(x.degree)) return false;
@@ -70,64 +69,92 @@ function matches(x, f) {
   if (f.intl === "not-restricted" && x.international === "US citizens / permanent residents only") return false;
   if (f.funding === "funded" && !["Funded", "Partially funded"].includes(x.funding_status) && !x.funding) return false;
   if (f.newonly && x.first_seen < weekAgo()) return false;
-  if (f.hasdeadline && !x.deadline) return false;
   return true;
 }
 
-/* ---------- rendering ---------- */
-function fact(dl, label, value, wide) {
+/* ---------- field chips (counts follow the other filters) ---------- */
+function drawChips(f) {
+  const box = $("fields");
+  const counts = new Map();
+  for (const x of state.all) if (matches(x, f, true)) counts.set(x.field, (counts.get(x.field) || 0) + 1);
+  const total = [...counts.values()].reduce((a, b) => a + b, 0);
+  const order = [...new Set(state.all.map((x) => x.field))].sort((a, b) => (counts.get(b) || 0) - (counts.get(a) || 0));
+  const chip = (label, value, n) => {
+    const b = el("button", "chip");
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(f.field === value));
+    b.append(el("span", "", label), el("span", "n", n));
+    b.addEventListener("click", () => { $("field").value = f.field === value ? "" : value; update(); });
+    return b;
+  };
+  box.replaceChildren(chip("All fields", "", total), ...order.filter((v) => counts.get(v) || v === f.field).map((v) => chip(v, v, counts.get(v) || 0)));
+}
+
+/* ---------- rows ---------- */
+function fact(dl, label, value) {
   if (!value) return;
-  const w = el("div", wide ? "wide" : "");
+  const w = el("div");
   w.append(el("dt", "", label), el("dd", "", value));
   dl.append(w);
 }
-function card(x) {
-  const node = $("card-tpl").content.firstElementChild.cloneNode(true);
-  const badges = node.querySelector(".badges");
-  if (x.first_seen >= weekAgo()) badges.append(el("span", "badge new", "New"));
-  badges.append(el("span", "badge", x.degree === "Graduate (unspecified)" ? "Graduate" : x.degree));
-  badges.append(el("span", "badge light", x.field));
-  if (x.deadline) {
-    const left = daysBetween(todayISO(), x.deadline);
-    if (left >= 0 && left <= 14) badges.append(el("span", "badge soon", left === 0 ? "Closes today" : `Closes in ${left} day${left === 1 ? "" : "s"}`));
-  }
-  if (x.international === "Open to international applicants") badges.append(el("span", "badge intl", "International welcome"));
+function row(x) {
+  const node = $("row-tpl").content.firstElementChild.cloneNode(true);
+  const title = node.querySelector(".title");
+  title.textContent = x.title;
+  if (x.first_seen >= weekAgo()) title.append(el("span", "new", "new"));
 
-  node.querySelector(".title").textContent = x.title;
-  const where = [x.university, x.department].filter(Boolean).join(" · ");
   const place = [x.city, x.state].filter(Boolean).join(", ");
-  node.querySelector(".where").textContent = [where, place].filter(Boolean).join(" — ");
+  node.querySelector(".where").textContent = [x.university, place].filter(Boolean).join(", ");
+
+  const tags = node.querySelector(".tags");
+  tags.append(el("span", "tag degree", x.degree === "Graduate (unspecified)" ? "Graduate" : x.degree));
+  tags.append(el("span", "tag", x.field));
+  if (x.international === "Open to international applicants") tags.append(el("span", "tag intl", "International welcome"));
+  if (x.international === "US citizens / permanent residents only") tags.append(el("span", "tag us", "US citizens only"));
+  if (["Funded", "Partially funded"].includes(x.funding_status)) tags.append(el("span", "tag", x.funding_status));
+
+  const dDate = node.querySelector(".due-date"), dLeft = node.querySelector(".due-left");
+  if (x.deadline) {
+    const left = daysUntil(x.deadline);
+    dDate.textContent = shortDate(x.deadline, new Date(x.deadline).getFullYear() !== new Date().getFullYear());
+    dLeft.textContent = left <= 0 ? "closes today" : left === 1 ? "1 day left" : `${left} days left`;
+    if (left <= 14) node.classList.add("soon");
+  } else {
+    node.classList.add("open-ended");
+    dDate.textContent = /until filled|rolling/i.test(x.deadline_note || "") ? "Open until filled" : "No deadline given";
+  }
+
   const summary = node.querySelector(".summary");
   if (x.summary) summary.textContent = x.summary; else summary.remove();
 
   const dl = node.querySelector(".facts");
-  fact(dl, "Deadline", x.deadline ? prettyDate(x.deadline) : (x.deadline_note || "Not stated"));
+  fact(dl, "Deadline", x.deadline ? shortDate(x.deadline, true) + (x.deadline_note ? ` (${x.deadline_note})` : "") : (x.deadline_note || "Not stated"));
   fact(dl, "Funding", x.funding || x.funding_status || "Not stated");
-  fact(dl, "Start", x.start_term);
+  fact(dl, "Starts", x.start_term);
   fact(dl, "Advisor", x.advisor);
-  fact(dl, "International students", x.international === "Not stated" ? "Not stated — ask the advisor" : x.international, true);
-  if (x.deadline && x.deadline_note) fact(dl, "Note", x.deadline_note, true);
-  if (x.how_to_apply) fact(dl, "How to apply", x.how_to_apply, true);
+  fact(dl, "Department", x.department);
+  fact(dl, "International applicants", x.international === "Not stated" ? "Not stated, ask the advisor" : x.international);
+  fact(dl, "How to apply", x.how_to_apply);
 
   const topics = node.querySelector(".topics");
   for (const t of x.topics || []) {
-    const b = el("button", "topic", t); b.type = "button";
-    b.addEventListener("click", () => { $("q").value = t; update(); window.scrollTo({ top: $("q").offsetTop - 20, behavior: "smooth" }); });
+    const b = el("button", "topic", t);
+    b.type = "button";
+    b.title = `Search for “${t}”`;
+    b.addEventListener("click", () => { $("q").value = t; update(); $("q").scrollIntoView({ behavior: "smooth", block: "center" }); });
     topics.append(b);
   }
   if (!topics.children.length) topics.remove();
 
-  const link = node.querySelector(".btn");
+  const open = node.querySelector(".open");
   const url = safeUrl(x.url);
-  if (url) link.href = url; else link.remove();
-  const rep = node.querySelector(".report");
-  const r = issueUrl("listing-problem.yml", { title: `Problem with listing: ${x.title}`.slice(0, 200), listing: `${x.title} | ${x.url} | id ${x.id}` });
-  if (r) rep.href = r; else rep.remove();
+  if (url) open.href = url; else open.remove();
+  node.querySelector(".report").href = issueUrl("listing-problem.yml",
+    { title: `Problem with listing: ${x.title}`.slice(0, 200), listing: `${x.title} | ${x.url} | id ${x.id}` });
 
   const via = (x.sources || []).join(", ");
   node.querySelector(".meta").textContent =
-    `Found ${prettyDate(x.first_seen)} via ${via || "web"} · last checked ${prettyDate(x.last_checked)}` +
-    (x.checked_by === "rules" ? " · checked by keyword rules" : "");
+    `Found ${shortDate(x.first_seen, true)} on ${via || "the web"}. Last checked ${shortDate(x.last_checked, true)}.`;
   return node;
 }
 
@@ -139,14 +166,17 @@ function update() {
   else rows.sort((a, b) => b.first_seen.localeCompare(a.first_seen) || (a.deadline || "9999").localeCompare(b.deadline || "9999"));
   state.shown = rows;
   state.limit = PAGE_SIZE;
+  drawChips(f);
+  const active = FILTERS.some((k) => k !== "sort" && f[k]);
+  $("reset").hidden = !active;
+  $("count").textContent = active ? `${plural(rows.length, "position")} match` : plural(rows.length, "open position");
   draw();
 }
 function draw() {
-  const list = $("list");
-  list.replaceChildren(...state.shown.slice(0, state.limit).map(card));
+  $("list").replaceChildren(...state.shown.slice(0, state.limit).map(row));
   $("empty").hidden = state.shown.length !== 0 || state.all.length === 0;
   $("more").hidden = state.shown.length <= state.limit;
-  $("shown").textContent = `Showing ${Math.min(state.limit, state.shown.length)} of ${state.shown.length} matching (${state.all.length} total)`;
+  $("more").textContent = `Show ${Math.min(PAGE_SIZE, state.shown.length - state.limit)} more`;
 }
 
 function fillSelect(id, values) {
@@ -156,35 +186,41 @@ function fillSelect(id, values) {
 
 async function load() {
   const sub = issueUrl("submit-position.yml", {});
-  if (sub) $("submit-link").href = sub; else $("submit-link").parentElement.remove();
-  if (!REPO.includes("OWNER")) $("repo-link").href = `https://github.com/${REPO}`; else $("repo-link").remove();
+  $("submit-link").href = sub;
+  $("submit-top").href = sub;
+  $("submit-top").target = "_blank";
+  $("repo-link").href = `https://github.com/${REPO}`;
   try {
     const res = await fetch(`data/listings.json?v=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     const today = todayISO();
     state.all = (Array.isArray(data.listings) ? data.listings : []).filter((x) => !x.deadline || x.deadline >= today);
-    const fieldsInUse = new Set(state.all.map((x) => x.field));
-    fillSelect("field", (data.fields || [...fieldsInUse]).filter((f) => fieldsInUse.has(f)));
     fillSelect("state", [...new Set(state.all.map((x) => x.state).filter(Boolean))].sort());
-    $("stat-count").textContent = state.all.length.toLocaleString();
-    $("stat-new").textContent = state.all.filter((x) => x.first_seen >= weekAgo()).length.toLocaleString();
-    $("stat-intl").textContent = state.all.filter((x) => x.international === "Open to international applicants").length.toLocaleString();
-    $("updated").textContent = data.last_updated ? `Last updated ${data.last_updated}` : "";
-    if (!state.all.length) {
+
+    const n = state.all.length;
+    const fresh = state.all.filter((x) => x.first_seen >= weekAgo()).length;
+    const tally = $("tally");
+    tally.replaceChildren();
+    if (n) {
+      tally.append(el("strong", "", plural(n, "open position")), ` right now, ${fresh.toLocaleString()} added this week.`);
+    } else {
+      tally.textContent = "The first daily update is still running.";
       $("notice").hidden = false;
-      $("notice").textContent = "The first automatic update has not finished yet. Please check back soon.";
+      $("notice").textContent = "Positions will appear here as soon as the first daily update finishes. Check back within the hour.";
     }
+    if (data.last_updated) $("updated").textContent = `Last updated ${data.last_updated}.`;
     restoreFromUrl();
     update();
   } catch (err) {
     console.error(err);
+    $("tally").textContent = "";
     $("notice").hidden = false;
-    $("notice").textContent = "Sorry, the listings could not be loaded right now. Please try again later.";
+    $("notice").textContent = "The list of positions could not be loaded. Refresh the page, or try again in a few minutes.";
   }
 }
 
-for (const id of FILTERS) $(id).addEventListener(id === "q" ? "input" : "change", update);
+for (const id of FILTERS) if (id !== "field") $(id).addEventListener(id === "q" ? "input" : "change", update);
 $("more").addEventListener("click", () => { state.limit += PAGE_SIZE; draw(); });
 $("reset").addEventListener("click", () => {
   for (const id of FILTERS) { const n = $(id); if (n.type === "checkbox") n.checked = false; else n.value = id === "sort" ? "new" : ""; }
