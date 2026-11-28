@@ -1,0 +1,28 @@
+name: Report a problem with a listing
+description: Expired, filled, not a graduate position, or wrong details.
+title: "Problem with listing: "
+labels: ["listing-problem"]
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Listing title or link
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - Position is filled or expired
+        - Not a graduate (MS/PhD) position
+        - Not in the USA
+        - Wrong deadline, funding or other details
+        - Link is broken
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details (optional)
