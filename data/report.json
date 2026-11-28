@@ -1,0 +1,131 @@
+{
+ "date": "2026-11-28",
+ "checker": "AI",
+ "model": "gemini-3.5-flash-lite",
+ "listings": 42,
+ "minutes": 19.9,
+ "stats": {
+  "opened": 235,
+  "unchanged": 0,
+  "ai_checks": 220,
+  "rule_checks": 0,
+  "published_pages": 37,
+  "rejected_pages": 183,
+  "fetch_errors": 15,
+  "carried_over": 93
+ },
+ "sources": {
+  "Texas A&M Natural Resources Job Board": {
+   "ok": true,
+   "candidates": 111
+  },
+  "UGA Warnell Job Board": {
+   "ok": true,
+   "candidates": 0
+  },
+  "Raven's Roles (Graduate)": {
+   "ok": true,
+   "candidates": 9
+  },
+  "Conservation Job Board": {
+   "ok": true,
+   "candidates": 0
+  },
+  "Oregon State Forestry Job Board": {
+   "ok": true,
+   "candidates": 0
+  },
+  "Michigan State Forestry Jobs": {
+   "ok": true,
+   "candidates": 0
+  },
+  "Purdue FNR Job Board": {
+   "ok": true,
+   "candidates": 7
+  },
+  "ASA-CSSA-SSSA Career Center (agronomy, crops, soils)": {
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTP 403"
+  },
+  "ASA-CSSA-SSSA Career Center (assistantships)": {
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTP 403"
+  },
+  "The Wildlife Society Career Center": {
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTP 403"
+  },
+  "American Fisheries Society Job Board": {
+   "ok": true,
+   "candidates": 1
+  },
+  "Society of American Foresters Career Center": {
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTPSConnectionPool(host='careers.eforester.org', port=443): Max retries exceeded with url: /jobs/?keywords=graduate (Caused by NameResolutionError(\"HTTPSConnec"
+  },
+  "APS Plant Pathology Jobs": {
+   "ok": true,
+   "candidates": 3
+  },
+  "APS Graduate Research Jobs": {
+   "ok": true,
+   "candidates": 2
+  },
+  "ECOLOG-L (Ecological Society of America list)": {
+   "ok": true,
+   "candidates": 41
+  },
+  "EvolDir Graduate Positions": {
+   "ok": true,
+   "candidates": 34
+  },
+  "University of Maine Forest Resources": {
+   "ok": true,
+   "candidates": 1
+  },
+  "University of Maine Cooperative Fish & Wildlife Unit": {
+   "ok": true,
+   "candidates": 1
+  },
+  "Clemson Plant & Environmental Sciences": {
+   "ok": true,
+   "candidates": 1
+  },
+  "Kansas State Urban Food Systems": {
+   "ok": true,
+   "candidates": 1
+  },
+  "Penn State Plant Science": {
+   "ok": true,
+   "candidates": 1
+  },
+  "Auburn Forestry, Wildlife & Environment": {
+   "ok": true,
+   "candidates": 1
+  },
+  "NCSU Plant Phenomics Lab": {
+   "ok": true,
+   "candidates": 1
+  },
+  "Web search (Tavily)": {
+   "ok": true,
+   "candidates": 122,
+   "searches": 30
+  }
+ },
+ "pending": 93,
+ "sample_drops": [
+  "deadline passed: Phd research position",
+  "low confidence (0.50): Graduate Research Assistant (GRA)",
+  "deadline passed: Ph.D. Student Positions in Plant Pathology",
+  "deadline passed: M.S. Position in Social Insect Immunity",
+  "low confidence (0.50): PhD Graduate Research Assistantship: eDNA Monitoring and Co-",
+  "deadline passed: STREAM Project Graduate Assistantships (MS or PhD)",
+  "low confidence (0.30): MS Graduate Assistantship – Urban Trees, Community Greening,",
+  "deadline passed: Graduate (PhD) Assistantship Studying Indirect Impacts of Ca"
+ ]
+}
