@@ -265,7 +265,20 @@ class FacebookPostTest(unittest.TestCase):
         ]
         got = [x["url"] for x in facebook.pick_new(rows, {"e"}, today)]
         self.assertEqual(got, ["a"])
-        msg = facebook.compose([rows[0]], 50)
-        self.assertIn("1 new graduate assistantship\n", msg)
-        self.assertIn("Deadline Jan 15, 2027", msg)
+        msg = facebook.compose([rows[0]], 50, today=today)
+        self.assertIn("1 new MS & PhD assistantship this morning", msg)
+        self.assertIn("Apply by Jan 15", msg)
         self.assertIn(facebook.SITE_URL, msg)
+
+    def test_picture_is_drawn(self):
+        import tempfile
+        from datetime import date
+        from pathlib import Path
+        from pipeline import fbimage
+        long = "A very long position title " * 6
+        rows = [{"title": long, "degree": "MS or PhD", "field": "Forestry & Forest Ecology",
+                 "university": "University of Somewhere Very Long Name", "state": "Maine",
+                 "deadline": "2027-01-15", "funding_status": "Funded"}] * 3
+        with tempfile.TemporaryDirectory() as tmp:
+            out = fbimage.make_image(rows, 12, 140, date(2026, 12, 1), False, Path(tmp) / "p.png")
+            self.assertTrue(out.exists() and out.stat().st_size > 10000)
