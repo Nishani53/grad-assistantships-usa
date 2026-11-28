@@ -85,8 +85,15 @@ select:hover { border-color: #aebfa2; }
 .toggle input { width: 18px; height: 18px; accent-color: var(--spruce); }
 
 /* ---------- results ---------- */
-.results-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 28px 0 10px; }
-.results-head h2 { font-family: var(--display); font-weight: 400; font-size: 1.6rem; margin: 0; }
+.results-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 28px 0 6px; }
+.tabs { display: inline-flex; background: var(--lichen); border-radius: 999px; padding: 4px; gap: 2px; }
+.tab { font: inherit; font-size: .95rem; font-weight: 500; color: var(--ink-soft); background: none; border: 0; border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+.tab .n { font-size: .8rem; font-variant-numeric: tabular-nums; margin-left: 4px; color: var(--ink-soft); }
+.tab:hover { color: var(--spruce); }
+.tab[aria-selected="true"] { background: #fff; color: var(--spruce-deep); box-shadow: 0 1px 3px rgba(31, 66, 49, .18); }
+.past-note { margin: 10px 0 0; max-width: 46em; padding: 12px 16px; border-left: 3px solid var(--gold); background: var(--gold-wash); border-radius: 0 10px 10px 0; color: #5e4410; font-size: .95rem; }
+.count { font-family: var(--display); font-weight: 400; font-size: 1.6rem; margin: 18px 0 12px; }
+select:disabled { opacity: .5; cursor: not-allowed; }
 .textbtn { background: none; border: 0; padding: 0; font: inherit; color: var(--spruce); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
 .list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
@@ -111,6 +118,8 @@ select:hover { border-color: #aebfa2; }
 .due-left { font-size: .82rem; color: var(--ink-soft); }
 .item.soon .due-date { color: var(--gold); }
 .item.soon .due-left { color: #8a5d06; background: var(--gold-wash); padding: 1px 8px; border-radius: 99px; }
+.item.past .due-date { color: var(--ink-soft); text-decoration: line-through; text-decoration-thickness: 1px; }
+.item.past .due-left { color: #8a5d06; }
 .item.open-ended .due-date { font-family: var(--text); font-size: .92rem; color: var(--ink-soft); font-weight: 500; }
 
 .body { padding: 0 0 26px; max-width: 760px; }

@@ -32,6 +32,8 @@ AI_MIN_CONFIDENCE = 0.6              # AI must be at least this sure to publish
 RECHECK_PUBLISHED_AFTER_DAYS = 7      # re-open published pages weekly
 RECHECK_REJECTED_AFTER_DAYS = 45      # pages can change (e.g. a lab adds a position)
 MAX_AGE_WITHOUT_DEADLINE_DAYS = 120   # "open until filled" postings drop off after this
+KEEP_AFTER_DEADLINE_DAYS = 120        # past-deadline positions stay in the "Past deadline" tab this long
+                                      # (labs often still accept late applicants)
 MAX_PENDING = 1500                    # cap on the waiting-to-be-checked queue
 
 # ---------------------------------------------------------------------------

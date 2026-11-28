@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
   <a class="skip" href="#results">Skip to positions</a>
@@ -67,12 +67,18 @@
         <label class="toggle"><input type="checkbox" id="newonly"><span>Added this week</span></label>
       </div>
       <input type="hidden" id="field" value="">
+      <input type="hidden" id="view" value="">
     </section>
 
     <div class="results-head">
-      <h2 id="count">Positions</h2>
+      <div class="tabs" role="tablist" aria-label="Deadline">
+        <button type="button" role="tab" class="tab" data-view="" id="tab-open" aria-selected="true">Open now <span class="n"></span></button>
+        <button type="button" role="tab" class="tab" data-view="past" id="tab-past" aria-selected="false">Past deadline <span class="n"></span></button>
+      </div>
       <button id="reset" type="button" class="textbtn" hidden>Clear filters</button>
     </div>
+    <p id="past-note" class="past-note" hidden>These deadlines have passed, but many labs still read late applications until someone is hired. Email the advisor to ask before you apply. Positions leave this list 4 months after their deadline, or sooner if the posting says it is filled.</p>
+    <h2 id="count" class="count"></h2>
 
     <p id="notice" class="notice" hidden></p>
     <ol id="list" class="list"></ol>
@@ -85,7 +91,7 @@
       <div>
         <h2>How positions get here</h2>
         <p>Every morning this site reads graduate job boards run by universities and professional societies (Texas A&amp;M, UGA Warnell, The Wildlife Society, the American Fisheries Society, the Society of American Foresters, the agronomy, crop and soil science societies, APS), the ECOLOG-L and EvolDir mailing lists, department pages, and the wider web.</p>
-        <p>An AI model reads each new page and keeps it only if it is an open graduate position at a US institution in a related field. It notes the deadline, funding and who can apply. Positions drop off after their deadline.</p>
+        <p>An AI model reads each new page and keeps it only if it is an unfilled graduate position at a US institution in a related field. It notes the deadline, funding and who can apply. When a deadline passes, the position moves to the Past deadline tab for four months, because many labs still accept late applicants.</p>
       </div>
       <div>
         <h2>Before you apply</h2>
@@ -131,6 +137,6 @@
     </li>
   </template>
 
-  <script src="assets/app.js"></script>
+  <script src="assets/app.js?v=3"></script>
 </body>
 </html>

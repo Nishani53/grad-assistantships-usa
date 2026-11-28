@@ -101,6 +101,12 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(items[1]["field"], "Other related field")
         self.assertEqual(len(drops), 2)
 
+    def test_recent_past_deadline_is_kept(self):
+        items, _ = store.make_listings([self.pos(deadline="2026-11-01")], "https://x.edu/p", "B", TODAY, "AI", {})
+        self.assertEqual(len(items), 1)
+        self.assertEqual(len(store.finalize(items, TODAY)), 1)
+        self.assertEqual(store.finalize(items, date(2027, 4, 1)), [])  # > 120 days later
+
     def test_finalize_dedupes_and_expires(self):
         a, _ = store.make_listings([self.pos()], "https://jobs.rwfm.tamu.edu/view-job/?id=1", "TAMU", TODAY, "AI", {})
         b, _ = store.make_listings([self.pos(funding="$30,000/yr")], "https://umaine.edu/a", "UMaine", TODAY, "AI", {})

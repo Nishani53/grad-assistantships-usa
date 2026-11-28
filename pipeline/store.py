@@ -94,8 +94,8 @@ def make_listings(positions: list[dict], url: str, source: str, today: date, che
             drops.append(f"low confidence ({conf:.2f}): {title[:60]}")
             continue
         deadline = rules.parse_any_date(p.get("deadline", "")) if p.get("deadline") else None
-        if deadline and deadline < today:
-            drops.append(f"deadline passed: {title[:60]}")
+        if deadline and (today - deadline).days > config.KEEP_AFTER_DEADLINE_DAYS:
+            drops.append(f"deadline long past: {title[:60]}")
             continue
         state = fix_state(p.get("state", ""))
         lid = listing_id(norm, title)
@@ -147,7 +147,7 @@ def finalize(listings: list[dict], today: date) -> list[dict]:
     """Drop expired items and merge copies of the same position found on different sites."""
     keep: dict[str, dict] = {}
     for item in listings:
-        if item.get("deadline") and item["deadline"] < today.isoformat():
+        if item.get("deadline") and item["deadline"] < (today - timedelta(days=config.KEEP_AFTER_DEADLINE_DAYS)).isoformat():
             continue
         if not item.get("deadline"):
             try:
@@ -176,11 +176,14 @@ def finalize(listings: list[dict], today: date) -> list[dict]:
 def save_outputs(listings: list[dict], state: dict, report: dict) -> None:
     now = datetime.now(ZoneInfo("America/New_York"))
     week_ago = (now.date() - timedelta(days=7)).isoformat()
+    today = now.date().isoformat()
+    open_now = [x for x in listings if not x.get("deadline") or x["deadline"] >= today]
     write_json(LISTINGS, {
         "site": config.SITE_NAME,
         "last_updated": now.strftime("%Y-%m-%d %H:%M %Z"),
-        "count": len(listings),
-        "new_this_week": sum(1 for x in listings if x["first_seen"] >= week_ago),
+        "count": len(open_now),
+        "past_deadline": len(listings) - len(open_now),
+        "new_this_week": sum(1 for x in open_now if x["first_seen"] >= week_ago),
         "fields": config.FIELDS,
         "listings": listings,
     })

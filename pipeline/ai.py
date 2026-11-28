@@ -49,7 +49,7 @@ POSITION_SCHEMA = {
             "Open to international applicants", "US citizens / permanent residents only", "Not stated"]},
         "how_to_apply": {"type": "STRING", "description": "One sentence: what to send and to whom (no email addresses)."},
         "summary": {"type": "STRING", "description": "Two plain sentences in your own words describing the project."},
-        "confidence": {"type": "NUMBER", "description": "0-1: how sure you are this is a real, open, US graduate position."},
+        "confidence": {"type": "NUMBER", "description": "0-1: how sure you are this is a real, unfilled, US graduate position."},
     },
     "required": ["title", "university", "state", "degree", "field", "funding_status", "deadline",
                  "international", "summary", "confidence"],
@@ -73,9 +73,9 @@ INCLUDE a position only if ALL are true:
 1. It recruits a specific student for an MS, PhD or other graduate degree (a lab/project/advisor is seeking a student). Graduate research/teaching assistantships and graduate fellowships tied to a project count.
 2. The student would enroll at a university or institution in the United States (including Puerto Rico).
 3. The topic is broadly related to agriculture, forestry, natural resources, ecology, wildlife, fisheries, soils, water, plants, animals, food, environment, climate, or the data science/GIS/economics/engineering of those areas. Be inclusive.
-4. It is plausibly still open: the deadline is not before today, and the page does not say it is filled or closed. If no deadline is given, it can still be open.
+4. It is not filled or closed: the page does not say the position is filled, closed or no longer accepting applications. A deadline that passed recently is OK (labs often accept late applicants), but exclude it if the deadline was more than {keep_days} days before today. If no deadline is given, include it.
 
-EXCLUDE: general graduate program/admissions/funding pages that do not describe a specific project or opening; faculty, postdoc, technician, staff, internship, undergraduate or seasonal jobs; positions outside the US; news stories; expired or filled positions.
+EXCLUDE: general graduate program/admissions/funding pages that do not describe a specific project or opening; faculty, postdoc, technician, staff, internship, undergraduate or seasonal jobs; positions outside the US; news stories; filled or closed positions.
 
 If a page lists several separate openings, return each one. If nothing qualifies, return an empty positions list.
 Write the summary in your own words. Never invent details: leave a field empty if the page does not say it.
@@ -137,7 +137,7 @@ class Gemini:
     def check_page(self, url: str, title: str, text: str, today: date) -> dict:
         """Return {'page_type', 'positions', 'reason'} for one page."""
         model = self.pick_model()
-        prompt = PROMPT.format(today=today.isoformat(), url=url, title=title[:300], text=text[:MAX_PAGE_CHARS])
+        prompt = PROMPT.format(today=today.isoformat(), keep_days=config.KEEP_AFTER_DEADLINE_DAYS, url=url, title=title[:300], text=text[:MAX_PAGE_CHARS])
         body = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {

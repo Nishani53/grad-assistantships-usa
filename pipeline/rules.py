@@ -8,7 +8,7 @@ They do two jobs:
 from __future__ import annotations
 
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 from . import config
 
@@ -178,7 +178,8 @@ def rule_verdict(title: str, text: str, url: str, today: date) -> dict:
     related = bool(FIELD_SIGNAL.search(title) or len(FIELD_SIGNAL.findall(body[:3000])) >= 3)
     foreign = bool(FOREIGN.search(title) or (FOREIGN.search(body[:1500]) and not US_SIGNAL.search(body[:3000])))
     in_usa = (is_edu or bool(US_SIGNAL.search(body[:4000]))) and not foreign
-    expired = bool(EXPIRED.search(body[:3000])) or bool(deadline and deadline < today)
+    expired = bool(EXPIRED.search(body[:3000])) or bool(
+        deadline and deadline < today - timedelta(days=config.KEEP_AFTER_DEADLINE_DAYS))
     stipend = STIPEND.search(body)
     state = STATE_RE.search(body[:4000])
     ok = graduate and specific and related and in_usa and not expired

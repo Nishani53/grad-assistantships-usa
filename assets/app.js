@@ -5,7 +5,7 @@ const REPO = "Nishani53/grad-assistantships-usa";
 const PAGE_SIZE = 40;
 const $ = (id) => document.getElementById(id);
 const state = { all: [], shown: [], limit: PAGE_SIZE };
-const FILTERS = ["q", "field", "degree", "state", "intl", "funding", "sort", "newonly"];
+const FILTERS = ["q", "field", "degree", "state", "intl", "funding", "sort", "newonly", "view"];
 
 const DAY = 86400000;
 const todayISO = () => new Date().toISOString().slice(0, 10);
@@ -52,7 +52,10 @@ function restoreFromUrl() {
     if (n.type === "checkbox") n.checked = p.get(id) === "1"; else n.value = p.get(id);
   }
 }
-function matches(x, f, skipField) {
+const isPast = (x) => Boolean(x.deadline) && x.deadline < todayISO();
+
+function matches(x, f, skipField, skipView) {
+  if (!skipView && (f.view === "past") !== isPast(x)) return false;
   if (f.q) {
     const hay = [x.title, x.university, x.department, x.advisor, x.city, x.state, x.field, x.summary,
       (x.topics || []).join(" ")].join(" ").toLowerCase();
@@ -117,8 +120,13 @@ function row(x) {
   if (x.deadline) {
     const left = daysUntil(x.deadline);
     dDate.textContent = shortDate(x.deadline, new Date(x.deadline).getFullYear() !== new Date().getFullYear());
-    dLeft.textContent = left <= 0 ? "closes today" : left === 1 ? "1 day left" : `${left} days left`;
-    if (left <= 14) node.classList.add("soon");
+    if (left < 0) {
+      node.classList.add("past");
+      dLeft.textContent = left === -1 ? "passed yesterday" : `passed ${-left} days ago`;
+    } else {
+      dLeft.textContent = left === 0 ? "closes today" : left === 1 ? "1 day left" : `${left} days left`;
+      if (left <= 14) node.classList.add("soon");
+    }
   } else {
     node.classList.add("open-ended");
     dDate.textContent = /until filled|rolling/i.test(x.deadline_note || "") ? "Open until filled" : "No deadline given";
@@ -162,14 +170,24 @@ function update() {
   const f = readFilters();
   writeUrl(f);
   let rows = state.all.filter((x) => matches(x, f));
-  if (f.sort === "deadline") rows.sort((a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"));
+  if (f.view === "past") rows.sort((a, b) => b.deadline.localeCompare(a.deadline));
+  else if (f.sort === "deadline") rows.sort((a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"));
   else rows.sort((a, b) => b.first_seen.localeCompare(a.first_seen) || (a.deadline || "9999").localeCompare(b.deadline || "9999"));
   state.shown = rows;
   state.limit = PAGE_SIZE;
   drawChips(f);
-  const active = FILTERS.some((k) => k !== "sort" && f[k]);
+  const active = FILTERS.some((k) => !["sort", "view"].includes(k) && f[k]);
   $("reset").hidden = !active;
-  $("count").textContent = active ? `${plural(rows.length, "position")} match` : plural(rows.length, "open position");
+  const past = f.view === "past";
+  $("count").textContent = active ? `${plural(rows.length, "position")} match these filters`
+    : past ? `${plural(rows.length, "position")} past the deadline` : plural(rows.length, "open position");
+  $("past-note").hidden = !past;
+  $("sort").disabled = past;
+  for (const [id, view] of [["tab-open", ""], ["tab-past", "past"]]) {
+    const tab = $(id);
+    tab.setAttribute("aria-selected", String(f.view === view));
+    tab.querySelector(".n").textContent = state.all.filter((x) => matches(x, { ...f, view }, false, false)).length;
+  }
   draw();
 }
 function draw() {
@@ -194,12 +212,12 @@ async function load() {
     const res = await fetch(`data/listings.json?v=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
-    const today = todayISO();
-    state.all = (Array.isArray(data.listings) ? data.listings : []).filter((x) => !x.deadline || x.deadline >= today);
+    state.all = Array.isArray(data.listings) ? data.listings : [];
     fillSelect("state", [...new Set(state.all.map((x) => x.state).filter(Boolean))].sort());
 
-    const n = state.all.length;
-    const fresh = state.all.filter((x) => x.first_seen >= weekAgo()).length;
+    const openNow = state.all.filter((x) => !isPast(x));
+    const n = openNow.length;
+    const fresh = openNow.filter((x) => x.first_seen >= weekAgo()).length;
     const tally = $("tally");
     tally.replaceChildren();
     if (n) {
@@ -220,10 +238,16 @@ async function load() {
   }
 }
 
-for (const id of FILTERS) if (id !== "field") $(id).addEventListener(id === "q" ? "input" : "change", update);
+for (const tab of document.querySelectorAll(".tab")) {
+  tab.addEventListener("click", () => { $("view").value = tab.dataset.view; update(); });
+}
+for (const id of FILTERS) if (!["field", "view"].includes(id)) $(id).addEventListener(id === "q" ? "input" : "change", update);
 $("more").addEventListener("click", () => { state.limit += PAGE_SIZE; draw(); });
 $("reset").addEventListener("click", () => {
-  for (const id of FILTERS) { const n = $(id); if (n.type === "checkbox") n.checked = false; else n.value = id === "sort" ? "new" : ""; }
+  for (const id of FILTERS) {
+    if (id === "view") continue;  // stay on the current tab
+    const n = $(id); if (n.type === "checkbox") n.checked = false; else n.value = id === "sort" ? "new" : "";
+  }
   update();
 });
 load();

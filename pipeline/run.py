@@ -6,6 +6,7 @@ Useful options:     --no-search   (skip Tavily)   --no-ai (rules only)   --limit
 from __future__ import annotations
 
 import argparse
+import re
 import time
 from datetime import date, timedelta
 
@@ -65,6 +66,12 @@ def run(use_search=True, use_ai=True, limit=None, today=None) -> dict:
     old_data = store.read_json(store.LISTINGS, {"listings": []})
     old_by_id = {x["id"]: x for x in old_data.get("listings", []) if isinstance(x, dict) and x.get("id")}
     pages = state.setdefault("pages", {})
+    if not state.get("past_deadline_kept"):
+        # Older versions rejected pages whose deadline had passed; give those another look.
+        for info in pages.values():
+            if info.get("status") == "rejected" and re.search(r"deadline|expired|passed", info.get("reason", ""), re.I):
+                info["checked"] = "2000-01-01"
+        state["past_deadline_kept"] = True
 
     # 1. Collect -----------------------------------------------------------
     candidates, health = sources.collect_boards()
