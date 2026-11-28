@@ -18,7 +18,7 @@ USER_AGENT = (
 # ---------------------------------------------------------------------------
 # Tavily free plan = 1,000 credits per month. 1 basic search = 1 credit.
 # 30 searches/day * 31 days = 930 credits, leaving a small safety margin.
-TAVILY_SEARCHES_PER_RUN = 30
+TAVILY_SEARCHES_PER_RUN = 26   # plus one search per SITE_SEARCHES entry (4) = 30 a day
 TAVILY_RESULTS_PER_SEARCH = 10
 
 # Gemini free tier: Flash-Lite models allow a few hundred requests per day.
@@ -91,16 +91,6 @@ BOARDS = [
          link_pattern=r"purdue\.edu/.+", mixed=True),
 
     # --- Professional society career centers --------------------------------
-    dict(name="ASA-CSSA-SSSA Career Center (agronomy, crops, soils)", kind="links",
-         url="https://careers.careerplacement.org/jobs/?keywords=graduate", link_pattern=r"/job/", mixed=True),
-    dict(name="ASA-CSSA-SSSA Career Center (assistantships)", kind="links",
-         url="https://careers.careerplacement.org/jobs/?keywords=assistantship", link_pattern=r"/job/", mixed=True),
-    dict(name="The Wildlife Society Career Center", kind="links",
-         url="https://careers.wildlife.org/jobs/?keywords=graduate", link_pattern=r"/job/", mixed=True),
-    dict(name="American Fisheries Society Job Board", kind="links",
-         url="https://jobs.fisheries.org/jobs/?keywords=graduate", link_pattern=r"/job/", mixed=True),
-    dict(name="Society of American Foresters Career Center", kind="links",
-         url="https://careers.eforester.org/jobs/?keywords=graduate", link_pattern=r"/job/", mixed=True),
     dict(name="APS Plant Pathology Jobs", kind="links",
          url="https://jobs.apsnet.org/jobs", link_pattern=r"/job/", mixed=True),
     dict(name="APS Graduate Research Jobs", kind="links",
@@ -129,6 +119,35 @@ BOARDS = [
          url="https://cfwe.auburn.edu/research-assistantships-and-positions/"),
     dict(name="NCSU Plant Phenomics Lab", kind="page",
          url="https://jingzhang.wordpress.ncsu.edu/opportunities/"),
+    dict(name="University of Florida Forest, Fisheries & Geomatics", kind="page",
+         url="https://ffgs.ifas.ufl.edu/jobs/Assistantship-Student"),
+    dict(name="Virginia Tech Sustainable Biomaterials", kind="page",
+         url="https://sbio.vt.edu/graduate/department-graduate-opportunities.html"),
+    dict(name="UConn EEB Job Opportunities List", kind="links",
+         url="https://eeb.uconn.edu/category/opportunities/", link_pattern=r"eeb\.uconn\.edu/20\d\d/", mixed=True),
+
+    # --- Canada ----------------------------------------------------------------
+    dict(name="Canadian Society for Ecology and Evolution Job Board", kind="links",
+         url="https://csee-scee.ca/job-board", link_pattern=r"csee-scee\.ca/(?:fr/)?job/", mixed=True),
+    dict(name="Canadian Society of Zoologists Job Postings", kind="links",
+         url="https://www.csz-scz.ca/job-postings", link_pattern=r"csz-scz\.ca/job-postings/.+", mixed=True),
+    dict(name="Canadian Society of Soil Science Opportunities", kind="page",
+         url="https://csss.ca/professional-and-graduate-student-opportunities/"),
+    dict(name="Entomological Society of Canada Opportunities", kind="page",
+         url="https://esc-sec.ca/opportunities-2/"),
+    dict(name="University of Alberta ALES Graduate Positions", kind="page",
+         url="https://gradpositions.ales.ualberta.ca/"),
+    dict(name="UBC Forestry Career Opportunities", kind="page",
+         url="https://forestry.ubc.ca/category/career-opportunities"),
+]
+
+# Job boards that block robots: their postings are reached through web search
+# restricted to that site (each costs 1 Tavily credit per day).
+SITE_SEARCHES = [
+    dict(name="The Wildlife Society Career Center", domain="careers.wildlife.org", query="graduate assistantship MS PhD"),
+    dict(name="ASA-CSSA-SSSA Career Center", domain="careers.careerplacement.org", query="graduate assistantship MS PhD"),
+    dict(name="Society of American Foresters Career Center", domain="careercenter.eforester.org", query="graduate assistantship MS PhD"),
+    dict(name="American Fisheries Society Job Board", domain="jobs.fisheries.org", query="graduate assistantship MS PhD"),
 ]
 
 # ---------------------------------------------------------------------------
@@ -156,6 +175,8 @@ SEARCH_PATTERNS = [
     '"PhD position" {topic} university USA',
     '"M.S. position" {topic} university',
     'recruiting graduate students {topic} lab',
+    '"MSc position" {topic} Canada university',
+    '"graduate student position" {topic} Canada',
 ]
 # Sites that are never real postings or are copies of postings elsewhere.
 SEARCH_EXCLUDE_DOMAINS = [

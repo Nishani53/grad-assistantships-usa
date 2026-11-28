@@ -72,6 +72,13 @@ def run(use_search=True, use_ai=True, limit=None, today=None) -> dict:
             if info.get("status") == "rejected" and re.search(r"deadline|expired|passed", info.get("reason", ""), re.I):
                 info["checked"] = "2000-01-01"
         state["past_deadline_kept"] = True
+    if state.get("prompt_version", 1) < ai.PROMPT_VERSION:
+        # The checker's instructions changed: re-check published pages with the new instructions.
+        for info in pages.values():
+            if info.get("status") == "published":
+                info["hash"] = ""
+                info["checked"] = "2000-01-01"
+        state["prompt_version"] = ai.PROMPT_VERSION
 
     # 1. Collect -----------------------------------------------------------
     candidates, health = sources.collect_boards()

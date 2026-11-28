@@ -34,6 +34,12 @@ STATE_ABBR = {
     "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia",
     "WI": "Wisconsin", "WY": "Wyoming", "PR": "Puerto Rico", "DC": "District of Columbia",
 }
+PROVINCE_ABBR = {
+    "AB": "Alberta", "BC": "British Columbia", "MB": "Manitoba", "NB": "New Brunswick",
+    "NL": "Newfoundland and Labrador", "NS": "Nova Scotia", "ON": "Ontario", "PE": "Prince Edward Island",
+    "QC": "Quebec", "SK": "Saskatchewan", "NT": "Northwest Territories", "NU": "Nunavut", "YT": "Yukon",
+}
+PROVINCE_NAMES = set(PROVINCE_ABBR.values())
 
 
 def read_json(path: Path, default):
@@ -67,13 +73,24 @@ def listing_id(norm_url: str, title: str) -> str:
 
 
 def fix_state(value: str) -> str:
-    v = web.clean(value)
+    """Normalise a US state or Canadian province to its full name ('' if unknown)."""
+    v = web.clean(value).replace("Québec", "Quebec")
     if v.upper() in STATE_ABBR:
         return STATE_ABBR[v.upper()]
-    for name in US_STATE_NAMES:
+    if v.upper() in PROVINCE_ABBR:
+        return PROVINCE_ABBR[v.upper()]
+    for name in US_STATE_NAMES | PROVINCE_NAMES:
         if v.lower() == name.lower():
             return name
     return ""
+
+
+def country_of(state: str, given: str) -> str:
+    if state in PROVINCE_NAMES:
+        return "Canada"
+    if state:
+        return "United States"
+    return given if given in ("United States", "Canada") else ""
 
 
 def make_listings(positions: list[dict], url: str, source: str, today: date, checked_by: str,
@@ -98,6 +115,16 @@ def make_listings(positions: list[dict], url: str, source: str, today: date, che
             drops.append(f"deadline long past: {title[:60]}")
             continue
         state = fix_state(p.get("state", ""))
+        country = country_of(state, p.get("country", ""))
+        if not state and rules.FOREIGN.search(f'{p.get("university", "")} {p.get("city", "")}'):
+            drops.append(f"outside the US and Canada: {title[:60]}")
+            continue
+        if p.get("country") and p.get("country") not in ("United States", "Canada"):
+            drops.append(f"outside the US and Canada: {title[:60]}")
+            continue
+        if p.get("relevance") == "Not related":
+            drops.append(f"off-topic: {title[:60]}")
+            continue
         lid = listing_id(norm, title)
         prev = old.get(lid, {})
         out.append(dict(
@@ -105,7 +132,8 @@ def make_listings(positions: list[dict], url: str, source: str, today: date, che
             university=web.clean(p.get("university"))[:150] or "See posting",
             department=web.clean(p.get("department"))[:150],
             advisor=web.clean(p.get("advisor"))[:150],
-            city=web.clean(p.get("city"))[:80], state=state,
+            city=web.clean(p.get("city"))[:80], state=state, country=country or "United States",
+            category="possible" if p.get("relevance") == "Possibly related" else "main",
             degree=p.get("degree") if p.get("degree") in ("MS", "PhD", "MS or PhD") else "Graduate (unspecified)",
             field=rules.is_valid_field(p.get("field", "")),
             topics=[web.clean(t)[:40] for t in (p.get("topics") or []) if web.clean(t)][:5],
@@ -132,10 +160,34 @@ def rule_positions(verdict: dict) -> list[dict]:
     return [verdict] if ok else []
 
 
-def _dedupe_key(item: dict) -> str:
-    t = re.sub(r"[^a-z0-9]", "", item["title"].lower())[:70]
-    u = re.sub(r"[^a-z0-9]", "", item["university"].lower())[:40]
-    return f"{t}|{u}"
+_STOP = set("""a an and the of in on for to at with from by graduate grad research assistantship assistantships
+assistant position positions student students opportunity opportunities ms m s phd ph d master masters
+science doctoral doctorate program project lab funded fully new open available seeking""".split())
+
+
+def _tokens(title: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", title.lower()) if w not in _STOP and len(w) > 1}
+
+
+def _uni(item: dict) -> str:
+    return re.sub(r"[^a-z0-9]", "", item["university"].lower())[:40]
+
+
+def _degrees_compatible(a: str, b: str) -> bool:
+    loose = {"MS or PhD", "Graduate (unspecified)"}
+    return a == b or a in loose or b in loose
+
+
+def same_position(a: dict, b: dict) -> bool:
+    """True if a and b look like the same opening (copies on different sites, small title changes)."""
+    if _uni(a) != _uni(b) or not _degrees_compatible(a.get("degree", ""), b.get("degree", "")):
+        return False
+    ta, tb = _tokens(a["title"]), _tokens(b["title"])
+    if ta == tb:
+        return True
+    if min(len(ta), len(tb)) < 2:
+        return False
+    return len(ta & tb) / len(ta | tb) >= 0.6
 
 
 def _richness(item: dict) -> int:
@@ -145,7 +197,7 @@ def _richness(item: dict) -> int:
 
 def finalize(listings: list[dict], today: date) -> list[dict]:
     """Drop expired items and merge copies of the same position found on different sites."""
-    keep: dict[str, dict] = {}
+    keep: list[dict] = []
     for item in listings:
         if item.get("deadline") and item["deadline"] < (today - timedelta(days=config.KEEP_AFTER_DEADLINE_DAYS)).isoformat():
             continue
@@ -155,34 +207,37 @@ def finalize(listings: list[dict], today: date) -> list[dict]:
                     continue
             except (KeyError, ValueError):
                 pass
-        key = _dedupe_key(item)
-        if key in keep:
-            a, b = keep[key], item
+        match = next((i for i, k in enumerate(keep) if same_position(k, item)), None)
+        if match is not None:
+            a, b = keep[match], item
             best, other = (a, b) if _richness(a) >= _richness(b) else (b, a)
             best = dict(best)
             best["sources"] = sorted(set(a.get("sources", [])) | set(b.get("sources", [])))
             best["also_at"] = sorted({u for u in (a.get("also_at", []) + b.get("also_at", []) + [other["url"]])
                                       if u != best["url"]})[:5]
             best["first_seen"] = min(a["first_seen"], b["first_seen"])
-            keep[key] = best
+            if a.get("degree") != b.get("degree"):
+                best["degree"] = "MS or PhD"
+            keep[match] = best
         else:
-            keep[key] = item
+            keep.append(item)
 
     def sort_key(x):
         return (x["first_seen"], x.get("deadline") or "9999")
-    return sorted(keep.values(), key=sort_key, reverse=True)
+    return sorted(keep, key=sort_key, reverse=True)
 
 
 def save_outputs(listings: list[dict], state: dict, report: dict) -> None:
     now = datetime.now(ZoneInfo("America/New_York"))
     week_ago = (now.date() - timedelta(days=7)).isoformat()
     today = now.date().isoformat()
-    open_now = [x for x in listings if not x.get("deadline") or x["deadline"] >= today]
+    open_now = [x for x in listings if (not x.get("deadline") or x["deadline"] >= today)
+                and x.get("category", "main") == "main"]
     write_json(LISTINGS, {
         "site": config.SITE_NAME,
         "last_updated": now.strftime("%Y-%m-%d %H:%M %Z"),
         "count": len(open_now),
-        "past_deadline": len(listings) - len(open_now),
+        "possibly_related": sum(1 for x in listings if x.get("category") == "possible"),
         "new_this_week": sum(1 for x in open_now if x["first_seen"] >= week_ago),
         "fields": config.FIELDS,
         "listings": listings,

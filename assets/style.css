@@ -113,6 +113,8 @@ select:disabled { opacity: .5; cursor: not-allowed; }
 .tag.degree { background: var(--spruce); color: #fff; }
 .tag.intl { background: #e3ecf5; color: #24496f; }
 .tag.us { background: #f1efe9; color: #6d6252; }
+.tag.ca { background: #fbe9e7; color: #9b2c1f; }
+.tag.maybe { background: transparent; border: 1px dashed #b9c9ad; color: var(--ink-soft); }
 .due { text-align: right; display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 2px; }
 .due-date { font-family: var(--display); font-size: 1.15rem; color: var(--ink); white-space: nowrap; }
 .due-left { font-size: .82rem; color: var(--ink-soft); }

@@ -5,7 +5,7 @@ const REPO = "Nishani53/grad-assistantships-usa";
 const PAGE_SIZE = 40;
 const $ = (id) => document.getElementById(id);
 const state = { all: [], shown: [], limit: PAGE_SIZE };
-const FILTERS = ["q", "field", "degree", "state", "intl", "funding", "sort", "newonly", "view"];
+const FILTERS = ["q", "field", "degree", "country", "state", "intl", "funding", "sort", "newonly", "view"];
 
 const DAY = 86400000;
 const todayISO = () => new Date().toISOString().slice(0, 10);
@@ -53,9 +53,12 @@ function restoreFromUrl() {
   }
 }
 const isPast = (x) => Boolean(x.deadline) && x.deadline < todayISO();
+const isPossible = (x) => x.category === "possible";
+const viewOf = (x) => (isPast(x) ? "past" : isPossible(x) ? "possible" : "");
 
 function matches(x, f, skipField, skipView) {
-  if (!skipView && (f.view === "past") !== isPast(x)) return false;
+  if (!skipView && viewOf(x) !== (f.view || "")) return false;
+  if (f.country && (x.country || "United States") !== f.country) return false;
   if (f.q) {
     const hay = [x.title, x.university, x.department, x.advisor, x.city, x.state, x.field, x.summary,
       (x.topics || []).join(" ")].join(" ").toLowerCase();
@@ -113,7 +116,9 @@ function row(x) {
   tags.append(el("span", "tag degree", x.degree === "Graduate (unspecified)" ? "Graduate" : x.degree));
   tags.append(el("span", "tag", x.field));
   if (x.international === "Open to international applicants") tags.append(el("span", "tag intl", "International welcome"));
-  if (x.international === "US citizens / permanent residents only") tags.append(el("span", "tag us", "US citizens only"));
+  if (x.international === "US citizens / permanent residents only") tags.append(el("span", "tag us", x.country === "Canada" ? "Canadians only" : "US citizens only"));
+  if (x.country === "Canada") tags.append(el("span", "tag ca", "Canada"));
+  if (isPossible(x)) tags.append(el("span", "tag maybe", "Possibly related"));
   if (["Funded", "Partially funded"].includes(x.funding_status)) tags.append(el("span", "tag", x.funding_status));
 
   const dDate = node.querySelector(".due-date"), dLeft = node.querySelector(".due-left");
@@ -178,12 +183,14 @@ function update() {
   drawChips(f);
   const active = FILTERS.some((k) => !["sort", "view"].includes(k) && f[k]);
   $("reset").hidden = !active;
-  const past = f.view === "past";
+  const past = f.view === "past", possible = f.view === "possible";
   $("count").textContent = active ? `${plural(rows.length, "position")} match these filters`
-    : past ? `${plural(rows.length, "position")} past the deadline` : plural(rows.length, "open position");
+    : past ? `${plural(rows.length, "position")} past the deadline`
+    : possible ? `${plural(rows.length, "possibly related position")}` : plural(rows.length, "open position");
   $("past-note").hidden = !past;
+  $("possible-note").hidden = !possible;
   $("sort").disabled = past;
-  for (const [id, view] of [["tab-open", ""], ["tab-past", "past"]]) {
+  for (const [id, view] of [["tab-open", ""], ["tab-possible", "possible"], ["tab-past", "past"]]) {
     const tab = $(id);
     tab.setAttribute("aria-selected", String(f.view === view));
     tab.querySelector(".n").textContent = state.all.filter((x) => matches(x, { ...f, view }, false, false)).length;
@@ -197,9 +204,20 @@ function draw() {
   $("more").textContent = `Show ${Math.min(PAGE_SIZE, state.shown.length - state.limit)} more`;
 }
 
-function fillSelect(id, values) {
-  const s = $(id);
-  for (const v of values) { const o = el("option", "", v); o.value = v; s.append(o); }
+// States and provinces, grouped by country. Picking a country narrows the list.
+function fillStates() {
+  const s = $("state"), keep = s.value, country = $("country").value;
+  s.replaceChildren(Object.assign(el("option", "", "All"), { value: "" }));
+  for (const c of ["United States", "Canada"]) {
+    if (country && country !== c) continue;
+    const names = [...new Set(state.all.filter((x) => (x.country || "United States") === c).map((x) => x.state).filter(Boolean))].sort();
+    if (!names.length) continue;
+    const group = document.createElement("optgroup");
+    group.label = c;
+    for (const v of names) { const o = el("option", "", v); o.value = v; group.append(o); }
+    s.append(group);
+  }
+  s.value = [...s.options].some((o) => o.value === keep) ? keep : "";
 }
 
 async function load() {
@@ -213,9 +231,9 @@ async function load() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     state.all = Array.isArray(data.listings) ? data.listings : [];
-    fillSelect("state", [...new Set(state.all.map((x) => x.state).filter(Boolean))].sort());
+    fillStates();
 
-    const openNow = state.all.filter((x) => !isPast(x));
+    const openNow = state.all.filter((x) => viewOf(x) === "");
     const n = openNow.length;
     const fresh = openNow.filter((x) => x.first_seen >= weekAgo()).length;
     const tally = $("tally");
@@ -241,6 +259,7 @@ async function load() {
 for (const tab of document.querySelectorAll(".tab")) {
   tab.addEventListener("click", () => { $("view").value = tab.dataset.view; update(); });
 }
+$("country").addEventListener("change", fillStates);
 for (const id of FILTERS) if (!["field", "view"].includes(id)) $(id).addEventListener(id === "q" ? "input" : "change", update);
 $("more").addEventListener("click", () => { state.limit += PAGE_SIZE; draw(); });
 $("reset").addEventListener("click", () => {

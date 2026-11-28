@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grad Assistantships USA: MS and PhD positions in forestry, agriculture and natural resources</title>
-  <meta name="description" content="Open MS and PhD assistantships in forestry, agriculture, soils, plants, wildlife, ecology and related fields at US universities. Updated every morning.">
+  <title>Grad Assistantships USA: MS and PhD positions in forestry, agriculture and natural resources in the US and Canada</title>
+  <meta name="description" content="Open MS and PhD assistantships in forestry, agriculture, soils, plants, wildlife, ecology and related fields at universities in the United States and Canada. Updated every morning.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232d5a43'/%3E%3Ccircle cx='15' cy='17' r='10.5' fill='none' stroke='%23e8efdf' stroke-width='1.6'/%3E%3Ccircle cx='14.5' cy='17.5' r='6' fill='none' stroke='%23e8efdf' stroke-width='1.6'/%3E%3Ccircle cx='14' cy='18' r='1.8' fill='%23e8efdf'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=3">
+  <link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#results">Skip to positions</a>
@@ -27,7 +27,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <h1>Find a funded MS or PhD position in the United States.</h1>
+        <h1>Find a funded MS or PhD position in the United States or Canada.</h1>
         <p class="lede">Forestry, agriculture, soils, plants, wildlife, fisheries, ecology, water, food and climate. New openings are added every morning.</p>
         <p class="tally" id="tally" aria-live="polite">Loading positions…</p>
         <label class="search">
@@ -55,7 +55,9 @@
         <label><span>Degree</span><select id="degree">
           <option value="">Any degree</option><option value="MS">MS</option><option value="PhD">PhD</option>
           <option value="MS or PhD">MS or PhD</option><option value="Graduate (unspecified)">Not specified</option></select></label>
-        <label><span>State</span><select id="state"><option value="">All states</option></select></label>
+        <label><span>Country</span><select id="country">
+          <option value="">US and Canada</option><option value="United States">United States</option><option value="Canada">Canada</option></select></label>
+        <label><span>State or province</span><select id="state"><option value="">All</option></select></label>
         <label><span>Who can apply</span><select id="intl">
           <option value="">Everyone</option>
           <option value="welcome">International welcome</option>
@@ -73,10 +75,12 @@
     <div class="results-head">
       <div class="tabs" role="tablist" aria-label="Deadline">
         <button type="button" role="tab" class="tab" data-view="" id="tab-open" aria-selected="true">Open now <span class="n"></span></button>
+        <button type="button" role="tab" class="tab" data-view="possible" id="tab-possible" aria-selected="false">Possibly related <span class="n"></span></button>
         <button type="button" role="tab" class="tab" data-view="past" id="tab-past" aria-selected="false">Past deadline <span class="n"></span></button>
       </div>
       <button id="reset" type="button" class="textbtn" hidden>Clear filters</button>
     </div>
+    <p id="possible-note" class="past-note" hidden>These positions have some link to forestry, agriculture or the environment, such as microbiology, biotechnology, environmental engineering or data science, but are not squarely in those fields. Read the posting to see whether it fits your background.</p>
     <p id="past-note" class="past-note" hidden>These deadlines have passed, but many labs still read late applications until someone is hired. Email the advisor to ask before you apply. Positions leave this list 4 months after their deadline, or sooner if the posting says it is filled.</p>
     <h2 id="count" class="count"></h2>
 
@@ -90,8 +94,8 @@
     <div class="wrap how-inner">
       <div>
         <h2>How positions get here</h2>
-        <p>Every morning this site reads graduate job boards run by universities and professional societies (Texas A&amp;M, UGA Warnell, The Wildlife Society, the American Fisheries Society, the Society of American Foresters, the agronomy, crop and soil science societies, APS), the ECOLOG-L and EvolDir mailing lists, department pages, and the wider web.</p>
-        <p>An AI model reads each new page and keeps it only if it is an unfilled graduate position at a US institution in a related field. It notes the deadline, funding and who can apply. When a deadline passes, the position moves to the Past deadline tab for four months, because many labs still accept late applicants.</p>
+        <p>Every morning this site reads graduate job boards run by universities and professional societies in both countries (Texas A&amp;M, UGA Warnell, The Wildlife Society, the American Fisheries Society, the Society of American Foresters, the agronomy, crop and soil science societies, APS, the Canadian ecology, zoology, soil science and entomology societies), the ECOLOG-L and EvolDir mailing lists, department pages, and the wider web.</p>
+        <p>An AI model reads each new page and keeps it only if it is an unfilled graduate position at a university in the United States or Canada. Positions squarely in these fields go in the main list; ones with a partial link go under Possibly related. It notes the deadline, funding and who can apply. When a deadline passes, the position moves to the Past deadline tab for four months, because many labs still accept late applicants.</p>
       </div>
       <div>
         <h2>Before you apply</h2>
@@ -137,6 +141,6 @@
     </li>
   </template>
 
-  <script src="assets/app.js?v=3"></script>
+  <script src="assets/app.js?v=4"></script>
 </body>
 </html>

@@ -55,7 +55,7 @@ class DateAndFieldTests(unittest.TestCase):
                 "University of Maine, Orono, Maine. Stipend $30,000 per year. Application deadline: January 15, 2027.")
         v = rules.rule_verdict("PhD Assistantship in Forest Ecology", text, "https://umaine.edu/x", TODAY)
         self.assertEqual(store.rule_positions(v)[0]["deadline"], "2027-01-15")
-        foreign = rules.rule_verdict("PhD position in forest ecology", "PhD student wanted at a university in Ontario, Canada.",
+        foreign = rules.rule_verdict("PhD position in forest ecology", "PhD student wanted at a university in Freiburg, Germany.",
                                      "https://example.ca/x", TODAY)
         self.assertEqual(store.rule_positions(foreign), [])
 
@@ -120,6 +120,56 @@ class StoreTests(unittest.TestCase):
 
     def test_normalize_url(self):
         self.assertEqual(web.normalize_url("http://www.x.edu/a/?utm_source=t&id=2"), "https://x.edu/a?id=2")
+
+
+class DuplicateAndFilterTests(unittest.TestCase):
+    def item(self, title, degree="MS", uni="University of Wyoming"):
+        return dict(title=title, degree=degree, university=uni)
+
+    def test_same_position(self):
+        a = self.item("Graduate Assistantship (M.S.) Amphibian Ecology")
+        self.assertTrue(store.same_position(a, self.item("Graduate Assistantship (M.S.) in Amphibian Ecology")))
+        self.assertTrue(store.same_position(a, self.item("Graduate Research Assistantship in Amphibian Ecology and Conservation", "MS or PhD")))
+        self.assertFalse(store.same_position(self.item("MS Student - Bay Area Raccoon Project", "MS"),
+                                             self.item("PhD Student - Bay Area Raccoon Project", "PhD")))
+        self.assertFalse(store.same_position(
+            self.item("Master of Science (MS) Assistantship in Urban Forestry (Urban Forest Inventories)", uni="Auburn University"),
+            self.item("Master of Science (MS) Assistantship in Urban Forestry (Human Dimensions)", uni="Auburn University")))
+        self.assertFalse(store.same_position(a, self.item("Graduate Assistantship (M.S.) Amphibian Ecology", uni="Utah State University")))
+
+    def test_foreign_and_offtopic_dropped(self):
+        base = dict(degree="MS or PhD", field="Water, Hydrology & Watersheds", funding_status="Funded", deadline="2027-01-15",
+                    international="Not stated", summary="x", confidence=0.9)
+        ubc = dict(base, title="Graduate Student Opportunities in Freshwater Science", university="University of Melbourne",
+                   city="Melbourne, Australia", state="")
+        cancer = dict(base, title="Fully Funded PhD Opportunity in Cancer Metastasis", university="William & Mary",
+                      state="Virginia", relevance="Not related")
+        items, drops = store.make_listings([ubc, cancer], "https://x/p", "S", TODAY, "AI", {})
+        self.assertEqual(items, [])
+        self.assertEqual(len(drops), 2)
+
+    def test_canada_and_possibly_related(self):
+        base = dict(degree="MSc", field="Forestry & Forest Ecology", funding_status="Funded", deadline="2027-01-15",
+                    international="Not stated", summary="x", confidence=0.9)
+        ubc = dict(base, title="MSc in Northern Forest Ecology", university="University of British Columbia",
+                   city="Vancouver", state="BC", country="Canada", relevance="Clearly agriculture, forestry or natural resources")
+        biotech = dict(base, title="PhD in Microbial Biotechnology for Soil Health", university="Cornell University",
+                       state="New York", relevance="Possibly related")
+        items, drops = store.make_listings([ubc, biotech], "https://x/p", "S", TODAY, "AI", {})
+        self.assertEqual(drops, [])
+        self.assertEqual((items[0]["state"], items[0]["country"], items[0]["category"]), ("British Columbia", "Canada", "main"))
+        self.assertEqual((items[1]["country"], items[1]["category"]), ("United States", "possible"))
+
+    def test_page_board_follows_position_links(self):
+        html = """<main><h1>Research Assistantships and Other Positions</h1>
+          <a href="/?p=1">MS Research Assistantship - Longleaf Pine Stand Dynamics</a>
+          <a href="/?p=2">Post-Doctoral Fellow- Forest Operations</a>
+          <a href="https://other.org/x">MS Assistantship elsewhere</a></main>"""
+        class R: text = html
+        with mock.patch.object(web, "get", return_value=R()):
+            found = sources.collect_page(dict(name="Auburn", url="https://cfwe.auburn.edu/research-assistantships-and-positions/"))
+        self.assertEqual([c["url"] for c in found],
+                         ["https://cfwe.auburn.edu/research-assistantships-and-positions/", "https://cfwe.auburn.edu/?p=1"])
 
 
 class AIResponseTests(unittest.TestCase):

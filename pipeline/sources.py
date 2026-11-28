@@ -91,7 +91,12 @@ def parse_links(html: str, base_url: str, board) -> list[dict]:
 
 def collect_links(board) -> list[dict]:
     r = web.get(board["url"])
-    return parse_links(r.text, board["url"], board)
+    found = parse_links(r.text, board["url"], board)
+    if not found:
+        # The site's layout may have changed: fall back to any graduate-looking link on the same site.
+        host = re.escape(web.host_of(board["url"]))
+        found = parse_links(r.text, board["url"], dict(board, link_pattern=rf"^https?://(?:www\.)?{host}/"))
+    return found
 
 
 def collect_rss(board) -> list[dict]:
@@ -107,8 +112,18 @@ def collect_rss(board) -> list[dict]:
 
 
 def collect_page(board) -> list[dict]:
-    title, text = web.fetch_text(board["url"])
-    return [candidate(board["url"], title or board["name"], board["name"], kind="page", text=text)]
+    """A department/lab page: check the page itself, and every position it links to on the same site.
+
+    Many pages show only titles and link to each position's own page, so following the
+    links catches positions whose details are not on the main page.
+    """
+    r = web.get(board["url"])
+    title, text = web.html_to_text(r.text)
+    found = [candidate(board["url"], title or board["name"], board["name"], kind="page", text=text)]
+    host = re.escape(web.host_of(board["url"]))
+    links = parse_links(r.text, board["url"], dict(name=board["name"], mixed=True,
+                                                  link_pattern=rf"^https?://(?:www\.)?{host}/"))
+    return found + links[:25]
 
 
 COLLECTORS = {"tamu": collect_tamu, "links": collect_links, "rss": collect_rss, "page": collect_page}
@@ -182,14 +197,16 @@ def search_tavily(today: date, api_key: str | None = None) -> tuple[list[dict], 
         print("[SEARCH] TAVILY_API_KEY not set - web search skipped")
         return [], {"ok": False, "candidates": 0, "error": "no API key"}
     out, seen, ok, errors = [], set(), 0, []
-    for query in todays_queries(today, config.TAVILY_SEARCHES_PER_RUN):
+    jobs = [(q, "Web search", {"exclude_domains": config.SEARCH_EXCLUDE_DOMAINS})
+            for q in todays_queries(today, config.TAVILY_SEARCHES_PER_RUN)]
+    jobs += [(s["query"], s["name"], {"include_domains": [s["domain"]]}) for s in config.SITE_SEARCHES]
+    for query, label, extra in jobs:
         try:
             r = requests.post("https://api.tavily.com/search", timeout=60,
                               headers={"Authorization": f"Bearer {key}"},
                               json={"query": query, "search_depth": "basic", "topic": "general",
                                     "max_results": config.TAVILY_RESULTS_PER_SEARCH, "time_range": "month",
-                                    "include_raw_content": True,
-                                    "exclude_domains": config.SEARCH_EXCLUDE_DOMAINS})
+                                    "include_raw_content": True, **extra})
             if r.status_code in (401, 403):
                 return out, {"ok": False, "candidates": len(out), "error": f"Tavily rejected the key (HTTP {r.status_code})"}
             if r.status_code == 429 or r.status_code == 432:
@@ -206,7 +223,7 @@ def search_tavily(today: date, api_key: str | None = None) -> tuple[list[dict], 
                 title, snippet = res.get("title", ""), res.get("content", "")
                 if not rules.looks_graduate(title, snippet, mixed=True):
                     continue
-                out.append(candidate(url, title, "Web search", snippet=snippet,
+                out.append(candidate(url, title, label, snippet=snippet,
                                      kind="page", text=web.clean(res.get("raw_content") or "")[:20000]))
         except (requests.RequestException, ValueError) as exc:
             errors.append(str(exc)[:120])

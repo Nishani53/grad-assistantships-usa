@@ -47,9 +47,12 @@ FIELD_SIGNAL = re.compile(
     r"bird|mammal|deer|bee|herpet|reptile|amphib|fox|wolf|mussel|turtle|salmon|trout|elk|moose",
     re.I,
 )
+CA_PROVINCES = ("Alberta|British Columbia|Manitoba|New Brunswick|Newfoundland and Labrador|Nova Scotia|"
+                "Ontario|Prince Edward Island|Quebec|Québec|Saskatchewan|Northwest Territories|Nunavut|Yukon")
+CANADA_SIGNAL = re.compile(rf"\b(?:Canada|Canadian|NSERC|{CA_PROVINCES})\b")
+# Countries outside the US and Canada (positions there are not listed).
 FOREIGN = re.compile(
-    r"\b(?:Canada|Canadian|Ontario|Quebec|British Columbia|Alberta|Manitoba|Saskatchewan|Nova Scotia|"
-    r"United Kingdom|England|Scotland|Wales|Ireland|Germany|France|Netherlands|Belgium|Sweden|Norway|"
+    r"\b(?:United Kingdom|England|Scotland|Wales|Ireland|Germany|France|Netherlands|Belgium|Sweden|Norway|"
     r"Denmark|Finland|Switzerland|Austria|Spain|Portugal|Italy|Czech|Poland|Australia|New Zealand|"
     r"China|Japan|Korea|India|Pakistan|Bangladesh|Nepal|Brazil|Chile|Argentina|Mexico|South Africa|Kenya|Israel)\b"
 )
@@ -177,7 +180,8 @@ def rule_verdict(title: str, text: str, url: str, today: date) -> dict:
     specific = not GENERIC_TITLE.fullmatch(title.strip())
     related = bool(FIELD_SIGNAL.search(title) or len(FIELD_SIGNAL.findall(body[:3000])) >= 3)
     foreign = bool(FOREIGN.search(title) or (FOREIGN.search(body[:1500]) and not US_SIGNAL.search(body[:3000])))
-    in_usa = (is_edu or bool(US_SIGNAL.search(body[:4000]))) and not foreign
+    in_usa = (is_edu or host.endswith(".ca") or bool(US_SIGNAL.search(body[:4000]))
+              or bool(CANADA_SIGNAL.search(body[:4000]))) and not foreign
     expired = bool(EXPIRED.search(body[:3000])) or bool(
         deadline and deadline < today - timedelta(days=config.KEEP_AFTER_DEADLINE_DAYS))
     stipend = STIPEND.search(body)

@@ -21,7 +21,8 @@ import requests
 from . import config
 
 API = "https://generativelanguage.googleapis.com/v1beta"
-MAX_PAGE_CHARS = 14000
+MAX_PAGE_CHARS = 30000
+PROMPT_VERSION = 3  # raise this when PROMPT changes, so published pages are checked again
 
 
 class QuotaExhausted(Exception):
@@ -36,7 +37,8 @@ POSITION_SCHEMA = {
         "department": {"type": "STRING"},
         "advisor": {"type": "STRING", "description": "Supervising professor(s), if named."},
         "city": {"type": "STRING"},
-        "state": {"type": "STRING", "description": "Full US state name, e.g. 'Maine'."},
+        "state": {"type": "STRING", "description": "Full US state or Canadian province name, e.g. 'Maine' or 'Ontario'."},
+        "country": {"type": "STRING", "enum": ["United States", "Canada"]},
         "degree": {"type": "STRING", "enum": ["MS", "PhD", "MS or PhD", "Graduate (unspecified)"]},
         "field": {"type": "STRING", "enum": config.FIELDS},
         "topics": {"type": "ARRAY", "items": {"type": "STRING"}, "description": "2-5 short research keywords."},
@@ -49,10 +51,13 @@ POSITION_SCHEMA = {
             "Open to international applicants", "US citizens / permanent residents only", "Not stated"]},
         "how_to_apply": {"type": "STRING", "description": "One sentence: what to send and to whom (no email addresses)."},
         "summary": {"type": "STRING", "description": "Two plain sentences in your own words describing the project."},
+        "relevance": {"type": "STRING", "enum": [
+            "Clearly agriculture, forestry or natural resources", "Related environmental or life science",
+            "Possibly related", "Not related"]},
         "confidence": {"type": "NUMBER", "description": "0-1: how sure you are this is a real, unfilled, US graduate position."},
     },
-    "required": ["title", "university", "state", "degree", "field", "funding_status", "deadline",
-                 "international", "summary", "confidence"],
+    "required": ["title", "university", "state", "country", "degree", "field", "funding_status", "deadline",
+                 "international", "summary", "relevance", "confidence"],
 }
 RESPONSE_SCHEMA = {
     "type": "OBJECT",
@@ -71,11 +76,16 @@ Today's date is {today}.
 
 INCLUDE a position only if ALL are true:
 1. It recruits a specific student for an MS, PhD or other graduate degree (a lab/project/advisor is seeking a student). Graduate research/teaching assistantships and graduate fellowships tied to a project count.
-2. The student would enroll at a university or institution in the United States (including Puerto Rico).
-3. The topic is broadly related to agriculture, forestry, natural resources, ecology, wildlife, fisheries, soils, water, plants, animals, food, environment, climate, or the data science/GIS/economics/engineering of those areas. Be inclusive.
+2. The student would enroll at a university or institution in the United States (including Puerto Rico) or Canada.
+3. The research has some connection to agriculture, forestry, natural resources, ecology, wildlife, fisheries, soils, water, plants, crops, livestock, food, the environment or climate (including GIS, remote sensing, data science, economics, policy or engineering applied to them). Rate this in "relevance":
+   - "Clearly agriculture, forestry or natural resources": the project is squarely about these subjects.
+   - "Related environmental or life science": ecology, environmental science, hydrology, climate, conservation and similar.
+   - "Possibly related": a real but partial link, e.g. microbiology or biotechnology with plant/soil/animal applications, environmental engineering, AI or data science with an environmental or agricultural use, animal health, rural sociology.
+   - "Not related": no link at all, e.g. cancer, human medicine, neuroscience, journalism, pure computer science or mechanical engineering. Still return the position, rated "Not related".
 4. It is not filled or closed: the page does not say the position is filled, closed or no longer accepting applications. A deadline that passed recently is OK (labs often accept late applicants), but exclude it if the deadline was more than {keep_days} days before today. If no deadline is given, include it.
 
-EXCLUDE: general graduate program/admissions/funding pages that do not describe a specific project or opening; faculty, postdoc, technician, staff, internship, undergraduate or seasonal jobs; positions outside the US; news stories; filled or closed positions.
+Positions in countries other than the US and Canada must be excluded.
+EXCLUDE: general graduate program/admissions/funding pages that do not describe a specific project or opening; research grants, travel awards and scholarships that are not a position recruiting a student; faculty, postdoc, technician, staff, internship, undergraduate or seasonal jobs; positions outside the US; news stories; filled or closed positions.
 
 If a page lists several separate openings, return each one. If nothing qualifies, return an empty positions list.
 Write the summary in your own words. Never invent details: leave a field empty if the page does not say it.
