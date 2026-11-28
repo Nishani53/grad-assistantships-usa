@@ -249,3 +249,23 @@ class QuotaTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FacebookPostTest(unittest.TestCase):
+    def test_picks_only_new_open_main_positions(self):
+        from datetime import date
+        from pipeline import facebook
+        today = date(2026, 12, 1)
+        rows = [
+            {"url": "a", "title": "A", "first_seen": "2026-12-01", "deadline": "2027-01-15", "category": "main"},
+            {"url": "b", "title": "B", "first_seen": "2026-12-01", "deadline": "2026-11-01", "category": "main"},
+            {"url": "c", "title": "C", "first_seen": "2026-12-01", "category": "possible"},
+            {"url": "d", "title": "D", "first_seen": "2026-10-01", "category": "main"},
+            {"url": "e", "title": "E", "first_seen": "2026-11-30", "category": "main"},
+        ]
+        got = [x["url"] for x in facebook.pick_new(rows, {"e"}, today)]
+        self.assertEqual(got, ["a"])
+        msg = facebook.compose([rows[0]], 50)
+        self.assertIn("1 new graduate assistantship\n", msg)
+        self.assertIn("Deadline Jan 15, 2027", msg)
+        self.assertIn(facebook.SITE_URL, msg)
