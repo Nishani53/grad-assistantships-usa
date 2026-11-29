@@ -1,17 +1,17 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 104,
- "minutes": 5.0,
+ "listings": 112,
+ "minutes": 4.7,
  "stats": {
-  "opened": 67,
+  "opened": 59,
   "unchanged": 0,
-  "ai_checks": 41,
+  "ai_checks": 36,
   "rule_checks": 0,
-  "published_pages": 6,
-  "rejected_pages": 35,
-  "fetch_errors": 26,
+  "published_pages": 7,
+  "rejected_pages": 29,
+  "fetch_errors": 23,
   "carried_over": 0
  },
  "sources": {
@@ -109,7 +109,7 @@
   },
   "Canadian Society of Soil Science Opportunities": {
    "ok": true,
-   "candidates": 2
+   "candidates": 1
   },
   "Entomological Society of Canada Opportunities": {
    "ok": true,
@@ -126,16 +126,17 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 112,
+   "candidates": 100,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "deadline long past: Graduate Research Assistantship: Southern Pine Silviculture ",
-  "deadline long past: MS Research Assistantship - Conservation & Development Local",
-  "low confidence (0.40): PhD Position in Analyzing Polymer Degradation by Soil Enzyme",
-  "off-topic: PhD or Master's Student in SATED Lab",
-  "low confidence (0.50): PhD position in Biogeochemistry/Soil Biology (f/m/x) Soil mi"
+  "off-topic: PhD student position in mollusk sclerochronology",
+  "off-topic: Ph.D. Student in Neuroscience",
+  "low confidence (0.40): Master of Science in Agro- and Environmental Nematology (UGe",
+  "low confidence (0.40): International Master of Science in Rural Development",
+  "off-topic: PhD Scholarship in Biomechanics",
+  "off-topic: MSc Scholarship in Biomechanics"
  ]
 }
