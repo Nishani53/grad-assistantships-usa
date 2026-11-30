@@ -559,7 +559,7 @@ async function load() {
   $("repo-link").href = `https://github.com/${REPO}`;
   try {
     const [data, fields, geo] = await Promise.all([
-      getJSON(`data/listings.json?v=${Date.now()}`), getJSON("assets/fields.json?v=5"), getJSON("assets/map.json?v=5").catch(() => null)]);
+      getJSON(`data/listings.json?v=${Date.now()}`), getJSON("assets/fields.json?v=6"), getJSON("assets/map.json?v=6").catch(() => null)]);
     state.styles = fields.fields; state.icons = fields.icons;
     state.all = Array.isArray(data.listings) ? data.listings : [];
     if (geo) buildMap(geo); else $("map-card").hidden = true;
@@ -586,6 +586,39 @@ async function load() {
     $("notice").textContent = "The list of positions could not be loaded. Refresh the page, or try again in a few minutes.";
   }
 }
+
+/* ---------- headline: cycles through the fields this site covers ---------- */
+const ROT = ["Soil Science", "Forestry", "Crop Science", "Horticulture", "Wildlife Ecology", "Plant Breeding",
+  "Fisheries", "Agronomy", "Water Resources", "Animal Science", "Food Science", "Entomology", "Climate Science",
+  "Remote Sensing", "Agricultural Economics", "Rangeland Ecology", "Plant Pathology"];
+function fitRot() {
+  const r = $("rot");
+  if (!r) return;
+  r.style.fontSize = "";
+  const room = r.parentElement.clientWidth, need = r.scrollWidth;
+  if (need > room) r.style.fontSize = `${Math.floor((room / need) * 100)}%`;
+}
+window.addEventListener("resize", fitRot);
+function rotateHeadline() {
+  const r = $("rot");
+  if (!r) return;
+  fitRot();
+  if (reduceMotion) return;
+  let i = 0;
+  setInterval(() => {
+    if (document.hidden) return;
+    r.classList.add("out");
+    setTimeout(() => {
+      i = (i + 1) % ROT.length;
+      r.textContent = ROT[i];
+      fitRot();
+      r.classList.remove("out"); r.classList.add("in");
+      void r.offsetWidth;
+      r.classList.remove("in");
+    }, 420);
+  }, 2400);
+}
+rotateHeadline();
 
 /* ---------- wiring ---------- */
 for (const tab of document.querySelectorAll(".tab")) {

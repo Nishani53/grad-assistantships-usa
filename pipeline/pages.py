@@ -30,7 +30,7 @@ PAGES = Path("p")
 SITEMAP = Path("sitemap.xml")
 CLOSED = store.DATA / "closed.json"
 SITE = config.SITE_URL
-ASSET_VERSION = "5"
+ASSET_VERSION = "6"
 KEEP_FIELDS = ("id", "title", "university", "department", "advisor", "city", "state", "country", "degree", "field",
                "topics", "funding_status", "funding", "stipend", "tuition", "deadline", "deadline_note", "start_term",
                "international", "how_to_apply", "summary", "url", "sources", "first_seen", "last_checked", "category")
@@ -42,31 +42,56 @@ esc = html.escape
 OG_W, OG_H = 1200, 630
 
 
+# share-picture colours: the website's "sunrise meadow" palette
+INK, INK_SOFT, FOREST, TERRA = "#2a2118", "#6c5d4f", "#2f6b46", "#e0703c"
+
+
+def _meadow_background() -> Image.Image:
+    """Peach in the top-left fading to sage in the bottom-right, with faint tree rings on the right."""
+    top, bottom = (255, 231, 210), (227, 240, 220)
+    grad = Image.linear_gradient("L").resize((OG_W, OG_H))          # 0 at the top, 255 at the bottom
+    diag = Image.linear_gradient("L").rotate(90, expand=True).resize((OG_W, OG_H))
+    mix = Image.blend(grad, diag, 0.5)
+    im = Image.composite(Image.new("RGB", (OG_W, OG_H), bottom), Image.new("RGB", (OG_W, OG_H), top), mix)
+    return im
+
+
+def _rings(d: ImageDraw.ImageDraw, cx: int, cy: int, rmax: int, seed: int, color: str) -> None:
+    import math
+    import random
+    rnd = random.Random(seed)
+    r = 18
+    while r < rmax:
+        r += rnd.randint(16, 32)
+        wob = [rnd.uniform(-1, 1) for _ in range(5)]
+        pts = []
+        for i in range(181):
+            a = i / 180 * 2 * math.pi
+            k = 1 + 0.035 * sum(wob[j] * math.sin((j + 2) * a + j) for j in range(5)) * (r / rmax)
+            pts.append((cx + r * k * math.cos(a), cy + r * 0.94 * k * math.sin(a)))
+        d.line(pts, fill=color, width=3, joint="curve")
+
+
 def share_picture(x: dict) -> bytes:
     """Draw the preview picture for one position (PNG bytes). No dates that change daily, so the file stays put."""
-    im = Image.new("RGB", (OG_W, OG_H), fbimage.SPRUCE_DEEP)
+    im = _meadow_background()
     d = ImageDraw.Draw(im)
-    fbimage.tree_rings(d, OG_W - 70, OG_H // 2 + 10, 420, seed=int(x["id"][:6], 16))
-    # soft dark wash over the left so text stays readable on top of the rings
-    wash = Image.new("L", (OG_W, OG_H), 0)
-    ImageDraw.Draw(wash).rectangle([0, 0, 760, OG_H], fill=150)
-    im.paste(Image.new("RGB", (OG_W, OG_H), fbimage.SPRUCE_DEEP), (0, 0), wash)
-    d = ImageDraw.Draw(im)
+    _rings(d, OG_W - 60, OG_H // 2 + 20, 400, seed=int(x["id"][:6], 16), color="#e9d8c2")
     color = present.field_style(x.get("field")).get("color", "#647468")
     d.rectangle([0, 0, 16, OG_H], fill=color)
 
     pad = 76
-    d.text((pad, 56), "Grad Assistantships USA", font=fbimage.serif(30), fill=fbimage.GOLD)
+    d.text((pad, 56), "Grad Assistantships USA", font=fbimage.serif(30), fill=TERRA)
     # degree pill + field
     pill = present.degree_label(x.get("degree"))
     pf = fbimage.sans(24, 800)
     pw = d.textlength(pill, font=pf) + 36
-    d.rounded_rectangle([pad, 116, pad + pw, 116 + 44], radius=22, fill=fbimage.GOLD)
-    d.text((pad + 18, 123), pill, font=pf, fill=fbimage.SPRUCE_DEEP)
+    d.rounded_rectangle([pad, 116, pad + pw, 116 + 44], radius=22, fill=FOREST)
+    d.text((pad + 18, 123), pill, font=pf, fill="#ffffff")
     field = (x.get("field") or "").replace("Other related field", "Related field")
     if field:
         line = fbimage.wrap(d, field, fbimage.sans(25, 600), OG_W - 2 * pad - pw - 30, 1)
-        d.text((pad + pw + 18, 125), line[0] if line else "", font=fbimage.sans(25, 600), fill=fbimage.LICHEN)
+        d.text((pad + pw + 18, 125), line[0] if line else "", font=fbimage.sans(25, 600), fill=color)
 
     # title: as large as fits in three lines
     width = OG_W - 2 * pad - 40
@@ -77,24 +102,24 @@ def share_picture(x: dict) -> bytes:
             break
     y = 196
     for ln in lines:
-        d.text((pad, y), ln, font=tf, fill=fbimage.PAPER)
+        d.text((pad, y), ln, font=tf, fill=INK)
         y += int(size * 1.2)
     where = ", ".join(p for p in [x.get("university"), x.get("state")] if p)
     if where:
         d.text((pad, y + 12), fbimage.wrap(d, where, fbimage.sans(30, 400), width, 1)[0],
-               font=fbimage.sans(30, 400), fill=fbimage.LICHEN)
+               font=fbimage.sans(30, 400), fill=INK_SOFT)
 
     # bottom chips
     chips = []
     if x.get("deadline"):
-        chips.append(("Apply by " + present.nice_date(x["deadline"]), fbimage.GOLD_WASH, "#7a5000"))
+        chips.append(("Apply by " + present.nice_date(x["deadline"]), "#fde6d9", "#9b3d12"))
     else:
-        chips.append((present.deadline_info(x, date.today())["label"], fbimage.GOLD_WASH, "#7a5000"))
+        chips.append((present.deadline_info(x, date.today())["label"], "#fde6d9", "#9b3d12"))
     head, _ = present.funding_message(x)
     if x.get("stipend") or x.get("funding_status") in ("Funded", "Partially funded"):
-        chips.append((head if len(head) <= 42 else "Funded", "#e3eedb", fbimage.SPRUCE_DEEP))
+        chips.append((head if len(head) <= 42 else "Funded", "#ffffff", FOREST))
     if x.get("international") == "Open to international applicants":
-        chips.append(("International students can apply", "#e3eedb", fbimage.SPRUCE_DEEP))
+        chips.append(("International students can apply", "#ffffff", FOREST))
     cx, cy, cf = pad, OG_H - 118, fbimage.sans(23, 800)
     for text, bg, fg in chips:
         w = d.textlength(text, font=cf) + 36
@@ -103,7 +128,7 @@ def share_picture(x: dict) -> bytes:
         d.rounded_rectangle([cx, cy, cx + w, cy + 46], radius=12, fill=bg)
         d.text((cx + 18, cy + 9), text, font=cf, fill=fg)
         cx += w + 12
-    d.text((pad, OG_H - 50), SITE.replace("https://", "").rstrip("/"), font=fbimage.sans(21, 400), fill="#a9bba5")
+    d.text((pad, OG_H - 50), SITE.replace("https://", "").rstrip("/"), font=fbimage.sans(21, 400), fill="#8a7a69")
 
     buf = io.BytesIO()
     im.quantize(colors=96, method=Image.Quantize.MEDIANCUT).save(buf, "PNG", optimize=True)
@@ -326,6 +351,7 @@ def build(listings: list[dict], today: date | None = None, previous: dict[str, d
     """Write/refresh every position page. `previous` = yesterday's listings by id (to write 'no longer listed' pages)."""
     previous = previous or {}
     today = today or date.today()
+    _remove_wrong_case_folder()
     PAGES.mkdir(exist_ok=True)
     live = {x["id"]: x for x in listings if x.get("id")}
     open_pool = [x for x in listings if x.get("category", "main") == "main"
@@ -371,6 +397,18 @@ def build(listings: list[dict], today: date | None = None, previous: dict[str, d
     _stage_for_commit()
     print(f"[PAGES] {stats}")
     return stats
+
+
+def _remove_wrong_case_folder() -> None:
+    """A folder uploaded by hand as 'P' (capital) is invisible at the /p/ web address. Remove it; the pages
+    are rebuilt in the correct 'p' folder below."""
+    names = {x.name for x in Path(".").iterdir() if x.is_dir()}
+    for wrong in names:
+        if wrong.lower() == PAGES.name and wrong != PAGES.name:
+            shutil.rmtree(wrong, ignore_errors=True)
+            print(f"[PAGES] removed folder '{wrong}' (web addresses need lowercase '{PAGES.name}')")
+            if os.environ.get("GITHUB_ACTIONS") == "true":
+                subprocess.run(["git", "add", "-A", wrong], check=False, timeout=120)
 
 
 def sitemap(items: list[dict]) -> str:

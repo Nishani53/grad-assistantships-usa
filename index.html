@@ -15,11 +15,11 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#0c2217">
+  <meta name="theme-color" content="#ffe9d6">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/YoungSerif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="data/listings.json" as="fetch" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=5">
+  <link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
   <a class="skip" href="#list-top">Skip to positions</a>
@@ -40,8 +40,8 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span><span id="eyebrow">Updated every morning · United States and Canada</span></p>
-        <h1 id="hero-h">Find a funded MS or PhD in <em>forests</em>, <em>farms</em>, water and wildlife.</h1>
-        <p class="lede">Graduate assistantships at universities across the United States and Canada, gathered every morning from job boards, mailing lists and lab pages. Free for every student, no sign-up.</p>
+        <h1 id="hero-h"><span class="sr">Find a funded MS or PhD in agriculture, forestry, natural resources and the environment.</span><span aria-hidden="true">Find a funded MS or PhD in <span class="rot-wrap"><span class="rot" id="rot">Soil Science</span></span></span></h1>
+        <p class="lede">Agriculture, forestry, crops, soils, horticulture, plants, animals, wildlife, fisheries, water, food, climate and more, at universities across the United States and Canada. Gathered every morning from job boards, mailing lists and lab pages. Free, no sign-up.</p>
         <form class="search" role="search" onsubmit="return false">
           <label class="sr" for="q">Search positions</label>
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
@@ -102,7 +102,9 @@
       <button type="button" class="filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters <span class="badge" id="filter-n" hidden></span></button>
     </div>
 
+    <div class="results-grid">
     <section class="filters" id="filters" aria-label="Filter positions">
+      <p class="side-h">Research field</p>
       <div class="chips" id="fields" role="group" aria-label="Research field"></div>
       <div class="selects">
         <label>Degree<select id="degree">
@@ -127,6 +129,7 @@
       <input type="hidden" id="field" value="">
       <input type="hidden" id="view" value="">
     </section>
+    <div class="results-main">
 
     <p id="possible-note" class="note" hidden>These positions have some link to forestry, agriculture or the environment, such as microbiology, biotechnology, environmental engineering or data science, but are not squarely in those fields. Read the posting to see whether it fits your background.</p>
     <p id="past-note" class="note" hidden>These deadlines have passed, but many labs still read late applications until someone is hired. Email the advisor to ask before you apply. Positions leave this list 4 months after their deadline, or sooner if the posting says it is filled.</p>
@@ -138,6 +141,8 @@
     <ol id="list" class="list"></ol>
     <div class="more-wrap"><button id="more" type="button" class="btn" hidden>Show more</button></div>
     <p id="empty" class="notice" hidden>Nothing matches these filters. Remove a filter or try a broader word.</p>
+    </div>
+    </div>
   </main>
 
   <section class="how" id="how" aria-labelledby="how-h">
@@ -191,7 +196,7 @@
   </footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/common.js?v=5" defer></script>
-  <script src="assets/app.js?v=5" defer></script>
+  <script src="assets/common.js?v=6" defer></script>
+  <script src="assets/app.js?v=6" defer></script>
 </body>
 </html>

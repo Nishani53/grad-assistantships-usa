@@ -1,0 +1,17 @@
+Grad Assistantships USA: "Sunrise meadow" design
+================================================
+
+1. Unzip. Upload the contents to Nishani53/grad-assistantships-usa
+   (Add file -> Upload files), replacing existing files. Every folder here has
+   fewer than 100 files, so GitHub accepts it. Do not upload this text file.
+
+2. Go to Actions -> Daily update -> Run workflow -> Run workflow (5-10 minutes).
+   The robot then:
+   - builds every position page in the lowercase "p" folder, with new share pictures
+   - deletes the capital "P" folder that was uploaded by hand (it can't be reached
+     at the /p/ web address)
+   - updates sitemap.xml
+
+3. Optional: delete READ-ME-FIRST.txt from the repository (it was only instructions).
+
+The daily schedule and the Facebook posts work exactly as before.
