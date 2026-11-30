@@ -11,6 +11,7 @@ import time
 from datetime import date, timedelta
 
 from . import ai, config, rules, sources, store, web
+from . import pages as position_pages
 
 
 def days_since(iso: str, today: date) -> int:
@@ -193,6 +194,10 @@ def run(use_search=True, use_ai=True, limit=None, today=None) -> dict:
                          "Check the log above for a broken source or key.")
     store.save_outputs(listings, state, report)
     print(f"[RESULT] {len(listings)} listings published | {stats}")
+    try:  # each position's own page; a problem here never blocks the data update or the Facebook post
+        position_pages.build(listings, today, previous=old_by_id)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[PAGES] skipped: {exc}")
     return report
 
 

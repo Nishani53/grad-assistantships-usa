@@ -197,6 +197,7 @@ class FakeGemini:
             return {"page_type": "graduate position posting", "reason": "ok", "positions": [dict(
                 title="PhD Assistantship in Soil Carbon", university="Iowa State University", state="Iowa",
                 degree="PhD", field="Soil Science", funding_status="Funded", deadline="2027-02-01",
+                stipend="$28,000 per year", tuition="Covered",
                 international="Open to international applicants", summary="Soil carbon project.", confidence=0.95)]}
         return {"page_type": "general program or funding page", "reason": "no specific opening", "positions": []}
 
@@ -217,6 +218,13 @@ class EndToEndTest(unittest.TestCase):
                     self.assertEqual(report["listings"], 1)
                     data = json.loads(Path("data/listings.json").read_text())
                     self.assertEqual(data["listings"][0]["international"], "Open to international applicants")
+                    self.assertEqual(data["listings"][0]["stipend"], "$28,000 per year")
+                    self.assertEqual(data["listings"][0]["tuition"], "Covered")
+                    # every position gets its own page and share picture
+                    pid = data["listings"][0]["id"]
+                    self.assertTrue(Path(f"p/{pid}/index.html").exists())
+                    self.assertTrue(Path(f"p/{pid}/share.png").exists())
+                    self.assertIn(f"p/{pid}/", Path("sitemap.xml").read_text())
                     # Second run the same day: nothing is re-checked (cache works).
                     report2 = run.run(use_search=False, today=TODAY)
                     self.assertEqual(report2["stats"]["ai_checks"], 0)

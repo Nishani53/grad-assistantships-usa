@@ -22,6 +22,10 @@ A free website that lists **MS, PhD and other graduate assistantships at US univ
                        │
  4. PUBLISH   data/listings.json + data/listings.csv  →  website (index.html)
               expired positions removed; published pages re-checked every week
+                       │
+ 5. PAGES     every position gets its own page p/<id>/ with a share picture (pipeline/pages.py),
+              so a link shared on LinkedIn, Facebook, X or WhatsApp shows that position.
+              Positions that leave the list keep a "no longer listed" page for 6 months.
 ```
 
 ## Files
@@ -35,6 +39,9 @@ A free website that lists **MS, PhD and other graduate assistantships at US univ
 | `pipeline/rules.py` | Keyword pre-filter and the no-AI fallback |
 | `pipeline/store.py` | Builds listings, removes duplicates and expired positions, writes the data files |
 | `pipeline/run.py` | Runs everything in order |
+| `pipeline/pages.py`, `pipeline/present.py` | Each position's own page and share picture; plain-language funding and eligibility wording |
+| `p/<id>/` | The position pages (written by the robot, do not edit by hand) |
+| `assets/fields.json`, `assets/map.json` | Colour and icon for each research field; the map (Natural Earth, public domain) |
 | `data/listings.json` | What the website shows (written by the robot) |
 | `data/state.json` | The robot's memory of pages it has already checked |
 | `data/report.json` | The last run's health report: which sources worked and the counts |

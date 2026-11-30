@@ -19,7 +19,7 @@ REPORT = DATA / "report.json"
 MANUAL = DATA / "add_urls.txt"
 
 CSV_FIELDS = ["title", "university", "department", "advisor", "city", "state", "degree", "field",
-              "funding_status", "funding", "deadline", "deadline_note", "start_term", "international",
+              "funding_status", "funding", "stipend", "tuition", "deadline", "deadline_note", "start_term", "international",
               "url", "first_seen", "last_checked"]
 US_STATE_NAMES = set(rules.US_STATES.split("|"))
 STATE_ABBR = {
@@ -139,6 +139,8 @@ def make_listings(positions: list[dict], url: str, source: str, today: date, che
             topics=[web.clean(t)[:40] for t in (p.get("topics") or []) if web.clean(t)][:5],
             funding_status=p.get("funding_status") or "Not stated",
             funding=web.clean(p.get("funding"))[:200],
+            stipend=web.clean(p.get("stipend"))[:120],
+            tuition=p.get("tuition") if p.get("tuition") in ("Covered", "Partly covered") else "Not stated",
             deadline=deadline.isoformat() if deadline else "",
             deadline_note=web.clean(p.get("deadline_note"))[:120],
             start_term=web.clean(p.get("start_term"))[:60],
@@ -191,7 +193,7 @@ def same_position(a: dict, b: dict) -> bool:
 
 
 def _richness(item: dict) -> int:
-    return sum(bool(item.get(k)) for k in ("deadline", "funding", "advisor", "state", "summary", "start_term")) + \
+    return sum(bool(item.get(k)) for k in ("deadline", "funding", "stipend", "advisor", "state", "summary", "start_term")) + \
         (2 if item.get("checked_by") == "AI" else 0) + (1 if ".edu" in item.get("url", "") else 0)
 
 

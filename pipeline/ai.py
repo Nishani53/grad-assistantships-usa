@@ -22,7 +22,7 @@ from . import config
 
 API = "https://generativelanguage.googleapis.com/v1beta"
 MAX_PAGE_CHARS = 30000
-PROMPT_VERSION = 3  # raise this when PROMPT changes, so published pages are checked again
+PROMPT_VERSION = 4  # raise this when PROMPT changes, so published pages are checked again
 
 
 class QuotaExhausted(Exception):
@@ -44,6 +44,10 @@ POSITION_SCHEMA = {
         "topics": {"type": "ARRAY", "items": {"type": "STRING"}, "description": "2-5 short research keywords."},
         "funding_status": {"type": "STRING", "enum": ["Funded", "Partially funded", "Not stated", "Unfunded"]},
         "funding": {"type": "STRING", "description": "Stipend/tuition details exactly as stated, or empty."},
+        "stipend": {"type": "STRING", "description": "Stipend or salary amount with its period, copied from the page, "
+                    "e.g. '$28,000 per year' or '$2,400/month'. Empty if the page gives no amount."},
+        "tuition": {"type": "STRING", "enum": ["Covered", "Partly covered", "Not stated"],
+                    "description": "Whether tuition is waived/paid for the student."},
         "deadline": {"type": "STRING", "description": "Application deadline as YYYY-MM-DD, or empty if none/rolling."},
         "deadline_note": {"type": "STRING", "description": "e.g. 'Open until filled', 'Review begins Jan 15'."},
         "start_term": {"type": "STRING", "description": "e.g. 'Fall 2027'."},
@@ -86,6 +90,11 @@ INCLUDE a position only if ALL are true:
 
 Positions in countries other than the US and Canada must be excluded.
 EXCLUDE: general graduate program/admissions/funding pages that do not describe a specific project or opening; research grants, travel awards and scholarships that are not a position recruiting a student; faculty, postdoc, technician, staff, internship, undergraduate or seasonal jobs; positions outside the US; news stories; filled or closed positions.
+
+FUNDING AND ELIGIBILITY (students rely on these, so read the whole page for them):
+- "stipend": copy the amount and period exactly as written (e.g. "$28,000 per year", "$2,350 per month", "competitive stipend of $32,000"). If the page gives no amount, leave it empty. Never estimate.
+- "tuition": "Covered" if the page says tuition is waived, remitted or paid; "Partly covered" if only part is; otherwise "Not stated".
+- "international": "Open to international applicants" if the page welcomes international students, mentions visa sponsorship, F-1/J-1 or English tests such as TOEFL, IELTS or Duolingo for applicants; "US citizens / permanent residents only" if it requires US (or Canadian) citizenship, permanent residency, or eligibility for federal security clearance; otherwise "Not stated".
 
 If a page lists several separate openings, return each one. If nothing qualifies, return an empty positions list.
 Write the summary in your own words. Never invent details: leave a field empty if the page does not say it.
