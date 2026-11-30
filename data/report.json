@@ -2,22 +2,22 @@
  "date": "2026-11-30",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 117,
- "minutes": 11.6,
+ "listings": 138,
+ "minutes": 8.6,
  "stats": {
-  "opened": 155,
+  "opened": 84,
   "unchanged": 0,
-  "ai_checks": 123,
+  "ai_checks": 57,
   "rule_checks": 0,
-  "published_pages": 88,
-  "rejected_pages": 35,
-  "fetch_errors": 32,
+  "published_pages": 16,
+  "rejected_pages": 41,
+  "fetch_errors": 27,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 112
+   "candidates": 119
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -44,12 +44,14 @@
    "candidates": 7
   },
   "APS Plant Pathology Jobs": {
-   "ok": true,
-   "candidates": 3
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTPSConnectionPool(host='jobs.apsnet.org', port=443): Read timed out. (read timeout=20)"
   },
   "APS Graduate Research Jobs": {
-   "ok": true,
-   "candidates": 2
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTPSConnectionPool(host='jobs.apsnet.org', port=443): Read timed out. (read timeout=20)"
   },
   "ECOLOG-L (Ecological Society of America list)": {
    "ok": true,
@@ -65,7 +67,7 @@
   },
   "University of Maine Cooperative Fish & Wildlife Unit": {
    "ok": true,
-   "candidates": 5
+   "candidates": 1
   },
   "Clemson Plant & Environmental Sciences": {
    "ok": true,
@@ -126,23 +128,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 119,
+   "candidates": 108,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "deadline long past: Graduate Research Assistantship: Southern Pine Silviculture ",
-  "deadline long past: MS Research Assistantship - Conservation & Development Local",
-  "deadline long past: PhD Student Position in Environmental Education",
-  "deadline long past: Field & Fork Graduate Assistantship",
-  "deadline long past: PhD Graduate Student Research Assistantship Position – Optim",
-  "off-topic: MS Assistantship in Biomedical Polymer Engineering",
-  "deadline long past: PhD Student Position - Post-fire Reforestation",
-  "deadline long past: PhD position in motor learning",
-  "off-topic: Fully Funded PhD Opportunity in Cancer Metastasis",
-  "off-topic: PhD student and postdoc positions in aging and age-related d",
-  "off-topic: Funded PhDs in multi-agent AI safety, security, and privacy",
-  "off-topic: PhD Position in Mechanical Engineering"
+  "low confidence (0.40): Rhino Conservation Research Assistantship",
+  "low confidence (0.00): M.S Position: Forest ecology/ Ecological meteorology/Forest ",
+  "off-topic: PhD position in Materials Science and Engineering"
  ]
 }

@@ -2596,7 +2596,7 @@
    "status": "published",
    "checked": "2000-01-01",
    "hash": "",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page describes a specific funded PhD position recruiting students in the United States within the field of disease and wildlife ecology.",
    "checked_by": "AI",
    "last_error": "blocked by robots.txt"
@@ -2624,7 +2624,7 @@
   "https://environment.uw.edu/opportunities/ph-d-position-tree-ecophysiology": {
    "url": "https://environment.uw.edu/opportunities/ph-d-position-tree-ecophysiology",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "blocked by robots.txt",
    "source": "Web search"
@@ -3353,7 +3353,7 @@
    "status": "published",
    "checked": "2000-01-01",
    "hash": "",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page describes a single graduate research assistant position focused on insect ecology and integrated pest management in Georgia.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -3994,7 +3994,7 @@
    "status": "published",
    "checked": "2000-01-01",
    "hash": "",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page describes a single graduate research assistant position at Chapman University within the Food Processing Lab, which is currently open.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -5398,7 +5398,7 @@
   "https://applykite.com/positions/fully-funded-phd-in-rangeland-and-livestock-monitoring-nll372lqwg": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-in-rangeland-and-livestock-monitoring-nll372lqwg",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5959,7 +5959,7 @@
    "status": "published",
    "checked": "2000-01-01",
    "hash": "",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page describes a funded graduate assistantship position at the University of Hawaii at Manoa focusing on wildfire mitigation workforce assessment.",
    "checked_by": "AI",
    "last_error": "blocked by robots.txt"
@@ -6171,7 +6171,7 @@
   "https://careers.wildlife.org/job/phd-graduate-research-assistant/87149934": {
    "url": "https://careers.wildlife.org/job/phd-graduate-research-assistant/87149934",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-29",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -6202,11 +6202,15 @@
   },
   "https://owlindex.com/service-explorer/phd-postdoc-master-explorer": {
    "url": "https://www.owlindex.com/service-explorer/phd-postdoc-master-explorer",
-   "status": "error",
-   "fails": 2,
-   "checked": "2026-11-29",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD Positions & Research Opportunities | Owlindex",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "75a10dae84b09d72",
+   "fails": 0,
+   "reason": "The page describes a single graduate position in materials science and engineering at a US university, which is rated as not related to agriculture or natural resources.",
+   "checked_by": "AI"
   },
   "https://vaia.com/s/degree/california-state-university-fresno/biology-general-masters": {
    "url": "https://www.vaia.com/s/degree/california-state-university-fresno/biology-general-masters",
@@ -6372,10 +6376,10 @@
    "status": "published",
    "checked": "2000-01-01",
    "hash": "",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page contains a clearly detailed, fully funded PhD position at a US university with specific application instructions and a valid deadline.",
    "checked_by": "AI",
-   "last_error": "HTTP 403"
+   "last_error": "HTTPSConnectionPool(host='researchersjob.com', port=443): Max retries exceeded with url: /p-3 (Caused by NewConnectionEr"
   },
   "https://publish.illinois.edu/seiterlab/personnel": {
    "url": "https://publish.illinois.edu/seiterlab/personnel",
@@ -6584,7 +6588,7 @@
   "https://umd.wd1.myworkdayjobs.com/en-US/UMCP/job/Post-Doctoral-Associate-Environmental-and-Resource-Economics_JR105392": {
    "url": "https://umd.wd1.myworkdayjobs.com/en-US/UMCP/job/Post-Doctoral-Associate-Environmental-and-Resource-Economics_JR105392",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-30",
    "last_error": "HTTP 429",
    "source": "Web search"
@@ -6592,7 +6596,7 @@
   "https://owlindex.com/service-explorer/phd-explorer/details/2ee54ba5-e8d4-490c-826d-baa99fd268c6?category-drop=6c5bd51e-7a18-4a97-a85e-bd9ecd4f846e": {
    "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/2ee54ba5-e8d4-490c-826d-baa99fd268c6?category-drop=6c5bd51e-7a18-4a97-a85e-bd9ecd4f846e",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-30",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -6712,7 +6716,7 @@
   "https://applykite.com/search/positions/phd/united-states/climate-science": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/climate-science",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-30",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -6779,11 +6783,15 @@
   },
   "https://jobleads.com/us/job/fully-funded-phd-mule-deer-migration-habitat-modeling--college-station--e0098138baaedd626d6c2844712d647aa": {
    "url": "https://www.jobleads.com/us/job/fully-funded-phd-mule-deer-migration-habitat-modeling--college-station--e0098138baaedd626d6c2844712d647aa",
-   "status": "error",
-   "fails": 1,
+   "title": "Fully Funded PhD: Mule Deer Migration & Habitat Modeling | College Station | JobLeads.com",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "96cd5008733acb80",
+   "fails": 0,
+   "reason": "The page describes a fully funded PhD assistantship in wildlife ecology at Texas A&M University.",
+   "checked_by": "AI"
   },
   "https://sustainableag.vip/guides/university-sustainable-agriculture-programs": {
    "url": "https://sustainableag.vip/guides/university-sustainable-agriculture-programs",
@@ -6867,11 +6875,15 @@
   },
   "https://applykite.com/search/positions/phd/canada/freshwater-ecology": {
    "url": "https://www.applykite.com/search/positions/phd/canada/freshwater-ecology",
-   "status": "error",
-   "fails": 1,
+   "title": "PhD opportunities in Freshwater Ecology in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "7968c3461dc184e2",
+   "fails": 0,
+   "reason": "The page lists multiple open graduate student positions in freshwater ecology and science at Canadian universities along with details for each.",
+   "checked_by": "AI"
   },
   "https://applykite.com/positions/mscphd-in-freshwater-science-hydropower-edna-biosurveillance-and-conservation-tech-at-ubc-16jg2th2gx": {
    "url": "https://www.applykite.com/positions/mscphd-in-freshwater-science-hydropower-edna-biosurveillance-and-conservation-tech-at-ubc-16jg2th2gx",
@@ -7055,11 +7067,15 @@
   },
   "https://applykite.com/search/positions/master/all/ecology": {
    "url": "https://www.applykite.com/search/positions/master/all/ecology",
-   "status": "error",
-   "fails": 1,
+   "title": "Funded Master's Positions in Ecology | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "b802228a9420f5a8",
+   "fails": 0,
+   "reason": "The page lists multiple specific graduate student positions in the United States and Canada related to ecology and natural resources.",
+   "checked_by": "AI"
   },
   "https://conservation-careers.com/job/graduate-assistantships-in-aquatic-ecology-and-fisheries-management-and-conservation": {
    "url": "https://www.conservation-careers.com/job/graduate-assistantships-in-aquatic-ecology-and-fisheries-management-and-conservation",
@@ -7076,7 +7092,7 @@
   "https://careers.wildlife.org/job/seeking-msc-student-to-help-conduct-research-projects-in-avian-conservation-and-ecology/86752580": {
    "url": "https://careers.wildlife.org/job/seeking-msc-student-to-help-conduct-research-projects-in-avian-conservation-and-ecology/86752580",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-30",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -7135,6 +7151,762 @@
    "hash": "3663f5ef18363eea",
    "fails": 0,
    "reason": "The page lists two distinct funded graduate research assistantships in engineering and remote sensing at Marquette University.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120403": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120403",
+   "title": "Racine Zoo AmeriCorps Volunteer",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "820ddd9bf3d6135f",
+   "fails": 0,
+   "reason": "This is an AmeriCorps volunteer and education position rather than a graduate student recruitment opportunity.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120398": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120398",
+   "title": "Wildlife Research Coordinator (Wildlife Biologist 4)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "6624c57fbdb7a477",
+   "fails": 0,
+   "reason": "This is a professional staff/biologist job posting rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120396": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120396",
+   "title": "Pauli Lab UW-Madion Msc position",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "ba4d3238b4538013",
+   "fails": 0,
+   "reason": "The page is a detailed graduate position posting for a funded MSc opportunity at the University of Wisconsin - Madison.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120390": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120390",
+   "title": "Biological Field Technician - (2011)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "21f30ff81fb44ce8",
+   "fails": 0,
+   "reason": "The page describes a temporary, full-time biological field technician job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120388": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120388",
+   "title": "Fire in the Forest Burn Crew Member",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "b551d81e16781440",
+   "fails": 0,
+   "reason": "This is a seasonal job for a burn crew member requiring only a high school diploma, not a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120445": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120445",
+   "title": "Onboard Programs Coordinator (Hudson River Clearwater Conservation)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "4b7dd9cb3c2bf8bf",
+   "fails": 0,
+   "reason": "The page describes an hourly staff or coordinator job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120443": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120443",
+   "title": "Winter Wildlife Tracks & Sign Field Course",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "baa4f1c479635463",
+   "fails": 0,
+   "reason": "The page describes a short field course and undergraduate opportunity rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120442": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120442",
+   "title": "Seasonal Wildlife Biologist",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "2e330f4ea908463e",
+   "fails": 0,
+   "reason": "This page advertises a seasonal, temporary technician job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120440": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120440",
+   "title": "Wildlife Research Technician – Grassland Ecology",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "7f2aa4496e6adb68",
+   "fails": 0,
+   "reason": "The page is for a temporary undergraduate or technician research position, not a graduate degree program.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120438": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120438",
+   "title": "Engineering Geologist (JC-534610)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "6ab0fac341da7be4",
+   "fails": 0,
+   "reason": "The page describes a professional government job (Engineering Geologist) for applicants with a bachelor's degree, not a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120436": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120436",
+   "title": "Seasonal Environmental Monitor – Sea Turtle Nesting Surveys 2027 Indian River, St. Lucie, and Martin Counties, Florida",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "e37ac921c0a0d115",
+   "fails": 0,
+   "reason": "The page describes a seasonal environmental monitor/technician job rather than a graduate student research position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120415": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120415",
+   "title": "USDA-FS Fire and Weather Analysis Hub Research Fellowship",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "9a9b21f0d7ec9d5e",
+   "fails": 0,
+   "reason": "The posting is for an ORISE research fellowship open to undergraduate and master's degree holders rather than recruiting a specific student for a graduate degree program.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120448": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120448",
+   "title": "Clinical Wildlife Research Externship",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "6c75ad6880ba4a9b",
+   "fails": 0,
+   "reason": "The page describes an undergraduate/professional externship rather than a graduate degree position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120450": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120450",
+   "title": "GRADUATE RESEARCH ASSISTANTSHIP Leading to a Ph.D. in Wildlife Ecology (Waterfowl and Wetlands Conservation)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "7e1fc6ddc21d5e1e",
+   "fails": 0,
+   "reason": "The page describes a single funded PhD research assistantship in wildlife ecology at Mississippi State University with clear project details, requirements, and application instructions.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120453": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120453",
+   "title": "Two Funded PhD Positions – Antiparasitic Drug Development in Sheep and Goats",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "3fb95eab21f96947",
+   "fails": 0,
+   "reason": "The page describes two funded PhD positions at Utah State University recruiting graduate students for veterinary pharmacology and animal health research.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120503": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120503",
+   "title": "Sea Turtle Conservation & Nighttime Tagging Internship",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "f36126087ecdd9d0",
+   "fails": 0,
+   "reason": "The page describes an undergraduate internship rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120461": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120461",
+   "title": "Senior Education Internship",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "59dad5386ca09490",
+   "fails": 0,
+   "reason": "The page describes an undergraduate/post-graduate internship rather than a graduate student position leading to an MS or PhD degree.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120466": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120466",
+   "title": "Lead Educator- Animal Care and Programming",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "514bd0f00cd71fba",
+   "fails": 0,
+   "reason": "This is a staff or educator job at a zoo requiring a bachelor's degree rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120469": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120469",
+   "title": "Graduate Research Assistant",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "5a1714a5232b8314",
+   "fails": 0,
+   "reason": "The page describes a funded master's research assistantship at the University of Wyoming focused on collaborative natural resource management.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120471": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120471",
+   "title": "Graduate Teaching Assistant",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "a470e2eb7e0ff2c6",
+   "fails": 0,
+   "reason": "The page describes a specific funded master's teaching assistantship at the University of Wyoming focused on natural resource management.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120473": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120473",
+   "title": "Assistant Chief of Administration",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "812e725c882d228a",
+   "fails": 0,
+   "reason": "The page describes a full-time professional staff job (Assistant Chief of Administration) rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120474": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120474",
+   "title": "2027 Seasonal Restoration Technician - Botany Emphasis",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "a4663268d8dbc887",
+   "fails": 0,
+   "reason": "The page describes a seasonal technician job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120476": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120476",
+   "title": "I.CARE Sponge Restoration Internship",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "7a1fcdba5a0b697f",
+   "fails": 0,
+   "reason": "The page describes an undergraduate-level internship rather than a graduate student position (MS or PhD).",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120479": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120479",
+   "title": "Funded Graduate Research Assistantships (M.S./Ph.D.) in Ocean & Atmospheric Physics – UMass Dartmouth",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "88a469c9d403bbe5",
+   "fails": 0,
+   "reason": "The page describes funded M.S. and Ph.D. graduate research assistantships in ocean and atmospheric physics at the University of Massachusetts Dartmouth.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120487": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120487",
+   "title": "KFBRP SAFETY & PROGRAM ASSOCIATE",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "3d14ffdd86a4f885",
+   "fails": 0,
+   "reason": "This page is a regular staff and safety program associate job posting rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120488": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120488",
+   "title": "MOSQUITO RESEARCH & CONTROL FIELD ASSOCIATE",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "c680f5ff7e50b0b3",
+   "fails": 0,
+   "reason": "The page describes a temporary, full-time staff or field associate position rather than a graduate student recruitment opening.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120491": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120491",
+   "title": "Rhino Conservation Research Assistantship",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "7e50f64e41a1be23",
+   "fails": 0,
+   "reason": "The page describes a graduate-level research assistantship focused on rhino conservation, but the location is in South Africa rather than the US or Canada.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120493": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120493",
+   "title": "M.S Position: Forest ecology/ Ecological meteorology/Forest fire ecology",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "fc270527399511cd",
+   "fails": 0,
+   "reason": "The position is at Beijing Forestry University in China, which violates the requirement that the university must be in the United States or Canada.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120494": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120494",
+   "title": "Rangeland Plant & Pollinator Research Technician",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "9cacc2415b5fd1bb",
+   "fails": 0,
+   "reason": "This is a temporary seasonal technician job for undergraduates or recent graduates rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120495": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120495",
+   "title": "SCA Education Steward (Allegany Region, NY State)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "b0c2ed7642b5b305",
+   "fails": 0,
+   "reason": "This webpage describes an undergraduate conservation corps internship rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120496": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120496",
+   "title": "Wildlife Conservation Tech 1",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "c64976eaa53decda",
+   "fails": 0,
+   "reason": "This page describes a technician or staff job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120497": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120497",
+   "title": "SCA Education Steward (Mine Kill State Park, NY State)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "e1560b673e4faadd",
+   "fails": 0,
+   "reason": "This page is for a conservation steward job/internship and does not recruit a student for a graduate degree.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120498": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120498",
+   "title": "SCA Education Steward (Niagara Region/ Niagara Falls State Park Complex, NY State)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "e7591acf33d15217",
+   "fails": 0,
+   "reason": "This is an undergraduate conservation steward position rather than a graduate student program or assistantship.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120499": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120499",
+   "title": "SCA \"Ladders to the Outdoors\" Program Steward (Niagara Region/ Niagara Falls State Park Complex, NY State)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "2356d6e79878eb83",
+   "fails": 0,
+   "reason": "This is a conservation corps internship/steward position requiring only a bachelor's degree, not a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120452": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120452",
+   "title": "Ph.D. Research Assistantship in Ecological Restoration",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "7df8d81b20e595d6",
+   "fails": 0,
+   "reason": "The page describes a single funded PhD assistantship in ecological restoration at the University of Florida.",
+   "checked_by": "AI"
+  },
+  "https://lahorejobs24.com/georgia-masters-phd-assistantship-2026": {
+   "url": "https://lahorejobs24.com/georgia-masters-phd-assistantship-2026",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTPSConnectionPool(host='lahorejobs24.com', port=443): Max retries exceeded with url: /georgia-masters-phd-assistantshi",
+   "source": "Web search"
+  },
+  "https://careers.alaska.edu/jobs/post-doctoral-scholar-of-economics-anchorage-alaska-united-states": {
+   "url": "https://careers.alaska.edu/jobs/post-doctoral-scholar-of-economics-anchorage-alaska-united-states",
+   "title": "Post Doctoral Scholar of Economics - Anchorage, Alaska, United States",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "b63cdebea0c4e0ae",
+   "fails": 0,
+   "reason": "This page advertises a post-doctoral scholar position in economics rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://marylandpositions.com/jobdetail-479025-post-doctoral-associate-environmental-and-resource-economics": {
+   "url": "https://www.marylandpositions.com/jobdetail-479025-post-doctoral-associate-environmental-and-resource-economics",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "blocked by robots.txt",
+   "source": "Web search"
+  },
+  "https://applykite.com/search/positions/phd/united-states/environmental-sustainability": {
+   "url": "https://www.applykite.com/search/positions/phd/united-states/environmental-sustainability",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://owlindex.com/service-explorer/phd-explorer/details/ab1f51c1-f513-462f-b073-ecc6211a1b1e": {
+   "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/ab1f51c1-f513-462f-b073-ecc6211a1b1e",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/search/positions/master/canada/remote-sensing": {
+   "url": "https://www.applykite.com/search/positions/master/canada/remote-sensing",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7": {
+   "url": "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/search/positions/phd/canada/remote-sensing": {
+   "url": "https://www.applykite.com/search/positions/phd/canada/remote-sensing",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/fully-funded-msc-and-phd-positions-in-synthetic-aperture-radar-and-remote-sensing-x70atud0se": {
+   "url": "https://www.applykite.com/positions/fully-funded-msc-and-phd-positions-in-synthetic-aperture-radar-and-remote-sensing-x70atud0se",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/phd-or-msc-positions-in-indigenous-planetary-well-being-and-climate-action-w5hcy85xim": {
+   "url": "https://www.applykite.com/positions/phd-or-msc-positions-in-indigenous-planetary-well-being-and-climate-action-w5hcy85xim",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://interninsider.me/companies/agriculture-and-agri-food-canada-agriculture-et-agroalimentaire-canada": {
+   "url": "https://interninsider.me/companies/agriculture-and-agri-food-canada-agriculture-et-agroalimentaire-canada",
+   "title": "Agriculture and Agri-Food Canada/ Agriculture et…",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "414f7f30434e6367",
+   "fails": 0,
+   "reason": "The page lists undergraduate or general internships rather than graduate degree student positions.",
+   "checked_by": "AI"
+  },
+  "https://searca.org/press/agriculture-student-is-top-uplb-graduate": {
+   "url": "https://www.searca.org/press/agriculture-student-is-top-uplb-graduate",
+   "title": "Agriculture student is top UPLB graduate - SEARCA",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "1d4e525fe8ea7d99",
+   "fails": 0,
+   "reason": "This is a news article about a university graduation and scholarship alumni rather than an open graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://jobleads.com/us/job/avian-disease-ecology-post-graduate-assistant--durham--e44dd0d244af3c6592dd69dd576897c6e": {
+   "url": "https://www.jobleads.com/us/job/avian-disease-ecology-post-graduate-assistant--durham--e44dd0d244af3c6592dd69dd576897c6e",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://conservation-careers.com/job/ph-d-graduate-research-assistantship-small-wetlands-in-agricultural-landscapes": {
+   "url": "https://www.conservation-careers.com/job/ph-d-graduate-research-assistantship-small-wetlands-in-agricultural-landscapes",
+   "title": "Ph.D. Graduate Research Assistantship - Jobs - Conservation Careers",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "858e9fa17b0528e1",
+   "fails": 0,
+   "reason": "The page describes a single, funded PhD graduate research assistantship at South Dakota State University focusing on wetland ecology in agricultural landscapes, with a valid deadline.",
+   "checked_by": "AI"
+  },
+  "https://artsci.tamu.edu/atmos-science/academics/prospective-students/graduate-student-opportunities-2027.html": {
+   "url": "https://artsci.tamu.edu/atmos-science/academics/prospective-students/graduate-student-opportunities-2027.html",
+   "title": "Graduate Research Opportunities",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "62837ca5a1db5e8c",
+   "fails": 0,
+   "reason": "The page lists a specific graduate research assistantship position in atmospheric science at Texas A&M University starting in Fall 2027.",
+   "checked_by": "AI"
+  },
+  "https://findajob.agu.org/jobs/hydrology/phd": {
+   "url": "https://findajob.agu.org/jobs/hydrology/phd",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/search/positions/phd/finland/public-health": {
+   "url": "https://www.applykite.com/search/positions/phd/finland/public-health",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://egu.eu/sss/jobs": {
+   "url": "https://www.egu.eu/sss/jobs",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 404",
+   "source": "Web search"
+  },
+  "https://applykite.com/search/positions/phd/united-states/mechatronics": {
+   "url": "https://www.applykite.com/search/positions/phd/united-states/mechatronics",
+   "title": "PhD opportunities in Mechatronics in United States | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "c9c5ff9e40807455",
+   "fails": 0,
+   "reason": "The page lists several PhD opportunities in the United States across various engineering and related fields, and relevant listings were extracted based on the criteria.",
+   "checked_by": "AI"
+  },
+  "https://higheredjobs.com/state/details.cfm?JobCode=179627792&Title=Part-Time+Research+Assistant+-+Amsalem+Lab": {
+   "url": "https://www.higheredjobs.com/state/details.cfm?JobCode=179627792&Title=Part-Time+Research+Assistant+-+Amsalem+Lab",
+   "title": "Part-Time Research Assistant - Amsalem Lab - HigherEdJobs",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The page is a job posting for a staff or technician research assistant position rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://applynow.co.zw/2026/11/02/ubc-funded-msc-and-phd-opportunities-2027": {
+   "url": "https://applynow.co.zw/2026/11/02/ubc-funded-msc-and-phd-opportunities-2027",
+   "title": "UBC Funded MSc and PhD Opportunities 2027",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "567336fc754bc716",
+   "fails": 0,
+   "reason": "The page lists 6 to 8 funded graduate research positions at the University of British Columbia in Canada covering freshwater science and ecology.",
+   "checked_by": "AI"
+  },
+  "https://sggovterp.wd102.myworkdayjobs.com/en-US/PublicServiceCareers/job/School-of-Applied-Science---Research-Assistant--Aquaculture-_JR-10000056862": {
+   "url": "https://sggovterp.wd102.myworkdayjobs.com/en-US/PublicServiceCareers/job/School-of-Applied-Science---Research-Assistant--Aquaculture-_JR-10000056862",
+   "title": "School of Applied Science - Research Assistant (Aquaculture)",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The page describes a staff or research assistant job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://grad.msstate.edu/programs/wildlife-fisheries-and-aquaculture": {
+   "url": "https://www.grad.msstate.edu/programs/wildlife-fisheries-and-aquaculture",
+   "title": "Wildlife, Fisheries and Aquaculture - The Graduate School",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "0896a0fc143822f3",
+   "fails": 0,
+   "reason": "The page is a general program description and admissions overview for Wildlife, Fisheries and Aquaculture at Mississippi State University rather than a specific graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://findajob.agu.org/job/8029206/graduate-research-assistantships-in-ai-and-remote-sensing-for-water-resources": {
+   "url": "https://findajob.agu.org/job/8029206/graduate-research-assistantships-in-ai-and-remote-sensing-for-water-resources",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://academicradar.org/opportunity/752528": {
+   "url": "https://academicradar.org/opportunity/752528",
+   "title": "Doctoral Researcher (PhD Student), Plant Molecular Physiology in ...",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "e158b3fe46d16db9",
+   "fails": 0,
+   "reason": "All positions listed on the page are located outside of the United States and Canada (Finland, Netherlands, Denmark, United Kingdom, Australia, Germany).",
+   "checked_by": "AI"
+  },
+  "https://sc.edu/study/colleges_schools/public_health/degrees-programs/masters/mph/mph-hspm.php": {
+   "url": "https://sc.edu/study/colleges_schools/public_health/degrees-programs/masters/mph/mph-hspm.php",
+   "title": "MPH in Health Services Policy and Management - Arnold School of Public Health | University of South Carolina",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "ae45ef77c09852b6",
+   "fails": 0,
+   "reason": "This is a general degree program and admissions page for an MPH program, not a posting for a specific graduate research project or position.",
+   "checked_by": "AI"
+  },
+  "https://academicpositions.com/no/jobs/field/forestry?locale=en&rs=08FVwX08ORHE": {
+   "url": "https://academicpositions.com/no/jobs/field/forestry?rs=08FVwX08ORHE&locale=en",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-11-30",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://1000scholars.com/jobs/phd-position-in-forest-sciences-university-of-inland-norway": {
+   "url": "https://1000scholars.com/jobs/phd-position-in-forest-sciences-university-of-inland-norway",
+   "title": "PhD Position in Forest Sciences — University of Inland Norway",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "267219a45cdb5a48",
+   "fails": 0,
+   "reason": "The position is located in Norway, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-vaxtbiologi": {
+   "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-vaxtbiologi",
+   "title": "PhD - Linking Stem Nitrogen Homeostasis to Tree Growth | slu.se",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "30ad1428540031f8",
+   "fails": 0,
+   "reason": "The position is at the Swedish University of Agricultural Sciences (SLU) in Sweden, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://agriculture.gov.au/about/jobs/employment-programs/graduate-development-program": {
+   "url": "https://www.agriculture.gov.au/about/jobs/employment-programs/graduate-development-program",
+   "title": "Graduate Development Program - DAFF",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "d5ee4d9c127dbd9f",
+   "fails": 0,
+   "reason": "The page describes a government employee graduate program and employment pathways located in Australia, not graduate degree research positions at a university in the US or Canada.",
+   "checked_by": "AI"
+  },
+  "https://iafss.org/2026/11/phd-position-experiments-for-data-driven-fire-simulation-nyu-ignyte-lab": {
+   "url": "https://iafss.org/2026/11/phd-position-experiments-for-data-driven-fire-simulation-nyu-ignyte-lab",
+   "title": "PhD Position – Experiments for Data-Driven Fire Simulation, NYU IgNYte Lab - International Association for Fire Safety Science",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "48fa7b8106602626",
+   "fails": 0,
+   "reason": "The page describes an open PhD position at New York University related to fire simulation and wildfire research, matching all inclusion criteria.",
+   "checked_by": "AI"
+  },
+  "https://conservation-careers.com/job/phd-position": {
+   "url": "https://www.conservation-careers.com/job/phd-position",
+   "title": "PhD Position - Jobs - Conservation Careers",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-11-30",
+   "hash": "360290d52e4ed8d9",
+   "fails": 0,
+   "reason": "The page describes an open PhD position at the University of Rhode Island focusing on wildlife conservation and ecology.",
+   "checked_by": "AI"
+  },
+  "https://ca.talent.com/view?id=646770809330341477": {
+   "url": "https://ca.talent.com/view?id=646770809330341477",
+   "title": "Remote Policy Research Assistant – Wildlife Conservation Society",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-11-30",
+   "hash": "81147c821f6958c4",
+   "fails": 0,
+   "reason": "This page advertises a part-time hourly staff or contract position (Policy Research Assistant) rather than a dedicated graduate research position or assistantship.",
    "checked_by": "AI"
   }
  },
