@@ -1,0 +1,91 @@
+{
+ "icons": {
+  "tree": "M12 3l-5 7h3l-4 6h12l-4-6h3z M12 16v5",
+  "fish": "M3 12c3-4 8-5 12-3l4-3v12l-4-3c-4 2-9 1-12-3z M15 11.5h.01",
+  "leaf": "M5 19C5 10 11 5 20 4c0 9-5 15-14 15z M5 19l8-8",
+  "wheat": "M12 21V6 M12 6c-1.6-.8-2.5-2.2-2.5-4 1.6.3 2.5 1.8 2.5 4zm0 0c1.6-.8 2.5-2.2 2.5-4-1.6.3-2.5 1.8-2.5 4z M12 11c-1.8-.4-3.2-1.6-3.6-3.6 1.8.2 3.2 1.4 3.6 3.6zm0 0c1.8-.4 3.2-1.6 3.6-3.6-1.8.2-3.2 1.4-3.6 3.6z M12 16c-1.8-.4-3.2-1.6-3.6-3.6 1.8.2 3.2 1.4 3.6 3.6zm0 0c1.8-.4 3.2-1.6 3.6-3.6-1.8.2-3.2 1.4-3.6 3.6z",
+  "soil": "M3 8c3-2 6 2 9 0s6-2 9 0 M3 13c3-2 6 2 9 0s6-2 9 0 M3 18c3-2 6 2 9 0s6-2 9 0",
+  "seedling": "M12 21v-9 M12 12C12 8 9 6 5 6c0 4 3 6 7 6z M12 10c0-3 2-5 6-5 0 3-2 5-6 5z",
+  "bug": "M8 9a4 4 0 0 1 8 0v5a4 4 0 0 1-8 0z M12 9v9 M8 11.5H4.5 M19.5 11.5H16 M8 15.5H5 M19 15.5h-3 M9.5 5.5 8 4 M14.5 5.5 16 4",
+  "pot": "M7 14h10l-1.5 7h-7z M12 14V9 M12 9c0-3-2-5-5-5 0 3 2 5 5 5zm0 0c0-3 2-5 5-5 0 3-2 5-5 5z",
+  "paw": "M12 12.5c-3 0-5 3-5 5.3 0 1.5 1.5 2 2.5 1.6s1.7-.6 2.5-.6 1.5.2 2.5.6 2.5-.1 2.5-1.6c0-2.3-2-5.3-5-5.3z M7 10.5a1.5 1.8 0 1 0 0-.01z M17 10.5a1.5 1.8 0 1 0 0-.01z M10 7a1.5 1.8 0 1 0 0-.01z M14 7a1.5 1.8 0 1 0 0-.01z",
+  "apple": "M12 7.5c-1.6-1-5-1.4-6.4 1.4S5.6 17 8 19.4c1.5 1.4 2.8 1 4 .5 1.2.5 2.5.9 4-.5 2.4-2.4 3.8-7.7 2.4-10.5S13.6 6.5 12 7.5z M12 7.5c0-2 1-3.6 3-4.4",
+  "drop": "M12 3c4 5 6 8.2 6 11a6 6 0 0 1-12 0c0-2.8 2-6 6-11z M9 14.5a3 3 0 0 0 3 3",
+  "pin": "M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
+  "cloud": "M7 18a4 4 0 0 1-.6-8A5.5 5.5 0 0 1 17 9.2 4.4 4.4 0 0 1 17 18z",
+  "chart": "M4 20h16 M7 16v-3 M11 16V9 M15 16v-5 M19 16V6",
+  "grass": "M3 20h18 M6 20c0-4-1-7-3-9 M9 20c0-5 1-9 3-12 M14 20c0-4 1.2-7 4-9 M18 20c0-3 .6-5 2.4-7",
+  "gear": "M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M12 3v3 M12 18v3 M5.6 5.6l2.1 2.1 M16.3 16.3l2.1 2.1 M3 12h3 M18 12h3 M5.6 18.4l2.1-2.1 M16.3 7.7l2.1-2.1",
+  "spark": "M12 4l2.2 5.8L20 12l-5.8 2.2L12 20l-2.2-5.8L4 12l5.8-2.2z"
+ },
+ "fields": {
+  "Forestry & Forest Ecology": {
+   "color": "#2f6b46",
+   "icon": "tree"
+  },
+  "Wildlife & Fisheries": {
+   "color": "#1f7a8c",
+   "icon": "fish"
+  },
+  "Ecology & Conservation": {
+   "color": "#4a8a35",
+   "icon": "leaf"
+  },
+  "Agronomy & Crop Science": {
+   "color": "#b07d1c",
+   "icon": "wheat"
+  },
+  "Soil Science": {
+   "color": "#8a5a3a",
+   "icon": "soil"
+  },
+  "Plant Science, Breeding & Genetics": {
+   "color": "#3f8f4f",
+   "icon": "seedling"
+  },
+  "Plant Pathology, Entomology & Weed Science": {
+   "color": "#9a6a24",
+   "icon": "bug"
+  },
+  "Horticulture": {
+   "color": "#b9506f",
+   "icon": "pot"
+  },
+  "Animal, Dairy & Poultry Science": {
+   "color": "#9b6a3f",
+   "icon": "paw"
+  },
+  "Food Science & Nutrition": {
+   "color": "#c8642e",
+   "icon": "apple"
+  },
+  "Water, Hydrology & Watersheds": {
+   "color": "#2a73b8",
+   "icon": "drop"
+  },
+  "Remote Sensing, GIS & Data Science": {
+   "color": "#5a5fb5",
+   "icon": "pin"
+  },
+  "Climate, Carbon & Environmental Science": {
+   "color": "#2f8a84",
+   "icon": "cloud"
+  },
+  "Agricultural & Resource Economics, Policy": {
+   "color": "#7a5aa8",
+   "icon": "chart"
+  },
+  "Rangeland & Grassland Science": {
+   "color": "#9a8a2a",
+   "icon": "grass"
+  },
+  "Agricultural & Biological Engineering": {
+   "color": "#5f6b78",
+   "icon": "gear"
+  },
+  "Other related field": {
+   "color": "#647468",
+   "icon": "spark"
+  }
+ }
+}
