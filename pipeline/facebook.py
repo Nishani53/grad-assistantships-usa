@@ -213,8 +213,13 @@ def main(argv=None) -> int:
     posted = set(record.get("posted", []))
 
     new = pick_new(listings, posted, today)
+    page_id, token = os.environ.get("FB_PAGE_ID", "").strip(), os.environ.get("FB_PAGE_TOKEN", "").strip()
     if not new:
-        print("Facebook: nothing new to post today.")
+        # no summary today, but older still-open positions still get their spotlight posts
+        print("Facebook: nothing new today, so no summary post.")
+        live = bool(page_id and token) and not args.preview
+        if _spotlights(new, listings, record, today, page_id, token, preview=not live) and live:
+            POSTED.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
         return 0
     first = not record.get("history")
     total = data.get("count", len(listings))
@@ -226,13 +231,13 @@ def main(argv=None) -> int:
     except Exception as e:  # a picture problem should never stop the post
         print(f"Facebook: could not draw the picture ({e}); posting text only.", file=sys.stderr)
 
-    page_id, token = os.environ.get("FB_PAGE_ID", "").strip(), os.environ.get("FB_PAGE_TOKEN", "").strip()
     if args.preview or not (page_id and token):
         if not args.preview:
             print("Facebook: FB_PAGE_ID or FB_PAGE_TOKEN is not set, so nothing was posted. Preview:\n")
         print(message)
         if image:
             print(f"\nPicture saved to {image}")
+        _spotlights(new, listings, record, today, page_id, token, preview=True)
         return 0
 
     try:
@@ -248,7 +253,22 @@ def main(argv=None) -> int:
                          + record.get("history", []))[:60]
     POSTED.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"Facebook: posted {len(new)} positions (post {post_id}).")
+
+    # a few of today's best positions also get a post of their own, later in the day
+    if _spotlights(new, listings, record, today, page_id, token):
+        POSTED.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
     return 0
+
+
+def _spotlights(new: list[dict], listings: list[dict], record: dict, today: date, page_id: str, token: str,
+                preview: bool = False) -> bool:
+    """Single-position posts (pipeline/fbspotlight.py). Never raises: the summary is already done."""
+    try:
+        from . import fbspotlight
+        return bool(fbspotlight.run(new, record, today, GRAPH, page_id, token, preview=preview, older=listings))
+    except Exception as e:  # noqa: BLE001
+        print(f"Facebook spotlight: skipped ({e}).", file=sys.stderr)
+        return False
 
 
 if __name__ == "__main__":
