@@ -1,23 +1,23 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 138,
- "minutes": 8.6,
+ "listings": 155,
+ "minutes": 6.3,
  "stats": {
-  "opened": 84,
+  "opened": 86,
   "unchanged": 0,
-  "ai_checks": 57,
+  "ai_checks": 56,
   "rule_checks": 0,
-  "published_pages": 16,
-  "rejected_pages": 41,
-  "fetch_errors": 27,
+  "published_pages": 12,
+  "rejected_pages": 44,
+  "fetch_errors": 30,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 119
+   "candidates": 123
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -44,14 +44,12 @@
    "candidates": 7
   },
   "APS Plant Pathology Jobs": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTPSConnectionPool(host='jobs.apsnet.org', port=443): Read timed out. (read timeout=20)"
+   "ok": true,
+   "candidates": 2
   },
   "APS Graduate Research Jobs": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTPSConnectionPool(host='jobs.apsnet.org', port=443): Read timed out. (read timeout=20)"
+   "ok": true,
+   "candidates": 2
   },
   "ECOLOG-L (Ecological Society of America list)": {
    "ok": true,
@@ -107,7 +105,7 @@
   },
   "Canadian Society of Zoologists Job Postings": {
    "ok": true,
-   "candidates": 14
+   "candidates": 13
   },
   "Canadian Society of Soil Science Opportunities": {
    "ok": true,
@@ -128,14 +126,22 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 108,
+   "candidates": 98,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.40): Rhino Conservation Research Assistantship",
   "low confidence (0.00): M.S Position: Forest ecology/ Ecological meteorology/Forest ",
-  "off-topic: PhD position in Materials Science and Engineering"
+  "low confidence (0.00): PhD & MSc Opportunities in Atmospheric and Environmental Sci",
+  "low confidence (0.20): PhD Position (f/m/x) From flowering trees to soil",
+  "off-topic: Graduate students for renewable and geothermal energy in dee",
+  "off-topic: Master of Engineering Science student in experimental fluid ",
+  "off-topic: Master of Science positions in Health Sciences",
+  "off-topic: Master's and PhD research positions in sustainable building ",
+  "off-topic: PhD students for Scan-to-BIM-to-Digital Twin and flood resil",
+  "deadline long past: FEC Graduate Assistantship",
+  "off-topic: Graduate Research Assistantship in Educational and Instructi",
+  "deadline long past: Graduate Research Assistant – Ph.D. Student Position Opening"
  ]
 }
