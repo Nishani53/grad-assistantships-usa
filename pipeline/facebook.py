@@ -25,7 +25,7 @@ LISTINGS = DATA / "listings.json"
 POSTED = DATA / "facebook.json"
 IMAGE = DATA.parent / "fb-post.png"  # not saved in the repo
 
-SITE_URL = "https://nishani53.github.io/grad-assistantships-usa/"
+SITE_URL = "https://nareshkhanal.com.np/grad-assistantships-usa/"
 GRAPH = "https://graph.facebook.com/" + os.environ.get("FB_GRAPH_VERSION", "v26.0")
 MAX_ITEMS = 8           # positions written out in full; the rest become "+N more"
 NEW_WITHIN_DAYS = 3     # only positions first found in the last few days

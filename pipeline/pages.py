@@ -327,7 +327,7 @@ def page_html(x: dict, pool: list[dict], today: date, closed_on: str = "") -> st
 </main>
 <footer class="foot">
   <div class="wrap foot-inner">
-    <p>Developed by <a href="https://nishani53.github.io/" target="_blank" rel="noopener">Naresh Khanal</a>. Free for every student, no sign-up.</p>
+    <p>Developed by <a href="https://nareshkhanal.com.np/" target="_blank" rel="noopener">Naresh Khanal</a>. Free for every student, no sign-up.</p>
     <a href="../../">See every open position</a>
   </div>
 </footer>

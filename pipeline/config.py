@@ -8,7 +8,7 @@ To search for new topics, edit SEARCH_TOPICS.
 # Website / repository identity (used in the bot's User-Agent and on the site)
 # ---------------------------------------------------------------------------
 SITE_NAME = "Grad Assistantships USA"
-SITE_URL = "https://nishani53.github.io/grad-assistantships-usa/"   # where the website lives (ends with /)
+SITE_URL = "https://nareshkhanal.com.np/grad-assistantships-usa/"   # where the website lives (ends with /)
 REPO = "Nishani53/grad-assistantships-usa"                          # GitHub repository (for Report links)
 KEEP_CLOSED_PAGES_DAYS = 180   # a position's own page says "no longer listed" this long after it leaves the list
 USER_AGENT = (

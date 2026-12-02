@@ -33,7 +33,7 @@ SLOTS_UTC = ["01:00", "14:15", "20:30"]
 MIN_LEAD = timedelta(hours=1)      # at least an hour after the summary post (Facebook itself needs 10+ minutes)
 
 PAGES = Path(__file__).resolve().parent.parent / "p"
-SITE_URL = "https://nishani53.github.io/grad-assistantships-usa/"
+SITE_URL = "https://nareshkhanal.com.np/grad-assistantships-usa/"
 
 
 def score(x: dict) -> int:
