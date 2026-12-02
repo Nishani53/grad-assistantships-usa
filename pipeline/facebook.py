@@ -218,7 +218,9 @@ def main(argv=None) -> int:
         # no summary today, but older still-open positions still get their spotlight posts
         print("Facebook: nothing new today, so no summary post.")
         live = bool(page_id and token) and not args.preview
-        if _spotlights(new, listings, record, today, page_id, token, preview=not live) and live:
+        changed = _spotlights(new, listings, record, today, page_id, token, preview=not live)
+        changed = _story(new, listings, record, today, page_id, token, preview=not live) or changed
+        if changed and live:
             POSTED.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
         return 0
     first = not record.get("history")
@@ -238,6 +240,7 @@ def main(argv=None) -> int:
         if image:
             print(f"\nPicture saved to {image}")
         _spotlights(new, listings, record, today, page_id, token, preview=True)
+        _story(new, listings, record, today, page_id, token, preview=True)
         return 0
 
     try:
@@ -255,7 +258,10 @@ def main(argv=None) -> int:
     print(f"Facebook: posted {len(new)} positions (post {post_id}).")
 
     # a few of today's best positions also get a post of their own, later in the day
-    if _spotlights(new, listings, record, today, page_id, token):
+    changed = _spotlights(new, listings, record, today, page_id, token)
+    # and one story a day, for people who watch stories rather than scroll the feed
+    changed = _story(new, listings, record, today, page_id, token) or changed
+    if changed:
         POSTED.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
     return 0
 
@@ -268,6 +274,17 @@ def _spotlights(new: list[dict], listings: list[dict], record: dict, today: date
         return bool(fbspotlight.run(new, record, today, GRAPH, page_id, token, preview=preview, older=listings))
     except Exception as e:  # noqa: BLE001
         print(f"Facebook spotlight: skipped ({e}).", file=sys.stderr)
+        return False
+
+
+def _story(new: list[dict], listings: list[dict], record: dict, today: date, page_id: str, token: str,
+           preview: bool = False) -> bool:
+    """The daily story (pipeline/fbstory.py). Never raises: the posts are already done."""
+    try:
+        from . import fbstory
+        return fbstory.run(new, listings, record, today, GRAPH, page_id, token, preview=preview)
+    except Exception as e:  # noqa: BLE001
+        print(f"Facebook story: skipped ({e}).", file=sys.stderr)
         return False
 
 
