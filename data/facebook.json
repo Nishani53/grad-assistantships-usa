@@ -18,12 +18,15 @@
   "https://findajob.agu.org/jobs/geochemistry/academia",
   "https://findajob.agu.org/jobs/global-environmental-change",
   "https://findajob.agu.org/jobs/hydrology",
+  "https://findajob.agu.org/jobs/student-graduate",
   "https://fireecology.org/jobs-posts/category/Utah",
   "https://forest.umaine.edu/graduate-programs/available-assistantships/",
   "https://iafss.org/2026/11/phd-position-experiments-for-data-driven-fire-simulation-nyu-ignyte-lab",
   "https://jingzhang.wordpress.ncsu.edu/opportunities/",
   "https://jobrxiv.org/job-category/phd",
   "https://jobs.apsnet.org/job/ph-d-graduate-research-assistantship-plant-pathogen-metagenomics-and-bioinformatics-stillwater-oklahoma-1643",
+  "https://jobs.apsnet.org/job/postdoc-and-phd-student-opportunities-in-plant-nematode-microbe-interactions-at-purdue-university-west-lafayette-indiana-1652",
+  "https://jobs.bridgew.edu/postings/34228",
   "https://jobs.fisheries.org/job/coastal-sciences-doctoral-fellowship-division-of-coastal-sciences-school-of-ocean-science-and-engineering-the-university-of-southern-mississippi-ocean-springs-mississippi-2696",
   "https://jobs.rwfm.tamu.edu/view-job/?id=119772",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120092",
@@ -70,11 +73,17 @@
   "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology",
   "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
   "https://www.agronomy.k-state.edu/academics/graduate-programs/future-graduate-students/documents/GRA_1002_Kusmec_PhD_Su27.pdf",
+  "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
   "https://www.applykite.com/search/positions/master/all/ecology",
   "https://www.applykite.com/search/positions/master/canada/environmental-science",
+  "https://www.applykite.com/search/positions/master/canada/remote-sensing",
+  "https://www.applykite.com/search/positions/phd/canada/ecology",
   "https://www.applykite.com/search/positions/phd/canada/environmental-science",
   "https://www.applykite.com/search/positions/phd/canada/freshwater-ecology",
+  "https://www.applykite.com/search/positions/phd/canada/hydrology",
+  "https://www.applykite.com/search/positions/phd/united-states/climate-science",
   "https://www.applykite.com/search/positions/phd/united-states/mechatronics",
+  "https://www.beforeborders.com/job/arctic-ballast-water-aquatic-invasive-species-research-canada-mortgage-and-489311",
   "https://www.clemson.edu/cafls/plant-environmental-sciences/students/assistantships.html",
   "https://www.conservation-careers.com/es/job/ph-d-graduate-research-assistantship-rangeland-ecology-cows-and-creeks-2",
   "https://www.conservation-careers.com/job/graduate-assistantships-in-aquatic-ecology-and-fisheries-management-and-conservation",
@@ -84,6 +93,7 @@
   "https://www.csz-scz.ca/job-postings/fully-funded-2-year-msc-position-to-develop-and-validate-a-transgenic-zebrafish-line-to-quantify-pfas-effects-on-pancreatic-development-and-glucoregulatory-function",
   "https://www.csz-scz.ca/job-postings/msc-in-aquatic-gastropod-chemosensory-biology",
   "https://www.csz-scz.ca/job-postings/msc-position-in-fish-physiology",
+  "https://www.cuahsi.org/community/news/cuahsi-e-newsletter-november-2026",
   "https://www.egu.eu/jobs/8845/phd-position-in-atmospheric-chemistry-and-air-quality-measurements-university-at-albany-suny-usa",
   "https://www.egu.eu/jobs/8846/postdoctoral-research-associate-and-phd-assistantship-cluster-hiring",
   "https://www.gjobs.ca/jobs/2480181",
@@ -95,9 +105,15 @@
   "https://www.joshswaterjobs.com/wp-content/uploads/2026/11/UBC_OldenLab_GradRecruitment2027.pdf",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01456.html",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
+  "https://www.owlindex.com/service-explorer/phd-explorer/details/2ee54ba5-e8d4-490c-826d-baa99fd268c6?category-drop=6c5bd51e-7a18-4a97-a85e-bd9ecd4f846e",
   "https://www.us-ocb.org/student-opportunities"
  ],
  "history": [
+  {
+   "date": "2026-12-02",
+   "positions": 23,
+   "post_id": "749483168464013_1674018694518159"
+  },
   {
    "date": "2026-12-02",
    "positions": 20,
@@ -132,6 +148,24 @@
  "spotlight": [
   {
    "date": "2026-12-02",
+   "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
+   "id": "6246d6821475",
+   "university": "university of british columbia",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2026-12-03T14:15:00+00:00",
+   "post_id": "1674018741184821"
+  },
+  {
+   "date": "2026-12-02",
+   "url": "https://www.applykite.com/search/positions/master/canada/remote-sensing",
+   "id": "a3f25a249096",
+   "university": "simon fraser university",
+   "field": "Remote Sensing, GIS & Data Science",
+   "scheduled_for": "2026-12-04T01:00:00+00:00",
+   "post_id": "1674018784518150"
+  },
+  {
+   "date": "2026-12-02",
    "url": "https://www.gjobs.ca/jobs/2480181",
    "id": "c9116cc5e327",
    "university": "university of lethbridge",
@@ -147,6 +181,18 @@
    "field": "Remote Sensing, GIS & Data Science",
    "scheduled_for": "2026-12-03T01:00:00+00:00",
    "post_id": "1673134414606587"
+  }
+ ],
+ "stories": [
+  {
+   "date": "2026-12-02",
+   "kind": "new",
+   "post_id": "976086615329682",
+   "positions": [
+    "6246d6821475",
+    "a3f25a249096",
+    "30f1d6f730e7"
+   ]
   }
  ]
 }

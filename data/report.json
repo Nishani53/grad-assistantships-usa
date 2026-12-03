@@ -1,23 +1,23 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 155,
- "minutes": 6.3,
+ "listings": 181,
+ "minutes": 5.8,
  "stats": {
-  "opened": 86,
+  "opened": 63,
   "unchanged": 0,
-  "ai_checks": 56,
+  "ai_checks": 43,
   "rule_checks": 0,
-  "published_pages": 12,
-  "rejected_pages": 44,
-  "fetch_errors": 30,
+  "published_pages": 14,
+  "rejected_pages": 29,
+  "fetch_errors": 20,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 123
+   "candidates": 122
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "APS Plant Pathology Jobs": {
    "ok": true,
-   "candidates": 2
+   "candidates": 3
   },
   "APS Graduate Research Jobs": {
    "ok": true,
@@ -121,27 +121,18 @@
    "error": "HTTPSConnectionPool(host='gradpositions.ales.ualberta.ca', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='gra"
   },
   "UBC Forestry Career Opportunities": {
-   "ok": true,
-   "candidates": 3
+   "ok": false,
+   "candidates": 0,
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 98,
+   "candidates": 97,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.00): M.S Position: Forest ecology/ Ecological meteorology/Forest ",
-  "low confidence (0.00): PhD & MSc Opportunities in Atmospheric and Environmental Sci",
-  "low confidence (0.20): PhD Position (f/m/x) From flowering trees to soil",
-  "off-topic: Graduate students for renewable and geothermal energy in dee",
-  "off-topic: Master of Engineering Science student in experimental fluid ",
-  "off-topic: Master of Science positions in Health Sciences",
-  "off-topic: Master's and PhD research positions in sustainable building ",
-  "off-topic: PhD students for Scan-to-BIM-to-Digital Twin and flood resil",
-  "deadline long past: FEC Graduate Assistantship",
-  "off-topic: Graduate Research Assistantship in Educational and Instructi",
-  "deadline long past: Graduate Research Assistant – Ph.D. Student Position Opening"
+  "low confidence (0.50): MSc student - Forest Research Assistant"
  ]
 }

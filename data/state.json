@@ -3563,7 +3563,7 @@
   "https://applykite.com/positions/phd-in-agricultural-and-resource-economics-at-the-university-of-california-berkeley-orqtauha3w": {
    "url": "https://www.applykite.com/positions/phd-in-agricultural-and-resource-economics-at-the-university-of-california-berkeley-orqtauha3w",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3651,7 +3651,7 @@
   "https://applykite.com/positions/phd-research-fellow-in-remote-sensing-and-modelling-of-alpine-vegetation-change-btj1sp7crk": {
    "url": "https://www.applykite.com/positions/phd-research-fellow-in-remote-sensing-and-modelling-of-alpine-vegetation-change-btj1sp7crk",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5839,7 +5839,7 @@
   "https://applykite.com/positions/phd-in-rangeland-and-livestock-monitoring-in-wyoming-j6btm78jto": {
    "url": "https://www.applykite.com/positions/phd-in-rangeland-and-livestock-monitoring-in-wyoming-j6btm78jto",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -6546,11 +6546,15 @@
   },
   "https://owlindex.com/service-explorer/phd-explorer/details/2ee54ba5-e8d4-490c-826d-baa99fd268c6?category-drop=6c5bd51e-7a18-4a97-a85e-bd9ecd4f846e": {
    "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/2ee54ba5-e8d4-490c-826d-baa99fd268c6?category-drop=6c5bd51e-7a18-4a97-a85e-bd9ecd4f846e",
-   "status": "error",
-   "fails": 2,
-   "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD student position in the Ecohydrology Group at UCLA Geography | Owlindex",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "33c1d9efcf509d35",
+   "fails": 0,
+   "reason": "The page describes a single specific PhD position in ecohydrology at UCLA in the United States.",
+   "checked_by": "AI"
   },
   "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology": {
    "url": "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology",
@@ -6566,11 +6570,15 @@
   },
   "https://applykite.com/search/positions/phd/canada/hydrology": {
    "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD opportunities in Hydrology in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "a5f77b89cb7a3628",
+   "fails": 0,
+   "reason": "The page lists multiple distinct graduate student research positions in Canada related to hydrology and freshwater science.",
+   "checked_by": "AI"
   },
   "https://lawr.ucdavis.edu/person-type/student": {
    "url": "https://www.lawr.ucdavis.edu/person-type/student",
@@ -6666,11 +6674,15 @@
   },
   "https://applykite.com/search/positions/phd/united-states/climate-science": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/climate-science",
-   "status": "error",
-   "fails": 2,
-   "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD opportunities in Climate Science in United States | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "a75f27c14896366d",
+   "fails": 0,
+   "reason": "The page lists multiple graduate student research positions and fellowships across various universities in the United States related to environmental science, forestry, climate, and sustainability.",
+   "checked_by": "AI"
   },
   "https://joshswaterjobs.com/jobs/399065": {
    "url": "https://www.joshswaterjobs.com/jobs/399065",
@@ -7570,11 +7582,15 @@
   },
   "https://applykite.com/search/positions/master/canada/remote-sensing": {
    "url": "https://www.applykite.com/search/positions/master/canada/remote-sensing",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "Master's opportunities in Remote Sensing in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "9c01fc982c4ffee6",
+   "fails": 0,
+   "reason": "The page lists several specific graduate research openings across Canadian universities related to remote sensing, forestry, and environmental infrastructure.",
+   "checked_by": "AI"
   },
   "https://applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
@@ -8187,10 +8203,10 @@
   "https://careers.wildlife.org/job/phd-assistantship-resource-selection-migration-and-harvest-of-migratory-mule-deer/87008550": {
    "url": "https://careers.wildlife.org/job/phd-assistantship-resource-selection-migration-and-harvest-of-migratory-mule-deer/87008550",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-12-02",
    "last_error": "HTTP 403",
-   "source": "The Wildlife Society Career Center"
+   "source": "Web search"
   },
   "https://threads.com/@ioeagrineer/post/DfnBGiMjqXo/fully-funded-ph-d-positions-arizona-state-university-usa-dr-kura-dubas": {
    "url": "https://www.threads.com/@ioeagrineer/post/DfnBGiMjqXo/fully-funded-ph-d-positions-arizona-state-university-usa-dr-kura-dubas",
@@ -8202,11 +8218,15 @@
   },
   "https://applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08": {
    "url": "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-02",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD Graduate Assistantship in Biological | Arkansas | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "c717a765f854e74a",
+   "fails": 0,
+   "reason": "The page describes an open PhD graduate assistantship in biological and agricultural engineering at the University of Arkansas.",
+   "checked_by": "AI"
   },
   "https://applykite.com/positions/ms-or-phd-graduate-research-assistantship-in-mallard-movement-migration-and-vital-rates-j4n90ng07k": {
    "url": "https://www.applykite.com/positions/ms-or-phd-graduate-research-assistantship-in-mallard-movement-migration-and-vital-rates-j4n90ng07k",
@@ -8258,11 +8278,15 @@
   },
   "https://jobs.bridgew.edu/postings/34228": {
    "url": "https://jobs.bridgew.edu/postings/34228",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-02",
-   "last_error": "blocked by robots.txt",
-   "source": "Web search"
+   "title": "Bridgewater State University Portal | Graduate Assistant - Biology, Urban Wildlife Ecology",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "d89e808e19b41582",
+   "fails": 0,
+   "reason": "The page contains a valid graduate assistantship position posting at a university in the United States involving wildlife ecology and related ecological research.",
+   "checked_by": "AI"
   },
   "https://jobleads.com/us/job/ph-d-research-assistant--quincy--e51035fa15f4a4f2de5c155d138512305": {
    "url": "https://www.jobleads.com/us/job/ph-d-research-assistant--quincy--e51035fa15f4a4f2de5c155d138512305",
@@ -8554,11 +8578,15 @@
   },
   "https://findajob.agu.org/jobs/student-graduate": {
    "url": "https://findajob.agu.org/jobs/student-graduate",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-02",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "Student / Graduate jobs",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "8cbde0b2ebb153fd",
+   "fails": 0,
+   "reason": "The page lists multiple graduate student openings across various institutions in the US and Canada related to earth and environmental sciences.",
+   "checked_by": "AI"
   },
   "https://applykite.com/search/positions/phd/united-states/astronomy": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/astronomy",
@@ -8691,6 +8719,566 @@
    "fails": 0,
    "reason": "The page lists corporate and professional jobs for industry professionals rather than specific graduate student research positions or assistantships.",
    "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120555": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120555",
+   "title": "Water Quality & Watershed Project Manager - Indianapolis, IN",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "df3460816b7382c3",
+   "fails": 0,
+   "reason": "The page describes a professional staff or state government job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120559": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120559",
+   "title": "Research Specialist and Lab Manager",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "9aaa9a5bb35546e5",
+   "fails": 0,
+   "reason": "The page describes a staff-level Research Specialist and Lab Manager position rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120560": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120560",
+   "title": "2027 Aquatic Biology Undergraduate Research Internships",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "42786ce16e5c7af6",
+   "fails": 0,
+   "reason": "The page describes undergraduate internships rather than graduate positions.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120562": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120562",
+   "title": "Natural Areas Management Intern",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "7ad42c39fadcc10a",
+   "fails": 0,
+   "reason": "The page describes an undergraduate internship rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120564": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120564",
+   "title": "John W. Webster - Hitchcock Conservation Fellowship",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "c2e73d4643a04941",
+   "fails": 0,
+   "reason": "The page describes a temporary conservation fellowship/internship position requiring only a High School Diploma, rather than recruiting a student for a graduate degree program.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120504": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120504",
+   "title": "Community Volunteer Ambassador, Alaska Public Lands Information Center - AmeriCorps",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "c2735f434c3135a7",
+   "fails": 0,
+   "reason": "This is an AmeriCorps service position and internship rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.forestry.oregonstate.edu/index.php/graduate-job-listings": {
+   "url": "https://jobs.forestry.oregonstate.edu/index.php/graduate-job-listings",
+   "title": "Graduate Jobs",
+   "source": "Oregon State Forestry Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "23b0f1f45e53a27a",
+   "fails": 0,
+   "reason": "The page only lists teaching assistant (TA) positions for specific existing courses rather than graduate student research project openings.",
+   "checked_by": "AI"
+  },
+  "https://jobs.apsnet.org/job/postdoc-and-phd-student-opportunities-in-plant-nematode-microbe-interactions-at-purdue-university-west-lafayette-indiana-1652": {
+   "url": "https://jobs.apsnet.org/job/postdoc-and-phd-student-opportunities-in-plant-nematode-microbe-interactions-at-purdue-university-west-lafayette-indiana-1652",
+   "title": "Postdoc and PhD student Opportunities in Plant-Nematode-Microbe Interactions at Purdue University",
+   "source": "APS Plant Pathology Jobs",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "cde7b35bdc23201f",
+   "fails": 0,
+   "reason": "The page contains a graduate student opening for a PhD position in plant-nematode-microbe interactions at Purdue University.",
+   "checked_by": "AI"
+  },
+  "https://main.hercjobs.org/jobs/22752764/research-assistant-laboratory-animal": {
+   "url": "https://main.hercjobs.org/jobs/22752764/research-assistant-laboratory-animal",
+   "title": "Research Assistant, Laboratory Animal in Baltimore ... - HERC Jobs",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "49d1768b69b0f812",
+   "fails": 0,
+   "reason": "The page is blocked by an anti-bot verification challenge and contains no readable position details.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/united-states/food-science": {
+   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://jobleads.com/us/job/graduate-research-assistant-food-science-tech--united-states--e55486728b6cc604612e6f2f8c4b7cbbf": {
+   "url": "https://www.jobleads.com/us/job/graduate-research-assistant-food-science-tech--united-states--e55486728b6cc604612e6f2f8c4b7cbbf",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://educations.com/institutions/kansas-state-university/agricultural-economics-phd": {
+   "url": "https://www.educations.com/institutions/kansas-state-university/agricultural-economics-phd",
+   "title": "Kansas State University Agricultural Economics (PHD)",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The page describes a general graduate program overview rather than a specific project or advisor recruiting a graduate student.",
+   "checked_by": "AI"
+  },
+  "https://farmfoundation.org/2026/11/10/meet-the-2027-agricultural-scholars": {
+   "url": "https://farmfoundation.org/2026/11/10/meet-the-2027-agricultural-scholars",
+   "title": "Farm Foundation Welcomes the 2027 Agricultural Scholars - Farm Foundation",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "f86e49d99188de5a",
+   "fails": 0,
+   "reason": "This page is a news and feature announcement introducing students who have already been selected for an existing scholars program cohort, rather than an active position posting recruiting new applican",
+   "checked_by": "AI"
+  },
+  "https://ag.purdue.edu/department/agecon/graduate_program/phd-program.html": {
+   "url": "https://ag.purdue.edu/department/agecon/graduate_program/phd-program.html",
+   "title": "PhD Program",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "d3c372666784cd63",
+   "fails": 0,
+   "reason": "This is a general program overview page for the Agricultural Economics Ph.D. program and does not describe any specific open positions or projects recruiting a student.",
+   "checked_by": "AI"
+  },
+  "https://findajob.agu.org/job/8029073/funded-phd-opportunity-in-hydrologic-and-water-quality-modeling-fall-2027": {
+   "url": "https://findajob.agu.org/job/8029073/funded-phd-opportunity-in-hydrologic-and-water-quality-modeling-fall-2027",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://owlindex.com/service-explorer/phd-explorer/details/c15e4f24-cc53-408f-bcb6-5e653008395c": {
+   "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/c15e4f24-cc53-408f-bcb6-5e653008395c",
+   "title": "Fully funded PhD position in Global Watershed Hydrologic Function | Owlindex",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "64518b9443ba0b8a",
+   "fails": 0,
+   "reason": "The page describes a fully funded PhD position in hydrology at a Canadian university.",
+   "checked_by": "AI"
+  },
+  "https://jobleads.com/us/job/phd-position-chattopadhyay-hydroecology-lab-texas-state-university--san-marcos--ed3e4956d6710c6d470ca345c0ea623b4": {
+   "url": "https://www.jobleads.com/us/job/phd-position-chattopadhyay-hydroecology-lab-texas-state-university--san-marcos--ed3e4956d6710c6d470ca345c0ea623b4",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://cuahsi.org/community/news/cuahsi-e-newsletter-november-2026": {
+   "url": "https://www.cuahsi.org/community/news/cuahsi-e-newsletter-november-2026",
+   "title": "News | Cuahsi.org",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "1d0e931aa174ec2a",
+   "fails": 0,
+   "reason": "The page is a newsletter containing a graduate student summer fellowship opportunity along with other news, events, and job posts.",
+   "checked_by": "AI"
+  },
+  "https://mastersportal.com/search/scholarships/master/switzerland/hydrology-water-management": {
+   "url": "https://www.mastersportal.com/search/scholarships/master/switzerland/hydrology-water-management",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://bsos.umd.edu/event/info-session-ms-gis-and-graduate-certificate-gis-or-remote-sensing-virtual-1": {
+   "url": "https://bsos.umd.edu/event/info-session-ms-gis-and-graduate-certificate-gis-or-remote-sensing-virtual-1",
+   "title": "Info Session: M.S. in GIS and Graduate Certificate in GIS or Remote Sensing (Virtual) | The College of Behavioral and Social Sciences",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "3f02c74cb9f6eafe",
+   "fails": 0,
+   "reason": "The page is an informational session for a master's degree program rather than a specific graduate research position or assistantship opening.",
+   "checked_by": "AI"
+  },
+  "https://alkhaledlab.weebly.com/team.html": {
+   "url": "https://alkhaledlab.weebly.com/team.html",
+   "title": "TEAM - ALKHALED LABORATORY",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "e36787bc65198ca5",
+   "fails": 0,
+   "reason": "The page is a faculty lab profile listing current team members and students rather than an active position posting seeking new applicants.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/positions/phd-in-butterfly-ecology-and-climate-change-across-europe-y8z7b84ov8": {
+   "url": "https://www.applykite.com/positions/phd-in-butterfly-ecology-and-climate-change-across-europe-y8z7b84ov8",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/phd-in-butterfly-ecology-and-climate-change-across-europe-c3lqx7plx8": {
+   "url": "https://www.applykite.com/positions/phd-in-butterfly-ecology-and-climate-change-across-europe-c3lqx7plx8",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://environment.uw.edu/opportunities/ms-and-phd-opportunities-in-soil-biogeochemistry": {
+   "url": "https://environment.uw.edu/opportunities/ms-and-phd-opportunities-in-soil-biogeochemistry",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "blocked by robots.txt",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/phd-position-in-sustainability-assessment-of-agroecological-farming-systems-b5epvv5b06": {
+   "url": "https://www.applykite.com/positions/phd-position-in-sustainability-assessment-of-agroecological-farming-systems-b5epvv5b06",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://everyphd.com/phds/phd-position-in-agricultural-science-slu-16229": {
+   "url": "https://everyphd.com/phds/phd-position-in-agricultural-science-slu-16229",
+   "title": "PhD in Agricultural Science – SLU - EveryPhD",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "4d93f9acf34580cb",
+   "fails": 0,
+   "reason": "The university is located in Sweden, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://globalresearchalliance.org/n/opportunity-fully-funded-phd-opportunity-in-agroecology-at-slu-sweden": {
+   "url": "https://globalresearchalliance.org/n/opportunity-fully-funded-phd-opportunity-in-agroecology-at-slu-sweden",
+   "title": "Fully Funded PhD opportunity in agroecology at SLU, Sweden",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "4f3d62bf756e57d7",
+   "fails": 0,
+   "reason": "The page describes a PhD opportunity at the Swedish University of Agricultural Sciences (SLU) in Sweden, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://researchersjob.com/phd-position-in-agricultural-science-at-slu": {
+   "url": "https://researchersjob.com/phd-position-in-agricultural-science-at-slu",
+   "title": "PhD Position in Agricultural Science at SLU, Sweden - Research Job",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "4151b941b9902e54",
+   "fails": 0,
+   "reason": "The university is located in Sweden, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://cals.cornell.edu/discover/agriculture": {
+   "url": "https://cals.cornell.edu/discover/agriculture",
+   "title": "Agriculture | CALS",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "6e174f5ac884d82f",
+   "fails": 0,
+   "reason": "The page is a general overview of agriculture news, programs, and centers at Cornell CALS, without listing any specific graduate student positions or assistantships.",
+   "checked_by": "AI"
+  },
+  "https://educations.com/institutions/university-of-wyoming/agricultural-economicsenvironment-and-natural-resources-ms": {
+   "url": "https://www.educations.com/institutions/university-of-wyoming/agricultural-economicsenvironment-and-natural-resources-ms",
+   "title": "University of Wyoming Agricultural Economics/Environment and Natural Resources, M.S.",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The provided page is a general program description page rather than a specific graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://educations.com/institutions/texas-tech-university/agricultural-and-applied-economics-ms-jd": {
+   "url": "https://www.educations.com/institutions/texas-tech-university/agricultural-and-applied-economics-ms-jd",
+   "title": "Texas Tech University Agricultural and Applied Economics, M.S. / J.D.",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The page is a general academic program overview for an MS/JD in Agricultural and Applied Economics and does not list any specific graduate student positions or research assistantship openings.",
+   "checked_by": "AI"
+  },
+  "https://research.fs.usda.gov/nrs/forestsandranges/locations/penobscot": {
+   "url": "https://research.fs.usda.gov/nrs/forestsandranges/locations/penobscot",
+   "title": "Penobscot Experimental Forest | US Forest Service Research and Development",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "53b4a4c1dcccc25e",
+   "fails": 0,
+   "reason": "This page describes an experimental forest and its research history, facilities, and data, but does not advertise any specific open graduate positions.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/canada/agriculture": {
+   "url": "https://www.applykite.com/search/positions/phd/canada/agriculture",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/search/positions/phd/canada/ecology": {
+   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
+   "title": "PhD opportunities in Ecology in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "9d3fbb85e98ab9f0",
+   "fails": 0,
+   "reason": "Extracted multiple distinct graduate student research positions in Canada from the provided list.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/all/ecology": {
+   "url": "https://www.applykite.com/search/positions/phd/all/ecology",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/phd-position-in-ecosystem-services-forest-harvesting-and-watershed-ecology-b0eb8m75fd": {
+   "url": "https://www.applykite.com/positions/phd-position-in-ecosystem-services-forest-harvesting-and-watershed-ecology-b0eb8m75fd",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://beforeborders.com/job/arctic-ballast-water-aquatic-invasive-species-research-canada-mortgage-and-489311": {
+   "url": "https://www.beforeborders.com/job/arctic-ballast-water-aquatic-invasive-species-research-canada-mortgage-and-489311",
+   "title": "Arctic Ballast Water / Aquatic Invasive Species Research at canada mortgage and housing – Winnipeg, MB | Before Borders",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "c26a32d20d249925",
+   "fails": 0,
+   "reason": "The page describes a funded graduate student research affiliate position in Canada focusing on aquatic invasive species and fisheries.",
+   "checked_by": "AI"
+  },
+  "https://brocku.ca/brock-news/2026/11/ccovi-expert-helps-canadian-vineyards-understand-risks-of-invasive-spotted-lanternfly": {
+   "url": "https://brocku.ca/brock-news/2026/11/ccovi-expert-helps-canadian-vineyards-understand-risks-of-invasive-spotted-lanternfly",
+   "title": "CCOVI expert helps Canadian vineyards understand risks of invasive spotted lanternfly",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "6ae6d3bf978bf754",
+   "fails": 0,
+   "reason": "This is a university news article about faculty research on an invasive insect and does not advertise a specific graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://source.colostate.edu/meet-the-2026-27-vpr-graduate-fellows": {
+   "url": "https://source.colostate.edu/meet-the-2026-27-vpr-graduate-fellows",
+   "title": "Meet the 2026-27 VPR Graduate Fellows | Colorado State University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "8784a506a51ae702",
+   "fails": 0,
+   "reason": "The page is a news feature introducing current graduate fellows who are already enrolled, rather than a posting recruiting new students for open positions.",
+   "checked_by": "AI"
+  },
+  "https://clarku.edu/news/2026/11/11/jackie-wallis-26-m-s-27-has-her-research-and-clark-life-down-to-a-science": {
+   "url": "https://www.clarku.edu/news/2026/11/11/jackie-wallis-26-m-s-27-has-her-research-and-clark-life-down-to-a-science",
+   "title": "Jackie Wallis ’26, M.S. ’27, has her research and Clark life down to a science | ClarkU News",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "106e4078005ea413",
+   "fails": 0,
+   "reason": "This page is a news article profiling a current student's academic journey and research experiences, not a job or position posting.",
+   "checked_by": "AI"
+  },
+  "https://mzuni.ac.mw/staff/dr-elias-chirwa": {
+   "url": "https://www.mzuni.ac.mw/staff/dr-elias-chirwa",
+   "title": "Dr. Elias Rabson Chirwa - Mzuzu University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "e03a6b248a008e5d",
+   "fails": 0,
+   "reason": "The page is a faculty profile at Mzuzu University in Malawi, which is outside the United States and Canada, and does not advertise a specific open graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/united-states/finance": {
+   "url": "https://www.applykite.com/search/positions/phd/united-states/finance",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://lsuagcenter.com/articles/page1686679660123": {
+   "url": "https://www.lsuagcenter.com/articles/page1686679660123",
+   "title": "Funding Opportunity News, Resources, and Events",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "9dc31010b4dd58f5",
+   "fails": 0,
+   "reason": "The page is a list of funding opportunities and research grants for principal investigators and institutions, rather than a specific graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://mun.ca/sgs/about/graduate-officers": {
+   "url": "https://www.mun.ca/sgs/about/graduate-officers",
+   "title": "Graduate officers and admin staff | School of Graduate Studies | Memorial University of Newfoundland",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "d79ca3d05f195c42",
+   "fails": 0,
+   "reason": "This is a directory of graduate program contacts and administrators rather than a specific student position posting.",
+   "checked_by": "AI"
+  },
+  "https://warnell.uga.edu/job-type/assistantship": {
+   "url": "https://warnell.uga.edu/job-type/assistantship",
+   "title": "Assistantship Archives - Warnell School of Forestry & Natural Resources",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "a7a871c49746268a",
+   "fails": 0,
+   "reason": "The page lists multiple specific graduate research assistantship opportunities in forestry and fisheries at university institutions.",
+   "checked_by": "AI"
+  },
+  "https://umt.edu/grad/explore/programs/resource-conservation.php": {
+   "url": "https://www.umt.edu/grad/explore/programs/resource-conservation.php",
+   "title": "M.S. in Resource Conservation | University of Montana",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "b298f9a4ba45417f",
+   "fails": 0,
+   "reason": "This page describes a general Master of Science program in Resource Conservation at the University of Montana and its admission requirements rather than a specific open position.",
+   "checked_by": "AI"
+  },
+  "https://sicb.org/jobs-and-fellowships/the-university-of-pittsburgh-seeking-phd-students-in-ecology-evolutionary-biology": {
+   "url": "https://sicb.org/jobs-and-fellowships/the-university-of-pittsburgh-seeking-phd-students-in-ecology-evolutionary-biology",
+   "title": "The University of Pittsburgh: Seeking PhD Students in Ecology & Evolutionary Biology - SICB",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "0f48360e117dbfb3",
+   "fails": 0,
+   "reason": "This is a general departmental graduate program recruitment page describing the overall Ecology and Evolutionary Biology Ph.D. program rather than advertising a specific research position or project o",
+   "checked_by": "AI"
+  },
+  "https://jobs.ie/jobs/graduate-ecology/in-ringaskiddy": {
+   "url": "https://www.jobs.ie/jobs/graduate-ecology/in-ringaskiddy",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTPSConnectionPool(host='www.jobs.ie', port=443): Read timed out. (read timeout=20)",
+   "source": "Web search"
+  },
+  "https://gjobs.ca/jobs/2461365": {
+   "url": "https://www.gjobs.ca/jobs/2461365",
+   "title": "MSc student - Forest Research Assistant",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "9583019b8f0e19e6",
+   "fails": 0,
+   "reason": "The posting is explicitly for an MSc student research assistant position, but the deadline has passed.",
+   "checked_by": "AI"
+  },
+  "https://phdfinder.com/2026/11/21/canada-phd-msc-position-in-theoretical-computer-science-at-york-university": {
+   "url": "https://phdfinder.com/2026/11/21/canada-phd-msc-position-in-theoretical-computer-science-at-york-university",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 410",
+   "source": "Web search"
+  },
+  "https://scholarshipregion.com/university-of-victoria-masters-scholarship": {
+   "url": "https://www.scholarshipregion.com/university-of-victoria-masters-scholarship",
+   "title": "University of Victoria Masters Scholarship in Canada 2027 | Fully Funded | Scholarship Region",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "e71c6c85b1745676",
+   "fails": 0,
+   "reason": "The page details a specific funded Master of Science position at the University of Victoria involving remote sensing and wildfire research, with past deadline of November 15, 2026.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/scholarships/phd-student-positions-in-hydrological-remote-sensing-at-university-of-south-florida-8rnu8pya6z": {
+   "url": "https://www.applykite.com/scholarships/phd-student-positions-in-hydrological-remote-sensing-at-university-of-south-florida-8rnu8pya6z",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
   }
  },
  "pending": [],
