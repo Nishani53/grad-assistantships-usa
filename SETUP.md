@@ -134,3 +134,24 @@ The Facebook step is allowed to fail without stopping the website. Open the step
 ## The web address
 
 The site lives at **https://nareshkhanal.com.np/grad-assistantships-usa/** (the custom domain of the `Nishani53.github.io` repository). Old `nishani53.github.io/grad-assistantships-usa/...` links redirect there automatically, as long as that repository keeps its custom domain setting (Settings → Pages). The address used in pages, the sitemap and Facebook posts is `SITE_URL` in `pipeline/config.py`.
+
+---
+
+## Built to run unattended (checked December 2026)
+
+These safeguards are in place so the robot keeps going for months without anyone looking:
+
+- **GitHub's 60-day rule:** GitHub switches off scheduled robots in repositories with no activity for 60 days. The `keepalive` job in `update.yml` re-enables the workflow on every run, which restarts that count.
+- **AI model retirement:** the robot picks the newest available Gemini "flash-lite" model on every run, so a retired model doesn't break it. If the AI fails entirely, keyword rules take over.
+- **Library updates:** `requirements.txt` caps every library below its next major version, so a future release with breaking changes is never installed automatically.
+- **GitHub action updates:** the workflows use `actions/checkout@v6` and `actions/setup-python@v6` (Node 24, current since 2026).
+- **Dates:** the tests were run as if it were 2027, 2028 and 2029, including New Year and a leap day, so no test stops the robot because the year changed.
+- **Saving:** if a file is uploaded while the robot runs, the robot merges it and tries again (up to 3 times). If saving still fails, the run shows a red ✗.
+- **Free limits:** about 30 web searches a day (Tavily free plan: 1,000 a month); old records trim themselves, so the data files don't grow forever.
+- **Facebook:** Graph API version `v26.0` (from July 2026; Meta supports each version for about two years and then moves calls to the oldest supported version). The page token has no expiry date, but it stops working if the Facebook password changes or the account loses admin rights on the page; see "Facebook posts stopped" above.
+
+### Once or twice a year (5 minutes)
+1. **Actions** tab: are the latest runs green? If a run shows a yellow warning about deprecated versions, update the version numbers it names.
+2. Open the website: is "updated" today's or yesterday's date?
+3. Open the Facebook page: are there recent posts and a story?
+4. `.np` domain: answer any "Re Verification" email from the .np registry (hostmaster@mercantile.com.np) quickly, or the domain can be suspended. The website and job board both depend on it.

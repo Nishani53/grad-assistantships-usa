@@ -104,8 +104,9 @@ def pick(new: list[dict], today: date, n: int = SPOTLIGHTS_PER_DAY, already: set
     return chosen
 
 
-def compose(x: dict, still_open: bool = False) -> str:
+def compose(x: dict, still_open: bool = False, today: date | None = None) -> str:
     """Post text. still_open=True for an older position shown again on a quiet day."""
+    today = today or date.today()
     from .facebook import FIELD_EMOJI, FIELD_TAG, flag, nice_date, short_degree
     emoji = FIELD_EMOJI.get(x.get("field", ""), "🎓")
     degree = short_degree(x.get("degree"))
@@ -122,7 +123,7 @@ def compose(x: dict, still_open: bool = False) -> str:
         lines.append(f"🌍 {elig}")
     if x.get("deadline"):
         d = date.fromisoformat(x["deadline"])
-        shown = nice_date(x["deadline"]) + (f", {d.year}" if d.year != date.today().year else "")
+        shown = nice_date(x["deadline"]) + (f", {d.year}" if d.year != today.year else "")
         lines.append(f"🗓 Apply by {shown}")
     else:
         lines.append("🗓 Open until filled, apply soon")
@@ -199,7 +200,7 @@ def run(new: list[dict], record: dict, today: date, graph: str, page_id: str, to
     times = schedule_times(now or datetime.now(timezone.utc), len(chosen), taken)
     results = []
     for x, when in zip(chosen, times):
-        text = compose(x, still_open=x.get("id") not in new_ids)
+        text = compose(x, still_open=x.get("id") not in new_ids, today=today)
         if preview:
             print(f"\n--- spotlight for {when:%Y-%m-%d %H:%M} UTC ---\n{text}")
             results.append({"url": x["url"], "id": x["id"], "scheduled_for": when.isoformat(), "post_id": "preview"})

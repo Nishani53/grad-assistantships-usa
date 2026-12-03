@@ -1,5 +1,7 @@
-requests>=2.31
-beautifulsoup4>=4.12
-feedparser>=6.0
-pypdf>=4.0
-pillow>=10.0
+# Versions are capped below the next major release, so a future release with breaking
+# changes is never installed automatically. Tested with the newest allowed versions (Dec 2026).
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+feedparser>=6.0,<7
+pypdf>=4.0,<8
+pillow>=10.0,<14

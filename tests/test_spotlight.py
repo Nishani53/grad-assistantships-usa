@@ -38,8 +38,8 @@ class PickTests(unittest.TestCase):
         self.assertEqual([x["id"] for x in got], [new[1]["id"]])
 
     def test_still_open_wording(self):
-        self.assertIn("Still open", fs.compose(pos(1), still_open=True))
-        self.assertNotIn("Still open", fs.compose(pos(1)))
+        self.assertIn("Still open", fs.compose(pos(1), still_open=True, today=TODAY))
+        self.assertNotIn("Still open", fs.compose(pos(1), today=TODAY))
 
     def test_prefers_stipend_and_international(self):
         new = [pos(1), pos(2, stipend="$30,000 per year", international="Open to international applicants"), pos(3)]
@@ -60,11 +60,13 @@ class PickTests(unittest.TestCase):
 
 class TextAndTimeTests(unittest.TestCase):
     def test_text_has_link_and_skips_unknowns(self):
-        t = fs.compose(pos(1, stipend="$28,000 per year", tuition="Covered"))
+        t = fs.compose(pos(1, stipend="$28,000 per year", tuition="Covered"), today=TODAY)
         self.assertIn("p/id0000000001/", t)
         self.assertIn("$28,000 per year", t)
         self.assertNotIn("Not stated", t)
-        self.assertIn("2027", t)
+        self.assertIn("2027", t)          # deadline in a later year than "today": the year is shown
+        same_year = fs.compose(pos(1, deadline="2026-12-20"), today=TODAY)
+        self.assertNotIn("2026", same_year.split("Apply by")[1].splitlines()[0])
 
     def test_schedule_uses_next_slots(self):
         now = datetime(2026, 11, 30, 23, 30, tzinfo=timezone.utc)
