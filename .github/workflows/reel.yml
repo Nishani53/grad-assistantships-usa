@@ -1,0 +1,76 @@
+name: Weekly Facebook reel
+
+on:
+  schedule:
+    - cron: "0 23 * * 0"     # every Sunday at 23:00 UTC (6 pm US Eastern in winter, 7 pm in summer)
+  workflow_dispatch:          # lets you press "Run workflow" by hand
+    inputs:
+      preview:
+        description: "Preview only: make the video and let me download it, do not post"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # to remember which reel went out
+
+# same queue as the daily update, so the two never save files at the same moment
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          which ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -t .
+
+      - name: Make the reel (and post it)
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.preview }}" = "true" ]; then
+            python -m pipeline.fbreel --preview --out reel-preview.mp4
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python -m pipeline.fbreel --force
+          else
+            python -m pipeline.fbreel
+          fi
+
+      - name: Keep the video for download (preview only)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.preview == true }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: reel-preview
+          path: reel-preview.mp4
+          retention-days: 7
+
+      - name: Remember which reel went out
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reels.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Weekly reel"
+            pushed=no
+            for i in 1 2 3; do
+              if git push; then pushed=yes; break; fi
+              git pull --rebase --autostash || git rebase --abort || true
+              sleep 10
+            done
+            [ "$pushed" = yes ]
+          fi
