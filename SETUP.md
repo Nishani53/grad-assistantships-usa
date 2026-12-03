@@ -88,3 +88,49 @@ After this, it runs by itself every morning.
 | Gemini errors mentioning the model | Add a repository **variable** (not a secret) named `GEMINI_MODEL` with a model name from AI Studio, e.g. a "flash-lite" model |
 | A board shows `FAILED` every day | Its website changed or blocks robots. Fix its URL in `config.py` or remove it |
 | The daily runs stopped | GitHub pauses schedules after 60 days with no repository activity. Open Actions and re-enable the workflow |
+
+---
+
+## Facebook posting: what runs each day
+
+Every daily run (after the website is updated) posts to the Facebook page:
+
+| What | When | Settings |
+|---|---|---|
+| **Summary post** of the day's new positions | when the robot runs (only on days with new positions) | `pipeline/facebook.py` |
+| **2 spotlight posts**, one position each (on quiet days: older positions that are still open, marked "Still open") | scheduled for about 8 pm US Eastern and 8 pm Nepal time | `pipeline/fbspotlight.py`: `SPOTLIGHTS_PER_DAY` (0 = off, 3 = adds a third at 3:30 pm Eastern) |
+| **1 story** (busy day: "N new positions today"; quiet day: "Closing soon") | when the robot runs | `pipeline/fbstory.py` |
+
+Scheduled spotlights show in **Meta Business Suite → Planner / Scheduled posts** before they go out; you can edit or delete them there.
+The robot remembers what it has posted in `data/facebook.json`, so nothing is posted twice.
+
+- **Stop the stories:** delete both `pipeline/fbstory.py` and `tests/test_story.py`. Everything else keeps working.
+- **Stop the spotlights:** set `SPOTLIGHTS_PER_DAY = 0` in `pipeline/fbspotlight.py`.
+- **Stop all Facebook posting:** delete the `FB_PAGE_TOKEN` secret (Settings → Secrets and variables → Actions). The website keeps updating.
+
+---
+
+## If something stops working
+
+Start at the **Actions** tab. A green tick means the run worked; a red ✗ means a step failed. Click the run, then **update**, then the step with the ✗ to read what happened.
+
+**The website didn't update today**
+- GitHub often starts the scheduled run several hours late (sometimes 12+ hours). That's normal; check again later.
+- Red ✗ at **Run tests**: something uploaded recently broke the code. Open the repository's commit history, find the last upload, and undo it by uploading the previous version of the same files (each file's **History** button shows old versions). The website keeps showing the last good list meanwhile.
+- `[AI] Daily quota reached`: normal on busy days. The rest are checked tomorrow.
+- `[BOARD] name: FAILED`: one job board didn't answer. Normal now and then; if the same board fails for weeks, its website changed.
+- `API key not valid` (Gemini or Tavily): make a new key (see step 1 at the top) and paste it into the matching secret: Settings → Secrets and variables → Actions → click the secret → **Update secret**.
+
+**Facebook posts stopped (website still fine)**
+The Facebook step is allowed to fail without stopping the website. Open the step **Post new positions to Facebook** in the run log:
+- `Error validating access token`, `session has expired`, or `Facebook said 190`: the page token stopped working (this happens if the Facebook password changes, or the app's access is removed). Make a new **Page access token** for the page with the permissions `pages_manage_posts` and `pages_read_engagement` (Meta for Developers → your app → Graph API Explorer → choose the page → Generate; then make it long-lived with the Access Token Debugger → **Extend Access Token**). Paste it into the `FB_PAGE_TOKEN` secret (**Update secret**). The next run posts again.
+- `Facebook story: skipped (...)` or `Facebook spotlight: failed`: only that one item failed; the summary still went out. If it repeats every day, the message after "skipped" says why.
+- `Facebook: nothing new today, so no summary post.`: normal on quiet days (the spotlights and story still go out).
+
+**Run it by hand any time:** Actions → **Daily update** → **Run workflow** → **Run workflow**. It never posts the same position twice.
+
+---
+
+## The web address
+
+The site lives at **https://nareshkhanal.com.np/grad-assistantships-usa/** (the custom domain of the `Nishani53.github.io` repository). Old `nishani53.github.io/grad-assistantships-usa/...` links redirect there automatically, as long as that repository keeps its custom domain setting (Settings → Pages). The address used in pages, the sitemap and Facebook posts is `SITE_URL` in `pipeline/config.py`.
