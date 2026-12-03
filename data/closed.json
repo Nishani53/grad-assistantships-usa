@@ -243,5 +243,38 @@
    "last_checked": "2026-11-29",
    "category": "main"
   }
+ },
+ "ce26815ee28a": {
+  "closed_on": "2026-12-03",
+  "listing": {
+   "id": "ce26815ee28a",
+   "title": "Funded PhD Opportunity in Hydrologic and Water-Quality Modeling",
+   "university": "University of Maryland Center for Environmental Science",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Maryland",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This funded PhD project at the Appalachian Lab focuses on hydrologic and water-quality modeling. The research will address topics such as floods, droughts, best management practices, and watershed management.",
+   "url": "https://findajob.agu.org/jobs/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-30",
+   "category": "main"
+  }
  }
 }

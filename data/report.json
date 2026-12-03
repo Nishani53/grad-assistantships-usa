@@ -2,22 +2,22 @@
  "date": "2026-12-03",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 181,
- "minutes": 5.8,
+ "listings": 186,
+ "minutes": 3.5,
  "stats": {
-  "opened": 63,
+  "opened": 34,
   "unchanged": 0,
-  "ai_checks": 43,
+  "ai_checks": 24,
   "rule_checks": 0,
-  "published_pages": 14,
-  "rejected_pages": 29,
-  "fetch_errors": 20,
+  "published_pages": 7,
+  "rejected_pages": 17,
+  "fetch_errors": 10,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 122
+   "candidates": 123
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -121,18 +121,19 @@
    "error": "HTTPSConnectionPool(host='gradpositions.ales.ualberta.ca', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='gra"
   },
   "UBC Forestry Career Opportunities": {
-   "ok": false,
-   "candidates": 0,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "candidates": 3
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 97,
+   "candidates": 95,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): MSc student - Forest Research Assistant"
+  "low confidence (0.50): PhD Position in Economics",
+  "low confidence (0.20): M.S Position: Forest ecology/ Ecological meteorology/Forest ",
+  "low confidence (0.20): PhD & MSc Opportunities in Atmospheric and Environmental Sci"
  ]
 }

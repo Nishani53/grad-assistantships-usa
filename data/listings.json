@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-02 22:11 EST",
- "count": 144,
+ "last_updated": "2026-12-03 07:43 EST",
+ "count": 146,
  "possibly_related": 7,
- "new_this_week": 144,
+ "new_this_week": 146,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -222,7 +222,10 @@
    "first_seen": "2026-12-03",
    "last_checked": "2026-12-03",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/all/ecology"
+   ]
   },
   {
    "id": "e9c9d3110087",
@@ -476,7 +479,10 @@
    "first_seen": "2026-12-03",
    "last_checked": "2026-12-03",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/all/ecology"
+   ]
   },
   {
    "id": "4bab78469351",
@@ -820,6 +826,143 @@
    "confidence": 0.9
   },
   {
+   "id": "8076461106d4",
+   "title": "LCRI — Lake Champlain Long-Term Monitoring Graduate Assistant",
+   "university": "State University of New York at Plattsburgh",
+   "department": "Natural Resources & Ecology",
+   "advisor": "",
+   "city": "Plattsburgh",
+   "state": "New York",
+   "country": "United States",
+   "category": "main",
+   "degree": "Graduate (unspecified)",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "In-state tuition scholarship and a stipend",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Rolling basis until filled",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Complete your graduate admissions application and indicate your desired graduate assistantship position when requested on the form.",
+   "summary": "This graduate assistantship supports long-term ecological monitoring and water quality research on Lake Champlain through the LCRI. The position offers professional experience combined with tuition compensation and a stipend.",
+   "url": "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-03",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "e0b1339e5364",
+   "title": "Water Quality Graduate Research Assistant",
+   "university": "State University of New York at Plattsburgh",
+   "department": "Natural Resources & Ecology",
+   "advisor": "",
+   "city": "Plattsburgh",
+   "state": "New York",
+   "country": "United States",
+   "category": "main",
+   "degree": "Graduate (unspecified)",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "In-state tuition scholarship and a stipend",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Rolling basis until filled",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Complete your graduate admissions application and indicate your desired graduate assistantship position when requested on the form.",
+   "summary": "This graduate assistantship involves water quality research projects and monitoring activities managed by the Natural Resources and Ecology department. The role provides educational value alongside an in-state tuition scholarship and financial stipend.",
+   "url": "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-03",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "b920c51a494a",
+   "title": "Graduate Research Assistantship in Aquatic Sciences",
+   "university": "Grand Valley State University",
+   "department": "Biology / Annis Water Resources Institute",
+   "advisor": "Stuart Jones",
+   "city": "Muskegon",
+   "state": "Michigan",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "aquatic sciences",
+    "freshwater research",
+    "biology"
+   ],
+   "funding_status": "Funded",
+   "funding": "Generous 12-month stipend that is eligible for annual renewal.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the AWRI graduate studies website for more information on the application process.",
+   "summary": "Graduate research assistantships are available for students pursuing a Master of Science degree in Biology with an emphasis in aquatic sciences. Students will assist with ongoing water resource research projects at the Annis Water Resources Institute in addition to completing their thesis research.",
+   "url": "https://www.gvsu.edu/wri",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-03",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "c296b9e6de87",
+   "title": "Fully Funded PhD Position in Remote Sensing, GIS and Boreal Forest Restoration",
+   "university": "University of Calgary",
+   "department": "",
+   "advisor": "",
+   "city": "Calgary",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "Remote Sensing",
+    "GIS",
+    "Boreal Forest Restoration",
+    "LiDAR"
+   ],
+   "funding_status": "Funded",
+   "funding": "PhD students receive C$33,000 per year for four years.",
+   "stipend": "C$33,000 per year",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Applications are reviewed until the positions are filled.",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Review the prospective-students information at the BERA Project website and apply for the PhD position.",
+   "summary": "This PhD project focuses on boreal forest recovery and restoration following industrial disturbance using drone-based data, LiDAR, and GIS. The research combines computational and field-based work involving geospatial methods, programming, and fieldwork in demanding conditions.",
+   "url": "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-03",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
    "id": "07765d4c713a",
    "title": "Water Prediction Innovators Summer Institute Student Fellow",
    "university": "University of Alabama",
@@ -891,6 +1034,43 @@
    "last_checked": "2026-12-03",
    "checked_by": "AI",
    "confidence": 1.0
+  },
+  {
+   "id": "374e656f2cdf",
+   "title": "PhD Position in Hydroecology",
+   "university": "Texas State University",
+   "department": "",
+   "advisor": "Somsubhra Chattopadhyay",
+   "city": "San Marcos",
+   "state": "Texas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "hydroecology",
+    "freshwater biodiversity",
+    "SWAT+ modeling",
+    "hydrology"
+   ],
+   "funding_status": "Funded",
+   "funding": "$37,000 per year plus benefits, with 4.5 years of support.",
+   "stipend": "$37,000 per year",
+   "tuition": "Not stated",
+   "deadline": "2026-11-30",
+   "deadline_note": "Apply by November 30, 2026",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit a tailored resume and cover letter to the lab.",
+   "summary": "The Chattopadhyay Hydroecology Lab at Texas State University is seeking a funded PhD student to investigate the impacts of river flow regimes on freshwater biodiversity and ecosystem function. The student will utilize SWAT+ modeling and long-term hydrological analyses to evaluate climate and land-use effects on Texas Hill Country rivers.",
+   "url": "https://www.jobleads.com/us/job/phd-position-chattopadhyay-hydroecology-lab-texas-state-university--san-marcos--ed3e4956d6710c6d470ca345c0ea623b4",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-03",
+   "checked_by": "AI",
+   "confidence": 0.95
   },
   {
    "id": "8b4b8839a4e1",
@@ -2016,6 +2196,7 @@
    "checked_by": "AI",
    "confidence": 1.0,
    "also_at": [
+    "https://academicradar.org/opportunity/540728",
     "https://academicradar.org/opportunity/540935",
     "https://findajob.agu.org/jobs/student-graduate"
    ]
@@ -2557,7 +2738,7 @@
    "state": "Alberta",
    "country": "Canada",
    "category": "main",
-   "degree": "Graduate (unspecified)",
+   "degree": "MS or PhD",
    "field": "Water, Hydrology & Watersheds",
    "topics": [
     "aquatic ecology",
@@ -2586,6 +2767,7 @@
    "also_at": [
     "https://www.applykite.com/search/positions/master/all/ecology",
     "https://www.applykite.com/search/positions/master/canada/environmental-science",
+    "https://www.applykite.com/search/positions/phd/all/ecology",
     "https://www.applykite.com/search/positions/phd/canada/ecology",
     "https://www.applykite.com/search/positions/phd/canada/environmental-science"
    ]
@@ -2767,12 +2949,16 @@
    "summary": "The Ruckelshaus Institute at the University of Wyoming seeks a master's student for the MS in Environment, Natural Resources, and Society to support national forest planning and collaborative management processes. The student will assist with workshop facilitation, stakeholder engagement, and applied qualitative research while pursuing a related thesis or project.",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120469",
    "sources": [
-    "Texas A&M Natural Resources Job Board"
+    "Texas A&M Natural Resources Job Board",
+    "Web search"
    ],
    "first_seen": "2026-11-30",
    "last_checked": "2026-11-30",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://academicradar.org/opportunity/540728"
+   ]
   },
   {
    "id": "92874d523234",
@@ -2990,12 +3176,16 @@
    "summary": "The MSc student will map microtopography and available rooting zone on seismic lines in peatlands using LiDAR and optical data validated with field measurements. The position includes fieldwork in remote boreal forests and peatlands.",
    "url": "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
    "sources": [
-    "UGA Warnell Job Board"
+    "UGA Warnell Job Board",
+    "Web search"
    ],
    "first_seen": "2026-11-30",
    "last_checked": "2026-11-30",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7"
+   ]
   },
   {
    "id": "d567c746271b",
@@ -4440,41 +4630,6 @@
    "also_at": [
     "https://findajob.agu.org/jobs/geochemistry/academia",
     "https://findajob.agu.org/jobs/global-environmental-change"
-   ]
-  },
-  {
-   "id": "ce26815ee28a",
-   "title": "Funded PhD Opportunity in Hydrologic and Water-Quality Modeling",
-   "university": "University of Maryland Center for Environmental Science",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Maryland",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This funded PhD project at the Appalachian Lab focuses on hydrologic and water-quality modeling. The research will address topics such as floods, droughts, best management practices, and watershed management.",
-   "url": "https://findajob.agu.org/jobs/hydrology",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-11-28",
-   "last_checked": "2026-11-30",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://findajob.agu.org/jobs/student-graduate"
    ]
   },
   {
@@ -5991,6 +6146,47 @@
    "last_checked": "2026-11-30",
    "checked_by": "AI",
    "confidence": 0.95
+  },
+  {
+   "id": "13f11e78d763",
+   "title": "Funded PhD Opportunity in Hydrologic and Water-Quality Modeling",
+   "university": "University of Maryland Center for Environmental Science",
+   "department": "Marine, Estuarine, and Environmental Sciences (MEES) program",
+   "advisor": "Dr. Mahesh R. Tapas",
+   "city": "Frostburg",
+   "state": "Maryland",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "hydrologic modeling",
+    "water quality",
+    "watershed management",
+    "socio-hydrology"
+   ],
+   "funding_status": "Funded",
+   "funding": "Funded position",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2026-12-06",
+   "deadline_note": "Closing date Dec 6, 2026",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Submit application materials including a resume, CV, and two conceptual figure PDFs through the Google Form linked in the posting.",
+   "summary": "A PhD student is sought to join the Tapas Socio-Hydrology Research Group at the Appalachian Laboratory to conduct research in hydrologic and water-quality modeling. The project focuses on watershed hydrology, contaminant transport, and socio-hydrologic decision support to advance water resources management and conservation planning.",
+   "url": "https://findajob.agu.org/job/8029073/funded-phd-opportunity-in-hydrologic-and-water-quality-modeling-fall-2027",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-12-03",
+   "checked_by": "AI",
+   "confidence": 1.0,
+   "also_at": [
+    "https://findajob.agu.org/jobs/hydrology",
+    "https://findajob.agu.org/jobs/student-graduate"
+   ]
   },
   {
    "id": "93e9ff39e611",

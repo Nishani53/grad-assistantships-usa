@@ -73,6 +73,7 @@
   "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology",
   "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
   "https://www.agronomy.k-state.edu/academics/graduate-programs/future-graduate-students/documents/GRA_1002_Kusmec_PhD_Su27.pdf",
+  "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
   "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
   "https://www.applykite.com/search/positions/master/all/ecology",
   "https://www.applykite.com/search/positions/master/canada/environmental-science",
@@ -98,6 +99,7 @@
   "https://www.egu.eu/jobs/8846/postdoctoral-research-associate-and-phd-assistantship-cluster-hiring",
   "https://www.gjobs.ca/jobs/2480181",
   "https://www.globalsouthopportunities.com/2026/11/01/vegetation",
+  "https://www.gvsu.edu/wri",
   "https://www.inested.com/pub/scholarship",
   "https://www.jobleads.com/us/job/fully-funded-phd-mule-deer-migration-habitat-modeling--college-station--e0098138baaedd626d6c2844712d647aa",
   "https://www.jobleads.com/us/job/research-assistant-phd-student-in-forest-science-and-remote-sensing--minnesota--ea1d1cc5327b88fd97770c2206c789b21",
@@ -106,9 +108,15 @@
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01456.html",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
   "https://www.owlindex.com/service-explorer/phd-explorer/details/2ee54ba5-e8d4-490c-826d-baa99fd268c6?category-drop=6c5bd51e-7a18-4a97-a85e-bd9ecd4f846e",
+  "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
   "https://www.us-ocb.org/student-opportunities"
  ],
  "history": [
+  {
+   "date": "2026-12-03",
+   "positions": 4,
+   "post_id": "749483168464013_1674442157809146"
+  },
   {
    "date": "2026-12-02",
    "positions": 23,
@@ -147,6 +155,24 @@
  ],
  "spotlight": [
   {
+   "date": "2026-12-03",
+   "url": "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
+   "id": "c296b9e6de87",
+   "university": "university of calgary",
+   "field": "Remote Sensing, GIS & Data Science",
+   "scheduled_for": "2026-12-04T14:15:00+00:00",
+   "post_id": "1674442214475807"
+  },
+  {
+   "date": "2026-12-03",
+   "url": "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
+   "id": "8076461106d4",
+   "university": "state university of new york at plattsburgh",
+   "field": "Water, Hydrology & Watersheds",
+   "scheduled_for": "2026-12-05T01:00:00+00:00",
+   "post_id": "1674442267809135"
+  },
+  {
    "date": "2026-12-02",
    "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
    "id": "6246d6821475",
@@ -184,6 +210,16 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-03",
+   "kind": "new",
+   "post_id": "2576091479531785",
+   "positions": [
+    "c296b9e6de87",
+    "8076461106d4",
+    "e0b1339e5364"
+   ]
+  },
   {
    "date": "2026-12-02",
    "kind": "new",

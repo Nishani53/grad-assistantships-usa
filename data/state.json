@@ -6446,11 +6446,15 @@
   },
   "https://mastersportal.com/search/scholarships/master/israel/animal-science": {
    "url": "https://www.mastersportal.com/search/scholarships/master/israel/animal-science",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "31 Scholarships for Animal Science in Israel - Mastersportal",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "931f8b174d80411d",
+   "fails": 0,
+   "reason": "The page is a scholarship listing for Israel and contains no specific graduate student research positions in the United States or Canada.",
+   "checked_by": "AI"
   },
   "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1963": {
    "url": "https://catalog.manoa.hawaii.edu/preview_program.php?catoid=4&poid=1963",
@@ -7594,11 +7598,15 @@
   },
   "https://applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "Fully Funded PhD and MSc Positions in Remote | Calgary | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "bb03be7892affc9c",
+   "fails": 0,
+   "reason": "The page lists two separate funded graduate positions (PhD and MSc) at the University of Calgary in Canada related to forestry and remote sensing.",
+   "checked_by": "AI"
   },
   "https://applykite.com/search/positions/phd/canada/remote-sensing": {
    "url": "https://www.applykite.com/search/positions/phd/canada/remote-sensing",
@@ -8203,7 +8211,7 @@
   "https://careers.wildlife.org/job/phd-assistantship-resource-selection-migration-and-harvest-of-migratory-mule-deer/87008550": {
    "url": "https://careers.wildlife.org/job/phd-assistantship-resource-selection-migration-and-harvest-of-migratory-mule-deer/87008550",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-12-02",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -8882,11 +8890,15 @@
   },
   "https://findajob.agu.org/job/8029073/funded-phd-opportunity-in-hydrologic-and-water-quality-modeling-fall-2027": {
    "url": "https://findajob.agu.org/job/8029073/funded-phd-opportunity-in-hydrologic-and-water-quality-modeling-fall-2027",
-   "status": "error",
-   "fails": 1,
+   "title": "Funded PhD Opportunity in Hydrologic and Water-Quality Modeling | Fall 2027 job with University of Maryland Center for Environmental Science- Appalachian Lab | 8029073",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-12-03",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "346d881053efcc1f",
+   "fails": 0,
+   "reason": "The page is a valid, funded PhD position posting in the United States with a clear research focus on hydrology and watershed management.",
+   "checked_by": "AI"
   },
   "https://owlindex.com/service-explorer/phd-explorer/details/c15e4f24-cc53-408f-bcb6-5e653008395c": {
    "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/c15e4f24-cc53-408f-bcb6-5e653008395c",
@@ -8902,11 +8914,15 @@
   },
   "https://jobleads.com/us/job/phd-position-chattopadhyay-hydroecology-lab-texas-state-university--san-marcos--ed3e4956d6710c6d470ca345c0ea623b4": {
    "url": "https://www.jobleads.com/us/job/phd-position-chattopadhyay-hydroecology-lab-texas-state-university--san-marcos--ed3e4956d6710c6d470ca345c0ea623b4",
-   "status": "error",
-   "fails": 1,
+   "title": "PhD Position, Chattopadhyay Hydroecology Lab - Texas State University | San Marcos | JobLeads.com",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-12-03",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "21ed1e0e7db5b14c",
+   "fails": 0,
+   "reason": "The page describes a funded PhD position at Texas State University within the water and hydrology field.",
+   "checked_by": "AI"
   },
   "https://cuahsi.org/community/news/cuahsi-e-newsletter-november-2026": {
    "url": "https://www.cuahsi.org/community/news/cuahsi-e-newsletter-november-2026",
@@ -8979,7 +8995,7 @@
   "https://applykite.com/positions/phd-position-in-sustainability-assessment-of-agroecological-farming-systems-b5epvv5b06": {
    "url": "https://www.applykite.com/positions/phd-position-in-sustainability-assessment-of-agroecological-farming-systems-b5epvv5b06",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-12-03",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -9090,11 +9106,15 @@
   },
   "https://applykite.com/search/positions/phd/all/ecology": {
    "url": "https://www.applykite.com/search/positions/phd/all/ecology",
-   "status": "error",
-   "fails": 1,
+   "title": "Funded PhD Positions in Ecology | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-12-03",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "ac07ccd4394ab24e",
+   "fails": 0,
+   "reason": "The page lists several PhD opportunities in ecology, and three of them are located at universities in Canada and the United States.",
+   "checked_by": "AI"
   },
   "https://applykite.com/positions/phd-position-in-ecosystem-services-forest-harvesting-and-watershed-ecology-b0eb8m75fd": {
    "url": "https://www.applykite.com/positions/phd-position-in-ecosystem-services-forest-harvesting-and-watershed-ecology-b0eb8m75fd",
@@ -9255,7 +9275,7 @@
   "https://phdfinder.com/2026/11/21/canada-phd-msc-position-in-theoretical-computer-science-at-york-university": {
    "url": "https://phdfinder.com/2026/11/21/canada-phd-msc-position-in-theoretical-computer-science-at-york-university",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-12-03",
    "last_error": "HTTP 410",
    "source": "Web search"
@@ -9279,6 +9299,290 @@
    "checked": "2026-12-03",
    "last_error": "HTTP 403",
    "source": "Web search"
+  },
+  "https://jobleads.com/us/job/phd-research-fellow-poultry-microbiology-genomics--auburn--ea069266f76dae0e2bec7e014760685c9": {
+   "url": "https://www.jobleads.com/us/job/phd-research-fellow-poultry-microbiology-genomics--auburn--ea069266f76dae0e2bec7e014760685c9",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://provost.iastate.edu/media/1501/file/Ross%20vita": {
+   "url": "https://www.provost.iastate.edu/media/1501/file/Ross%20vita",
+   "title": "<u>Jason W. Ross</u>",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "66adf565a5aad33b",
+   "fails": 0,
+   "reason": "This page is an administrative curriculum vitae for a faculty member rather than a specific graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://asi.k-state.edu/about/facilities/dairy-processing-lab/Dairy-Processing-Lab-Team.html": {
+   "url": "https://www.asi.k-state.edu/about/facilities/dairy-processing-lab/Dairy-Processing-Lab-Team.html",
+   "title": "Team Members - K-State Animal Science",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "669907c179ae9f4b",
+   "fails": 0,
+   "reason": "The page is a lab team directory listing current faculty, graduate students, and staff members rather than an open position announcement.",
+   "checked_by": "AI"
+  },
+  "https://plattsburgh.edu/admissions/graduate/aid/assistantships.html": {
+   "url": "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
+   "title": "Graduate Assistantships | SUNY Plattsburgh",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "49a0fa40a1ea8735",
+   "fails": 0,
+   "reason": "The page is a list of graduate assistantship opportunities at SUNY Plattsburgh, including two specific positions in Natural Resources & Ecology related to water quality and lake monitoring.",
+   "checked_by": "AI"
+  },
+  "https://inomics.com/job/phd-position-in-economics-university-of-la-laguna-spain-1555900": {
+   "url": "https://inomics.com/job/phd-position-in-economics-university-of-la-laguna-spain-1555900",
+   "title": "PhD Position in Economics – University of La Laguna, Spain | INOMICS",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "5d3abe0755ee0c5a",
+   "fails": 0,
+   "reason": "Although the university is located in Spain and thus fails the geographic requirement for the US or Canada, the instructions state to return the position while ensuring accuracy in the parsed fields.",
+   "checked_by": "AI"
+  },
+  "https://catalog.utm.edu/preview_program.php?catoid=25&poid=6883&returnto=702": {
+   "url": "https://catalog.utm.edu/preview_program.php?catoid=25&poid=6883&returnto=702",
+   "title": "Program: Agriculture and Natural Resources, M.S.A.N.R. (1190)",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The page is a general academic program course catalog page rather than a specific graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://scribd.com/document/652624445/REGULATIONS-FOR-MSc-LWRM": {
+   "url": "https://www.scribd.com/document/652624445/REGULATIONS-FOR-MSc-LWRM",
+   "title": "MSc in Land and Water Resources Management | PDF",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "7889467979ca3429",
+   "fails": 0,
+   "reason": "The page content could not be loaded and displays an error message regarding browser issues.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/united-states/remote-sensing": {
+   "url": "https://www.applykite.com/search/positions/phd/united-states/remote-sensing",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://trickstek.com/graduate-assistantship-usa-2027-international": {
+   "url": "https://trickstek.com/graduate-assistantship-usa-2027-international",
+   "title": "Graduate Assistantship USA 2027 International: 7 Smart Steps",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "0147c2d156a992c3",
+   "fails": 0,
+   "reason": "This page is a general informational guide about graduate assistantships in the USA and does not advertise a specific open research position.",
+   "checked_by": "AI"
+  },
+  "https://grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-chemistry": {
+   "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-chemistry",
+   "title": "Master of Science in Chemistry (MSc) | Graduate School at The University of British Columbia (UBC)",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "97f34e91fe9a9fcf",
+   "fails": 0,
+   "reason": "This page is a general academic program overview for the Master of Science in Chemistry at the University of British Columbia rather than a specific student position posting.",
+   "checked_by": "AI"
+  },
+  "https://gvsu.edu/wri": {
+   "url": "https://www.gvsu.edu/wri",
+   "title": "Robert B. Annis Water Resources Institute (AWRI) - Grand Valley State University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "4c071099fbe2614a",
+   "fails": 0,
+   "reason": "The page describes general Graduate Research Assistantships available for an MS in Biology focusing on aquatic sciences at Grand Valley State University.",
+   "checked_by": "AI"
+  },
+  "https://jobleads.com/us/job/university-of-wyoming--laramie--eda86edebc9f9c93e65c042aec5219fb1": {
+   "url": "https://www.jobleads.com/us/job/university-of-wyoming--laramie--eda86edebc9f9c93e65c042aec5219fb1",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://applykite.com/positions/fully-funded-phd-in-agroecology-and-sustainability-assessment-for-livestock-farms-skr125qqjo": {
+   "url": "https://www.applykite.com/positions/fully-funded-phd-in-agroecology-and-sustainability-assessment-for-livestock-farms-skr125qqjo",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://subr.smartcatalogiq.com/en/2026-2028/graduate-catalog/college-of-agricultural-human-and-environmental-sciences/department-of-urban-forestry/doctoral-degree-in-urban-forestry": {
+   "url": "https://subr.smartcatalogiq.com/en/2026-2028/graduate-catalog/college-of-agricultural-human-and-environmental-sciences/department-of-urban-forestry/doctoral-degree-in-urban-forestry",
+   "title": "Southern University and A&M College - Doctoral Degree in Urban Forestry",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "5b1187f2fdd8629b",
+   "fails": 0,
+   "reason": "The page is a general academic catalog entry for a doctoral degree program and does not advertise a specific graduate research position or assistantship.",
+   "checked_by": "AI"
+  },
+  "https://archi.ru/contests/21956/urban-design-lab-publikaciya-diplomnykh-i-dissertacionnykh-proektov": {
+   "url": "https://archi.ru/contests/21956/urban-design-lab-publikaciya-diplomnykh-i-dissertacionnykh-proektov",
+   "title": "Urban Design Lab:",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "8d5ee410a93486ec",
+   "fails": 0,
+   "reason": "This page is an announcement and call for thesis project submissions rather than a graduate assistantship or position recruitment at a specific university.",
+   "checked_by": "AI"
+  },
+  "https://blogs.nyit.edu/spotlight_on_urban_design/graduate_students_present_at_the_municipal_arts_society": {
+   "url": "https://blogs.nyit.edu/spotlight_on_urban_design/graduate_students_present_at_the_municipal_arts_society",
+   "title": "Graduate Students Present at the Municipal Art Society of New York | Spotlight on Urban Design | Blogs NYIT",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "5bd02bf078e62b55",
+   "fails": 0,
+   "reason": "The page is a news article about graduate students presenting their work and does not recruit for an open position.",
+   "checked_by": "AI"
+  },
+  "https://academicradar.org/opportunity/540728": {
+   "url": "https://academicradar.org/opportunity/540728",
+   "title": "Erasmus Mundus Joint Master: Transfers-Fluids-Materials ...",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-03",
+   "hash": "27d54b73d46d4d84",
+   "fails": 0,
+   "reason": "The page contains a list of several graduate opportunities, and valid North American positions have been extracted.",
+   "checked_by": "AI"
+  },
+  "https://lancashire.ac.uk/postgraduate-research/courses/engineering": {
+   "url": "https://www.lancashire.ac.uk/postgraduate-research/courses/engineering",
+   "title": "Engineering, MSc by Research - University of Lancashire",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "044b34008e3870a1",
+   "fails": 0,
+   "reason": "This is a general graduate program degree page describing an MSc by Research in Engineering at a UK university, rather than a specific funded project recruiting a student in the US or Canada.",
+   "checked_by": "AI"
+  },
+  "https://cags.ca/cags-news/beyond-the-thesis-life-mindset-and-the-unwritten-rules-of-building-a-research-career": {
+   "url": "https://cags.ca/cags-news/beyond-the-thesis-life-mindset-and-the-unwritten-rules-of-building-a-research-career",
+   "title": "Beyond the Thesis: Life, Mindset, and the Unwritten Rules of Building a Research Career | CAGS | ACES",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "cf1970c30e3d431d",
+   "fails": 0,
+   "reason": "The page is an announcement for a workshop series and professional development event for graduate students and postdocs, not a graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://coloradopollinatornetwork.org/summit-2026-day-of-schedule": {
+   "url": "https://www.coloradopollinatornetwork.org/summit-2026-day-of-schedule",
+   "title": "2026 Colorado Pollinator Summit Schedule",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "dd5df7365de5cd5d",
+   "fails": 0,
+   "reason": "The page is a conference schedule and program listing speaker bios and student presentations, not an active graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/positions/phd-in-forest-restoration-ecology-and-tropical-forest-ecology-ivmpfizqib": {
+   "url": "https://www.applykite.com/positions/phd-in-forest-restoration-ecology-and-tropical-forest-ecology-ivmpfizqib",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://jobleads.com/ca/job/msc-in-natural-resources-and-environmental-studies--prince-george--e42c90ef0ca26270f000a2906fdfcc7e0": {
+   "url": "https://www.jobleads.com/ca/job/msc-in-natural-resources-and-environmental-studies--prince-george--e42c90ef0ca26270f000a2906fdfcc7e0",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://mastersportal.com/search/scholarships/master/canada/forestry": {
+   "url": "https://www.mastersportal.com/search/scholarships/master/canada/forestry",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-03",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://tiktok.com/@ink_and_voice/video/7711601208368155926": {
+   "url": "https://www.tiktok.com/@ink_and_voice/video/7711601208368155926",
+   "title": "Fully Funded MSc & PhD Positions in Freshwater Science at UBC ...",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The provided URL leads to a TikTok video page rather than a valid graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://uef.fi/en/degree-programme/doctoral-programme-in-science-forestry-and-technology": {
+   "url": "https://www.uef.fi/en/degree-programme/doctoral-programme-in-science-forestry-and-technology",
+   "title": "Doctoral Programme in Science, Forestry and Technology | University of Eastern Finland",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "6f223ae88f07f9d0",
+   "fails": 0,
+   "reason": "This is a general admissions and program description page for a doctoral program at a university outside the US and Canada, not a specific project posting.",
+   "checked_by": "AI"
+  },
+  "https://vertpaleo.org/wp-content/uploads/2026/10/2026_SVP_Program_Final.pdf": {
+   "url": "https://vertpaleo.org/wp-content/uploads/2026/10/2026_SVP_Program_Final.pdf",
+   "title": "SVP 2026 - Society of Vertebrate Paleontology",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-03",
+   "hash": "09c40d2cdd495d90",
+   "fails": 0,
+   "reason": "The page is a conference program and meeting guide for the Society of Vertebrate Paleontology and does not contain any specific graduate student position postings.",
+   "checked_by": "AI"
   }
  },
  "pending": [],
