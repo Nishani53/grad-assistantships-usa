@@ -19,8 +19,8 @@ jobs:
   post:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
@@ -40,4 +40,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/facebook.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "Facebook post" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Facebook post"
+            pushed=no
+            for i in 1 2 3; do
+              if git push; then pushed=yes; break; fi
+              git pull --rebase --autostash || git rebase --abort || true
+              sleep 10
+            done
+            [ "$pushed" = yes ]
+          fi

@@ -22,9 +22,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -65,7 +65,14 @@ jobs:
             echo "No changes today."
           else
             git commit -m "Daily update: $(python -c 'import json;print(json.load(open("data/listings.json"))["count"])') positions"
-            git push
+            # if someone uploaded files while the robot was running, merge them in first and try again
+            pushed=no
+            for i in 1 2 3; do
+              if git push; then pushed=yes; break; fi
+              git pull --rebase --autostash || git rebase --abort || true
+              sleep 10
+            done
+            [ "$pushed" = yes ]   # still not saved after 3 tries: show a red X so it gets noticed
           fi
 
       - name: Summary
@@ -77,3 +84,17 @@ jobs:
             cat data/report.json >> "$GITHUB_STEP_SUMMARY"
             echo '```' >> "$GITHUB_STEP_SUMMARY"
           fi
+
+  # GitHub switches off scheduled robots in repositories with no activity for 60 days.
+  # Re-enabling the workflow every day restarts that count, so the robot never stops by itself.
+  keepalive:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Keep the daily schedule switched on
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow enable update.yml
