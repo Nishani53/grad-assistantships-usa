@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-03 07:43 EST",
- "count": 146,
+ "last_updated": "2026-12-04 09:59 EST",
+ "count": 147,
  "possibly_related": 7,
- "new_this_week": 146,
+ "new_this_week": 147,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,43 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "865ec6317a83",
+   "title": "Ph.D. Research Assistantship: Agricultural and Food Markets, Policy, and Trade",
+   "university": "Michigan State University",
+   "department": "Department of Agricultural, Food, and Resource Economics (AFRE)",
+   "advisor": "Kajal Gulati and David Ortega",
+   "city": "East Lansing",
+   "state": "Michigan",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Agricultural & Resource Economics, Policy",
+   "topics": [
+    "Agricultural Economics",
+    "International Trade",
+    "Food Security",
+    "Econometrics"
+   ],
+   "funding_status": "Funded",
+   "funding": "Graduate stipend, tuition coverage, and health insurance are provided.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "2026-12-15",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the application links provided in the posting to apply to the Ph.D. program.",
+   "summary": "This Ph.D. research assistantship focuses on investigating global agricultural markets, international trade, and economic policies affecting food security. The student will apply advanced econometric and quantitative research methods to real-world economic challenges alongside faculty mentors.",
+   "url": "https://lnkd.in/p/gbBwSgJb",
+   "sources": [
+    "LinkedIn (added by hand)"
+   ],
+   "first_seen": "2026-12-04",
+   "last_checked": "2026-12-04",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
   {
    "id": "4a4ea7644965",
    "title": "PhD Student Opportunities in Plant-Nematode-Microbe Interactions",
