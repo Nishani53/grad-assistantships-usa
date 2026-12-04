@@ -31,6 +31,11 @@ AI_CHECKS_PER_RUN = 220
 AI_REQUESTS_PER_MINUTE = 12          # stay under the free per-minute limit
 AI_MIN_CONFIDENCE = 0.6              # AI must be at least this sure to publish
 
+# "Paste a posting" (positions you copy from LinkedIn and other places the robot cannot open).
+# Each pasted posting uses ONE Gemini request (text and pictures together) and no Tavily searches.
+PASTE_AI_PER_DAY = 10                # at most this many pasted postings use Gemini per day; more wait for tomorrow
+PASTE_MIN_CONFIDENCE = 0.4           # you vouch for pasted posts, so the AI may be a little less sure
+
 # How long things live
 RECHECK_PUBLISHED_AFTER_DAYS = 7      # re-open published pages weekly
 RECHECK_REJECTED_AFTER_DAYS = 45      # pages can change (e.g. a lab adds a position)

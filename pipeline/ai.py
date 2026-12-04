@@ -10,6 +10,7 @@ a model name. Without a key the pipeline falls back to rules.py.
 """
 from __future__ import annotations
 
+import base64
 import json
 import os
 import re
@@ -153,12 +154,23 @@ class Gemini:
             time.sleep(wait)
         self._last = time.monotonic()
 
-    def check_page(self, url: str, title: str, text: str, today: date) -> dict:
-        """Return {'page_type', 'positions', 'reason'} for one page."""
+    def check_page(self, url: str, title: str, text: str, today: date,
+                   images: list[tuple[str, bytes]] | None = None) -> dict:
+        """Return {'page_type', 'positions', 'reason'} for one page.
+
+        images: optional (mime_type, bytes) pictures sent in the SAME request (used for pasted
+        posts whose flyer or screenshot holds the details). Still one request, one quota unit.
+        """
         model = self.pick_model()
         prompt = PROMPT.format(today=today.isoformat(), keep_days=config.KEEP_AFTER_DEADLINE_DAYS, url=url, title=title[:300], text=text[:MAX_PAGE_CHARS])
+        parts = [{"text": prompt}]
+        for mime, data in (images or [])[:4]:
+            parts.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(data).decode("ascii")}})
+        if images:
+            parts.append({"text": "The pictures above belong to this posting (flyer or screenshot). "
+                                  "Read them as part of the page text."})
         body = {
-            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "contents": [{"role": "user", "parts": parts}],
             "generationConfig": {
                 "temperature": 0.1,
                 "responseMimeType": "application/json",

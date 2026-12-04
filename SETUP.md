@@ -47,7 +47,7 @@ This makes the "Submit a position" and "Report a problem" links work.
 
 ## 6. Create two labels (for submissions and reports)
 
-Repository → **Issues** → **Labels** → **New label**: create `submission` and `listing-problem`.
+Repository → **Issues** → **Labels** → **New label**: create `submission`, `listing-problem` and `paste`.
 
 ## 7. Run it for the first time
 
@@ -65,6 +65,31 @@ After this, it runs by itself every morning.
 
 **Add a posting by hand.** Paste its URL on a new line in `data/add_urls.txt` and commit. Or use the "Submit a position" link on the website.
 
+**Add a LinkedIn post (or any posting the robot cannot open).** Open
+`https://github.com/Nishani53/grad-assistantships-usa/issues/new?template=paste-posting.yml`
+(bookmark it, or add it to your phone's home screen; the GitHub app works too). Give any of:
+- the **text** of the post (tap "…see more" first),
+- a **screenshot** or the flyer picture (attach it in the second box),
+- the **link** to the post.
+
+Press **Create**. About two minutes later the robot replies on the issue with "✅ Added …" and a link to the new
+page, then closes the issue. If it replies "❌ Not added", it says why; add more text or a clearer screenshot with
+**Edit**, then **Reopen**, and it tries again.
+
+What it costs: **one Gemini request per posting, no Tavily searches**, at most 10 postings a day
+(`PASTE_AI_PER_DAY` in `pipeline/config.py`); more wait until the next morning. If Gemini's daily limit is already
+used up, the posting is still added with free text recognition and keyword rules (a simpler listing), and Gemini
+rewrites it properly on a later run. LinkedIn itself is never opened (it blocks robots), but `lnkd.in/...` links
+inside the post are followed to the university's own page. The daily robot never re-checks pasted listings; they
+leave the site after their deadline (or after 4 months if there is none), like every other listing.
+
+Only you (the repository owner) can use the form; anyone else gets a polite reply pointing to "Submit a position".
+To let a helper paste too: Settings → Secrets and variables → Actions → **Variables** → New variable
+`PASTE_USERS` = their GitHub username(s), separated by commas.
+
+To try it on your computer without publishing anything:
+`python -m pipeline.paste --text-file post.txt --image flyer.png --dry-run` (add `--no-ai` to see the free fallback).
+
 **Add a job board.** Copy an existing line in `BOARDS` inside `pipeline/config.py` and change the name and URL. Use:
 - `kind="page"` for a single page that lists positions (most lab or department pages)
 - `kind="links"` with a `link_pattern` for a board where each posting has its own page
@@ -77,6 +102,7 @@ After this, it runs by itself every morning.
 - `[SEARCH]` – web search results
 - `[AI] Daily quota reached` – normal on busy days; the rest wait until tomorrow
 - `[RESULT]` – the final count
+- `[PASTE]` – pasted postings (run **Paste a posting**, or the first steps of the daily run for any that waited)
 
 ## Troubleshooting
 

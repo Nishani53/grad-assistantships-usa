@@ -31,6 +31,8 @@ def plan_checks(candidates: list[dict], state: dict, published: dict[str, dict],
         if norm in seen:
             return
         info = pages.get(norm)
+        if info and info.get("status") == "pasted":
+            return  # added by hand from a post the robot cannot open (e.g. LinkedIn): never re-check it
         if info:
             status, age = info.get("status"), days_since(info.get("checked"), today)
             if status == "published" and age < config.RECHECK_PUBLISHED_AFTER_DAYS:

@@ -13,6 +13,8 @@ A free website that lists **MS, PhD and other graduate assistantships at US univ
               + about 30 Tavily web searches (rotating through ~40 topics)
               + positions visitors submit through GitHub Issues
               + links you add to data/add_urls.txt
+              + LinkedIn posts you paste with the "Paste a posting" form (pipeline/paste.py,
+                .github/workflows/paste.yml: one Gemini request each, no Tavily; see SETUP.md)
                        │
  2. FILTER    cheap keyword rules drop obvious non-graduate jobs (saves AI quota)
                        │
@@ -39,6 +41,7 @@ A free website that lists **MS, PhD and other graduate assistantships at US univ
 | `pipeline/rules.py` | Keyword pre-filter and the no-AI fallback |
 | `pipeline/store.py` | Builds listings, removes duplicates and expired positions, writes the data files |
 | `pipeline/run.py` | Runs everything in order |
+| `pipeline/paste.py` | "Paste a posting": turns a pasted LinkedIn post (text, screenshot or link) into a listing |
 | `pipeline/pages.py`, `pipeline/present.py` | Each position's own page and share picture; plain-language funding and eligibility wording |
 | `p/<id>/` | The position pages (written by the robot, do not edit by hand) |
 | `assets/fields.json`, `assets/map.json` | Colour and icon for each research field; the map (Natural Earth, public domain) |
@@ -46,6 +49,7 @@ A free website that lists **MS, PhD and other graduate assistantships at US univ
 | `data/state.json` | The robot's memory of pages it has already checked |
 | `data/report.json` | The last run's health report: which sources worked and the counts |
 | `data/add_urls.txt` | Paste any posting URL here to have it checked |
+| `data/pastes.json` | How many pasted postings used Gemini each day, and simpler listings waiting to be rewritten |
 | `tests/` | Offline tests, run automatically before every update |
 
 ## Run it on your own computer (optional)
