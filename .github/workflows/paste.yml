@@ -1,0 +1,85 @@
+name: Paste a posting
+
+# Runs when you open (or reopen / edit) a "Paste a posting" issue. Uses ONE Gemini request per posting,
+# no Tavily searches, at most PASTE_AI_PER_DAY a day (pipeline/config.py).
+on:
+  issues:
+    types: [opened, reopened, edited]
+  workflow_dispatch:   # "Run workflow" by hand: handles every open paste issue
+
+permissions:
+  contents: write   # to save the new listing
+  issues: write     # to reply on the issue and close it
+  actions: write    # to restart the daily update if a paste ever pushed it out of the queue
+
+concurrency:
+  group: daily-update        # never runs at the same time as the daily robot or the Facebook posts
+  cancel-in-progress: false
+
+jobs:
+  paste:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.state == 'open' &&
+       (contains(github.event.issue.labels.*.name, 'paste') || startsWith(github.event.issue.title, 'Paste')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get install -y -qq tesseract-ocr > /dev/null   # free text reader for screenshots (no API)
+
+      - name: Read the pasted posting(s) and add them
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PASTE_USERS: ${{ vars.PASTE_USERS }}   # optional: other GitHub usernames allowed to paste
+        run: python -m pipeline.paste --replies-file "$RUNNER_TEMP/replies.json"
+
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ p/ sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+          else
+            git commit -m "Pasted posting added by hand"
+            pushed=no
+            for i in 1 2 3; do
+              if git push; then pushed=yes; break; fi
+              git pull --rebase --autostash || git rebase --abort || true
+              sleep 10
+            done
+            [ "$pushed" = yes ]
+          fi
+
+      - name: Reply on the issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m pipeline.paste --send-replies "$RUNNER_TEMP/replies.json"
+
+      # GitHub keeps only one waiting run per queue. If a paste arrived while the queue was busy, it may have
+      # replaced today's waiting daily update; start that update again so no day is skipped.
+      - name: Make sure today's daily update ran
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          [ "$(date -u +%H%M)" -lt 1030 ] && exit 0   # the daily update starts at 10:17 UTC
+          ran=$(gh run list --workflow update.yml --created ">=$(date -u +%F)" --limit 20 \
+                --json conclusion --jq '[.[] | select(.conclusion != "cancelled")] | length')
+          if [ "$ran" = "0" ]; then
+            echo "Today's daily update was skipped - starting it now."
+            gh workflow run update.yml
+          fi

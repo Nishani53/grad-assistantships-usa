@@ -11,7 +11,7 @@ on:
 
 permissions:
   contents: write   # to save the updated data files
-  issues: read      # to read positions submitted by visitors
+  issues: write     # to read submitted positions and reply on pasted postings
 
 concurrency:
   group: daily-update
@@ -34,6 +34,15 @@ jobs:
 
       - name: Run tests
         run: python -m unittest discover -s tests -t .
+
+      - name: Add pasted postings that were waiting
+        continue-on-error: true   # never stops the daily update
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PASTE_USERS: ${{ vars.PASTE_USERS }}
+        run: python -m pipeline.paste --replies-file "$RUNNER_TEMP/replies.json"
 
       - name: Collect, check and publish positions
         env:
@@ -74,6 +83,13 @@ jobs:
             done
             [ "$pushed" = yes ]   # still not saved after 3 tries: show a red X so it gets noticed
           fi
+
+      - name: Reply on pasted postings
+        if: success()
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m pipeline.paste --send-replies "$RUNNER_TEMP/replies.json"
 
       - name: Summary
         if: always()
