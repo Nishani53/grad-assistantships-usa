@@ -1,4 +1,6 @@
 # Grad Assistantships USA
+Add new posting 
+https://github.com/Nishani53/grad-assistantships-usa/issues/new?template=paste-posting.yml
 
 A free website that lists **MS, PhD and other graduate assistantships at US universities** in forestry, agriculture, soils, plant science, wildlife, fisheries, ecology, water, food, climate, GIS and related fields. It updates itself every day.
 
