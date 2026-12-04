@@ -276,5 +276,43 @@
    "last_checked": "2026-11-30",
    "category": "main"
   }
+ },
+ "26bce03b89e7": {
+  "closed_on": "2026-12-04",
+  "listing": {
+   "id": "26bce03b89e7",
+   "title": "PhD in Electrochemical Energy Conversion and Storage Device Recycling",
+   "university": "University of Toronto",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [
+    "Energy Storage",
+    "Recycling",
+    "Critical Minerals",
+    "Sustainability"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the University of Toronto admissions portal and review project requirements.",
+   "summary": "This fully funded PhD opportunity focuses on sustainable electrochemical energy conversion and storage device recycling within the NFRF Recyclean Project. Research involves developing clean recycling methods and recovering critical minerals from fuel cells, electrolyzers, and batteries.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/environmental-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-02",
+   "last_checked": "2026-12-02",
+   "category": "main"
+  }
  }
 }

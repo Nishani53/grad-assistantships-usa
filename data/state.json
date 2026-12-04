@@ -3291,7 +3291,7 @@
   "https://scholarshiptab.com/scholarships/7-fully-funded-phd-student-positions-computational-experimental-plant-sciences-2027": {
    "url": "https://www.scholarshiptab.com/scholarships/7-fully-funded-phd-student-positions-computational-experimental-plant-sciences-2027",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -3894,11 +3894,15 @@
   },
   "https://applykite.com/search/positions/phd/united-states/biotechnology": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/biotechnology",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-11-28",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD opportunities in Biotechnology in United States | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "f5aea7d7d2c3a3be",
+   "fails": 0,
+   "reason": "Extracted several specific graduate research assistantships and PhD opportunities in the US related to agricultural biotechnology, plant science, and fisheries.",
+   "checked_by": "AI"
   },
   "https://psu.edu/news/research/story/doctoral-student-plant-pathology-receives-nsf-research-grant": {
    "url": "https://www.psu.edu/news/research/story/doctoral-student-plant-pathology-receives-nsf-research-grant",
@@ -5079,7 +5083,7 @@
   "https://applykite.com/scholarships/tatter-family-entomology-graduate-fellowship-in-entomology-at-michigan-state-university-iusgcqmkff": {
    "url": "https://www.applykite.com/scholarships/tatter-family-entomology-graduate-fellowship-in-entomology-at-michigan-state-university-iusgcqmkff",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5699,7 +5703,7 @@
   "https://applykite.com/search/positions/phd/united-states/nutrition": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/nutrition",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-11-28",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -5810,11 +5814,15 @@
   },
   "https://applykite.com/positions/fully-funded-phd-assistantship-in-plasma-technologies-for-environmental-and-agricultural-engineering-ry5zkqfkxa": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-assistantship-in-plasma-technologies-for-environmental-and-agricultural-engineering-ry5zkqfkxa",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-11-28",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "Fully Funded PhD Assistantship in Plasma | Arkansas | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "13cabae3520d1dca",
+   "fails": 0,
+   "reason": "The page describes a fully funded PhD position in environmental and agricultural engineering at the University of Arkansas.",
+   "checked_by": "AI"
   },
   "https://rcei.rutgers.edu/resources/job-funding-opportunities": {
    "url": "https://rcei.rutgers.edu/resources/job-funding-opportunities",
@@ -7102,11 +7110,15 @@
   },
   "https://applykite.com/search/positions/master/united-states/freshwater-ecology": {
    "url": "https://www.applykite.com/search/positions/master/united-states/freshwater-ecology",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-11-30",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "Master's opportunities in Freshwater Ecology in United States | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "18237e9c0bb05f00",
+   "fails": 0,
+   "reason": "The page lists multiple graduate student positions in the United States related to ecology, agronomy, and water resources.",
+   "checked_by": "AI"
   },
   "https://conservationjobboard.com/job-listing-graduate-research-assistantships-in-ai-and-remote-sensing--for-water-resources-milwaukee-wisconsin/8265797287": {
    "url": "https://www.conservationjobboard.com/job-listing-graduate-research-assistantships-in-ai-and-remote-sensing--for-water-resources-milwaukee-wisconsin/8265797287",
@@ -7542,11 +7554,15 @@
   },
   "https://lahorejobs24.com/georgia-masters-phd-assistantship-2026": {
    "url": "https://lahorejobs24.com/georgia-masters-phd-assistantship-2026",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-11-30",
-   "last_error": "HTTPSConnectionPool(host='lahorejobs24.com', port=443): Max retries exceeded with url: /georgia-masters-phd-assistantshi",
-   "source": "Web search"
+   "title": "University of Georgia Master's and PhD Assistantship 2026: Apply by 1 January 2027",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "e44e2663da26c781",
+   "fails": 0,
+   "reason": "The page describes a funded Master's or PhD graduate research assistantship at the University of Georgia focused on aquaculture and fisheries.",
+   "checked_by": "AI"
   },
   "https://careers.alaska.edu/jobs/post-doctoral-scholar-of-economics-anchorage-alaska-united-states": {
    "url": "https://careers.alaska.edu/jobs/post-doctoral-scholar-of-economics-anchorage-alaska-united-states",
@@ -7627,7 +7643,7 @@
   "https://applykite.com/positions/phd-or-msc-positions-in-indigenous-planetary-well-being-and-climate-action-w5hcy85xim": {
    "url": "https://www.applykite.com/positions/phd-or-msc-positions-in-indigenous-planetary-well-being-and-climate-action-w5hcy85xim",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-11-30",
    "last_error": "HTTP 403",
    "source": "Web search"
@@ -8238,11 +8254,15 @@
   },
   "https://applykite.com/positions/ms-or-phd-graduate-research-assistantship-in-mallard-movement-migration-and-vital-rates-j4n90ng07k": {
    "url": "https://www.applykite.com/positions/ms-or-phd-graduate-research-assistantship-in-mallard-movement-migration-and-vital-rates-j4n90ng07k",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-02",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "M.S. or Ph.D. Graduate Research Assistantship | Clemson | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "cd552631f7b8cbf6",
+   "fails": 0,
+   "reason": "The page describes a funded M.S. or Ph.D. graduate research assistantship in wildlife ecology at Clemson University with a specified deadline and project description.",
+   "checked_by": "AI"
   },
   "https://findajob.agu.org/jobs/global-environmental-change": {
    "url": "https://findajob.agu.org/jobs/global-environmental-change",
@@ -8398,11 +8418,15 @@
   },
   "https://owlindex.com/academic-research-opportunities/fully-funded-ph-d-research-assistantship-automated-phytoplankton/86524343-3578-4c17-ac9c-28de8ed221a2": {
    "url": "https://www.owlindex.com/academic-research-opportunities/fully-funded-ph-d-research-assistantship-automated-phytoplankton/86524343-3578-4c17-ac9c-28de8ed221a2",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-02",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "Fully funded Ph.D. research assistantship in Automated Phytoplankton Monitoring and AI-Based Image Classification in Aquaculture Ponds | Owlindex",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "b9b8aa87d606f67f",
+   "fails": 0,
+   "reason": "The page describes a fully funded PhD graduate research assistantship at Mississippi State University in the United States related to aquaculture and water quality monitoring.",
+   "checked_by": "AI"
   },
   "https://applykite.com/search/positions/master/canada/environmental-science": {
    "url": "https://www.applykite.com/search/positions/master/canada/environmental-science",
@@ -9086,11 +9110,15 @@
   },
   "https://applykite.com/search/positions/phd/canada/agriculture": {
    "url": "https://www.applykite.com/search/positions/phd/canada/agriculture",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-03",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD opportunities in Agriculture in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "7af9edc8f1fff6ec",
+   "fails": 0,
+   "reason": "Extracted several legitimate graduate positions in agriculture, ecology, and environmental sciences from universities in Canada.",
+   "checked_by": "AI"
   },
   "https://applykite.com/search/positions/phd/canada/ecology": {
    "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
@@ -9186,11 +9214,15 @@
   },
   "https://applykite.com/search/positions/phd/united-states/finance": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/finance",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-03",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD opportunities in Finance in United States | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "869482bb0b3115fd",
+   "fails": 0,
+   "reason": "The page lists multiple graduate assistantships and fellowships in the United States related to agriculture, natural resources, and environmental economics.",
+   "checked_by": "AI"
   },
   "https://lsuagcenter.com/articles/page1686679660123": {
    "url": "https://www.lsuagcenter.com/articles/page1686679660123",
@@ -9275,7 +9307,7 @@
   "https://phdfinder.com/2026/11/21/canada-phd-msc-position-in-theoretical-computer-science-at-york-university": {
    "url": "https://phdfinder.com/2026/11/21/canada-phd-msc-position-in-theoretical-computer-science-at-york-university",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-12-03",
    "last_error": "HTTP 410",
    "source": "Web search"
@@ -9534,11 +9566,15 @@
   },
   "https://jobleads.com/ca/job/msc-in-natural-resources-and-environmental-studies--prince-george--e42c90ef0ca26270f000a2906fdfcc7e0": {
    "url": "https://www.jobleads.com/ca/job/msc-in-natural-resources-and-environmental-studies--prince-george--e42c90ef0ca26270f000a2906fdfcc7e0",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-03",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "MSc in Natural Resources and Environmental Studies | Prince George | JobLeads.com",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "79d712af8454c05f",
+   "fails": 0,
+   "reason": "The page is a job board listing for a researcher position rather than an open graduate student recruitment opportunity.",
+   "checked_by": "AI"
   },
   "https://mastersportal.com/search/scholarships/master/canada/forestry": {
    "url": "https://www.mastersportal.com/search/scholarships/master/canada/forestry",
@@ -9590,6 +9626,542 @@
    "source": "LinkedIn (added by hand)",
    "status": "pasted",
    "checked": "2026-12-04",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120586": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120586",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-",
+   "source": "Texas A&M Natural Resources Job Board"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=115598": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=115598",
+   "title": "Lead Environmental Planner/Assistant Project Manager",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "9af7165f5174936e",
+   "fails": 0,
+   "reason": "The page is a professional job posting for a Lead Environmental Planner and Assistant Project Manager at a private company, not a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=104603": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=104603",
+   "title": "Small Mammal Species Diversity Monitoring — South Africa",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "330039d51beb8871",
+   "fails": 0,
+   "reason": "The posting is located in South Africa, which is outside the United States and Canada, and is structured as an undergraduate/general internship rather than a US/Canadian graduate degree position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=101307": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=101307",
+   "title": "Year-Round Crew Leader",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "d6aecceed90fc9ce",
+   "fails": 0,
+   "reason": "This page is for a Year-Round Crew Leader staff or seasonal job with the Vermont Youth Conservation Corps, not a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=100858": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=100858",
+   "title": "Forestry Aide (Snowy Plover and Least Tern Monitor)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "e5dfc3e6fb6dc9e4",
+   "fails": 0,
+   "reason": "The page describes a seasonal technician or aide job rather than a graduate student research position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=99813": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=99813",
+   "title": "UCI Masters in Conservation and Restoration Science Program",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "eb3c37b5a0f0c806",
+   "fails": 0,
+   "reason": "The page describes a general graduate program (Masters in Conservation and Restoration Science) rather than a specific funded research position or assistantship tied to a project.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120633": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120633",
+   "title": "USDA-ARS Dairy-Based Edible Packaging, Films, and 3D Prints",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "a508e0043425638f",
+   "fails": 0,
+   "reason": "The page describes a funded USDA-ARS graduate research opportunity for Master's or Doctoral students in the United States.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120634": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120634",
+   "title": "Funded M.S. Position in Turtle Ecology and Conservation at Michigan State University",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "5d7c0ae0cd9311d8",
+   "fails": 0,
+   "reason": "The page describes a funded M.S. position at Michigan State University in turtle ecology and conservation.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120558": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120558",
+   "title": "Rookery Bay Sea Turtle Program Internship",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "ce03f37a6f8c0c8d",
+   "fails": 0,
+   "reason": "The page describes an undergraduate or recent graduate internship rather than a graduate student degree-seeking position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120568": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120568",
+   "title": "Sportfish Technician - Utah Division of Wildlife Resources",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "b0957fce582cc8ba",
+   "fails": 0,
+   "reason": "The page describes a seasonal technician job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120626": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120626",
+   "title": "State Forest Technician",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "7ce6e8de84499222",
+   "fails": 0,
+   "reason": "The webpage advertises a full-time staff technician job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120628": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120628",
+   "title": "Seasonal Marine Science Educator",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "73a24fd3ac55bba2",
+   "fails": 0,
+   "reason": "This is a seasonal educator job rather than a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120631": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120631",
+   "title": "USDA-ARS SCINet Fellowship in Predicting Crop Yield Using UAV Data, Physiological Modeling, and Artificial Intelligence",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "68e046820b6d03dd",
+   "fails": 0,
+   "reason": "The page describes a fully funded USDA-ARS graduate fellowship opportunity located in Missouri with a specific application deadline and research project.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120632": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120632",
+   "title": "USDA-FS Forestry Research Fellow",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "9eb97ba9d8d49503",
+   "fails": 0,
+   "reason": "The posting is for a fellowship targeting individuals who have received or are pursuing a bachelor's or master's degree, rather than recruiting a specific student for a graduate degree program.",
+   "checked_by": "AI"
+  },
+  "https://jobs.rwfm.tamu.edu/view-job?id=120603": {
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120603",
+   "title": "Great Lakes Fishery Commission- FishPass Fishery Technician (Equivalent GS3 to GS-7)",
+   "source": "Texas A&M Natural Resources Job Board",
+   "kind": "posting",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "8c604502929e31a1",
+   "fails": 0,
+   "reason": "The page describes a seasonal technician position requiring only a high school diploma, not a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://jobleads.com/us/job/phd-graduate-research-assistant--alpine--e2d375b81aa6f124aa24fe9c213b9391a": {
+   "url": "https://www.jobleads.com/us/job/phd-graduate-research-assistant--alpine--e2d375b81aa6f124aa24fe9c213b9391a",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://conservation-careers.com/job/graduate-research-assistantship-m-s-remote-sensing-and-wildlife-habitat-assessment": {
+   "url": "https://www.conservation-careers.com/job/graduate-research-assistantship-m-s-remote-sensing-and-wildlife-habitat-assessment",
+   "title": "Graduate Research Assistantship (M.S.) – Remote Sensing and ...",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "1a714b89b818cb85",
+   "fails": 0,
+   "reason": "The page describes a funded M.S. graduate research assistantship in remote sensing and wildlife habitat assessment at the University of Illinois Urbana-Champaign.",
+   "checked_by": "AI"
+  },
+  "https://owlindex.com/academic-research-opportunities/graduate-research-assistant-phd-ms-cinnamon-teal-movement/9ff01f11-0c66-4237-ab86-4210663a8a78": {
+   "url": "https://www.owlindex.com/academic-research-opportunities/graduate-research-assistant-phd-ms-cinnamon-teal-movement/9ff01f11-0c66-4237-ab86-4210663a8a78",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://streamlyne.com/grants/native-american-research-assistantship-program-the-wildlife-society": {
+   "url": "https://streamlyne.com/grants/native-american-research-assistantship-program-the-wildlife-society",
+   "title": "Native American Research Assistantship Program - Streamlyne",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "a015c9691d4914d2",
+   "fails": 0,
+   "reason": "The page describes a short summer internship program for undergraduate and graduate students rather than a specific graduate position or assistantship enrollment.",
+   "checked_by": "AI"
+  },
+  "https://umaine.edu/wle/positions-available": {
+   "url": "https://umaine.edu/wle/positions-available",
+   "title": "Positions Available - Department of Wildlife, Fisheries, and ...",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "cff25c248a7c122c",
+   "fails": 0,
+   "reason": "The page states that there are currently no available MS, PhD, or postdoc positions.",
+   "checked_by": "AI"
+  },
+  "https://conservation-careers.com/job/phd-assistantship-at-virginia-tech-in-fish-population-dynamics-and-conservation": {
+   "url": "https://www.conservation-careers.com/job/phd-assistantship-at-virginia-tech-in-fish-population-dynamics-and-conservation",
+   "title": "Phd Assistantship At Virginia Tech In Fish Population Dynamics And Conservation — Archived Job | Conservation Careers",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "9627865d54e9bf1f",
+   "fails": 0,
+   "reason": "The position is explicitly stated as an archived job and no longer accepting applications.",
+   "checked_by": "AI"
+  },
+  "https://sicb.org/jobs-and-fellowships/ms-phd-integrative-biology": {
+   "url": "https://sicb.org/jobs-and-fellowships/ms-phd-integrative-biology",
+   "title": "MS/PhD Integrative Biology - SICB",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "4dcc69b0951ee4d8",
+   "fails": 0,
+   "reason": "The page describes a single funded MS/PhD graduate position in biology at a US university, though the posted deadline is older than 120 days.",
+   "checked_by": "AI"
+  },
+  "https://phdscanner.com/opportunities/phd-vacancies-university-of-gttingen-germany-phd-researcher-in-agricultural-economics-all-genders-welcome-59c506b8-cdb8-4f58-9d81-d1fd18f0f349": {
+   "url": "https://www.phdscanner.com/opportunities/phd-vacancies-university-of-gttingen-germany-phd-researcher-in-agricultural-economics-all-genders-welcome-59c506b8-cdb8-4f58-9d81-d1fd18f0f349",
+   "title": "PhD Researcher in Agricultural Economics (all genders welcome)",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The page text is empty and unreadable.",
+   "checked_by": "AI"
+  },
+  "https://lammc.lt/en/phd-studies/admission-to-phd-programmes/1943": {
+   "url": "https://www.lammc.lt/en/phd-studies/admission-to-phd-programmes/1943",
+   "title": "Admission to PhD programmes - LAMMC",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "61acb925e7cb3688",
+   "fails": 0,
+   "reason": "The page is an institutional admission page for PhD programmes at the Lithuanian Research Centre for Agriculture and Forestry in Lithuania, which is outside the US and Canada.",
+   "checked_by": "AI"
+  },
+  "https://sschandbook.wordpress.ncsu.edu/new-student-information": {
+   "url": "https://sschandbook.wordpress.ncsu.edu/new-student-information",
+   "title": "New Student Information – Soil Science Graduate Handbook 2026-2027",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "c60cdc520588f63b",
+   "fails": 0,
+   "reason": "The page is a general handbook and onboarding guide for incoming soil science graduate students, not an advertisement for a specific open position.",
+   "checked_by": "AI"
+  },
+  "https://bulletins.psu.edu/university-course-descriptions/graduate/soils": {
+   "url": "https://bulletins.psu.edu/university-course-descriptions/graduate/soils",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "source": "Web search"
+  },
+  "https://labs.wsu.edu/ngmb/graduate-students-opportunities": {
+   "url": "https://labs.wsu.edu/ngmb/graduate-students-opportunities",
+   "title": "Graduate students opportunities | The Nutrition and Gut Microbiome Lab | Washington State University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "52e8c70ee0f9ef56",
+   "fails": 0,
+   "reason": "The page is a general lab opening page inviting prospective students to contact the PI or apply with their own research plans, rather than advertising a specific funded graduate position.",
+   "checked_by": "AI"
+  },
+  "https://socialaffectiveneuro.org/category/graduate-students-phds": {
+   "url": "https://socialaffectiveneuro.org/category/graduate-students-phds",
+   "title": "Graduate Students (PhDs) Archives - Social Affective Neuroscience Society",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "320b375d0f5d6d7d",
+   "fails": 0,
+   "reason": "The page describes a PhD position in decision neuroscience located in the Netherlands, which is outside the US and Canada.",
+   "checked_by": "AI"
+  },
+  "https://glassdoor.ca/Job/canada-new-graduate-in-biology-jobs-SRCH_IL.0,6_IN3_KO7,30.htm": {
+   "url": "https://www.glassdoor.ca/Job/canada-new-graduate-in-biology-jobs-SRCH_IL.0,6_IN3_KO7,30.htm",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://pbi.ucdavis.edu/tags/integrative-genetics-and-genomics-graduate-group": {
+   "url": "https://pbi.ucdavis.edu/tags/integrative-genetics-and-genomics-graduate-group",
+   "title": "Integrative Genetics and Genomics Graduate Group | Plant Biology Graduate Group",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "a8b1b21aefcc5647",
+   "fails": 0,
+   "reason": "The page is a directory listing faculty members and general graduate program information without describing any specific, active graduate student positions.",
+   "checked_by": "AI"
+  },
+  "https://genetics.iastate.edu/people/maria-salas-fernandez": {
+   "url": "https://www.genetics.iastate.edu/people/maria-salas-fernandez",
+   "title": "Maria Salas-Fernandez | Genetics and Genomics Graduate Program",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "c16ac4f99eef7cf0",
+   "fails": 0,
+   "reason": "The page is a faculty directory and profile page rather than a specific graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://genetics.iastate.edu/people/jessie-dupuis": {
+   "url": "https://www.genetics.iastate.edu/people/jessie-dupuis",
+   "title": "Jessie Dupuis | Genetics and Genomics Graduate Program",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "edea19cb42fd872d",
+   "fails": 0,
+   "reason": "The page is a faculty profile and lists a graduate student position contact, but does not provide details of an actual open graduate project or position.",
+   "checked_by": "AI"
+  },
+  "https://cefs.ncsu.edu/academics-and-education/past-graduate-fellows": {
+   "url": "https://cefs.ncsu.edu/academics-and-education/past-graduate-fellows",
+   "title": "Former CEFS Graduate Fellows – Center for Environmental Farming Systems",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "1ef2b4ce449523ca",
+   "fails": 0,
+   "reason": "The page describes former graduate fellows and current students already enrolled in their programs rather than active, open positions recruiting new students.",
+   "checked_by": "AI"
+  },
+  "https://ag.purdue.edu/news/department/arge/2026/12/graduate-spotlight-juan-diego-rojas-gutierrez.html": {
+   "url": "https://ag.purdue.edu/news/department/arge/2026/12/graduate-spotlight-juan-diego-rojas-gutierrez.html?feature=",
+   "title": "Juan Diego Rojas-Gutierrez - Graduate Ag Research Spotlight",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "76ec552ce6ebf7af",
+   "fails": 0,
+   "reason": "The page is a student profile news article and does not contain an active graduate position opening.",
+   "checked_by": "AI"
+  },
+  "https://gurufi.com/admissions/grad/p-139959-entomology-ms-phd": {
+   "url": "https://www.gurufi.com/admissions/grad/p-139959-entomology-ms-phd",
+   "title": "Entomology (MS, PhD), University of Georgia | Gurufi",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "77010f9c1e98d548",
+   "fails": 0,
+   "reason": "The page describes a general graduate program overview with a faculty directory and general admissions info rather than a specific student recruitment posting for an open project.",
+   "checked_by": "AI"
+  },
+  "https://jcast.fresnostate.edu/graduatelab/facilities/animal-science-lab.html": {
+   "url": "https://jcast.fresnostate.edu/graduatelab/facilities/animal-science-lab.html",
+   "title": "Animal Science Lab - Graduate Laboratory",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "9923052ab788e1b3",
+   "fails": 0,
+   "reason": "The page describes laboratory facilities and equipment for animal science research but does not advertise any specific graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://grantedai.com/grants/computational-science-graduate-fellowship-csgf-department-of-energy-doe-1a654979": {
+   "url": "https://grantedai.com/grants/computational-science-graduate-fellowship-csgf-department-of-energy-doe-1a654979",
+   "title": "Computational Science Graduate Fellowship (CSGF) (2027) | Granted AI",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "7bd665685584c9a9",
+   "fails": 0,
+   "reason": "The page describes a general fellowship program (DOE CSGF) rather than a specific project-based graduate position opening.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/canada/veterinary-science": {
+   "url": "https://www.applykite.com/search/positions/phd/canada/veterinary-science",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://mastersportal.com/search/scholarships/master/germany/animal-science": {
+   "url": "https://www.mastersportal.com/search/scholarships/master/germany/animal-science",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://mastersportal.com/search/scholarships/master/canada/food-science": {
+   "url": "https://www.mastersportal.com/search/scholarships/master/canada/food-science",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://my.prosple.com/food-science-technology-graduate-jobs-malaysia": {
+   "url": "https://my.prosple.com/food-science-technology-graduate-jobs-malaysia",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://studocu.com/en-us/document/california-state-university-stanislaus/introduction-to-computer-information-systems/agricultural-economics-masters-program-mock-examination/177892463": {
+   "url": "https://www.studocu.com/en-us/document/california-state-university-stanislaus/introduction-to-computer-information-systems/agricultural-economics-masters-program-mock-examination/177892463",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-04",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://conservation-careers.com/job/phd-ms-assistantship-in-spatial-hydrology-or-riverscape-health": {
+   "url": "https://www.conservation-careers.com/job/phd-ms-assistantship-in-spatial-hydrology-or-riverscape-health",
+   "title": "PhD / MS Assistantship in Spatial Hydrology or Riverscape Health — Archived Job | Conservation Careers",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "dc85f8effb8f910b",
+   "fails": 0,
+   "reason": "The page describes a funded graduate assistantship for a PhD or MS student at Texas State University within the US.",
+   "checked_by": "AI"
+  },
+  "https://k-state.edu/news/articles/2026/11/water-research-across-continents.html": {
+   "url": "https://www.k-state.edu/news/articles/2026/11/water-research-across-continents.html",
+   "title": "Every drop counts",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "dd585ecf78024028",
+   "fails": 0,
+   "reason": "This is a news article profiling a current graduate student and his research, not an active position posting.",
+   "checked_by": "AI"
+  },
+  "https://library.illinois.edu/bhrsc/home/human-resources/job-performance-fundamentals/graduate-assistantship-policy-number-of-assistantships-per-information-sciences-mslis-student": {
+   "url": "https://www.library.illinois.edu/bhrsc/home/human-resources/job-performance-fundamentals/graduate-assistantship-policy-number-of-assistantships-per-information-sciences-mslis-student",
+   "title": "Graduate Assistantship Policy – Number of Assistantships Per Information Sciences MSLIS Student | Business and Human Resources Service Center | University Library | Illinois",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "e846e92a209ce7d9",
+   "fails": 0,
+   "reason": "The page describes an administrative policy regarding graduate assistantships for Information Sciences students rather than recruiting for a specific research project or position.",
+   "checked_by": "AI"
+  },
+  "https://kaiyuguan.nres.illinois.edu/": {
+   "url": "https://kaiyuguan.nres.illinois.edu",
+   "title": "Kaiyu Guan | University of Illinois Urbana-Champaign",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-04",
+   "hash": "4a91e7a1721508eb",
+   "fails": 0,
+   "reason": "The page describes graduate student recruitment opportunities for PhD and Masters students within Dr. Kaiyu Guan's lab at the University of Illinois Urbana-Champaign.",
+   "checked_by": "AI"
+  },
+  "https://northdata.com/?id=6248837417": {
+   "url": "https://northdata.com?id=6248837417",
+   "title": "Newcastle University - UK funding (£180,282): MSc in Environmental Biogeochemistry",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "430c1c6ba5e17a54",
+   "fails": 0,
+   "reason": "The page is a UKRI funding grant record from 2006 for Newcastle University, not a current graduate student position in the US or Canada.",
+   "checked_by": "AI"
+  },
+  "https://bgc-jena.mpg.de/person/138284/2206": {
+   "url": "https://www.bgc-jena.mpg.de/person/138284/2206",
+   "title": "Arianna Lucarini, MSc | Max Planck Institute for Biogeochemistry",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-04",
+   "hash": "a0350619aaa61c79",
+   "fails": 0,
+   "reason": "The page is a personal profile and curriculum vitae of a PhD candidate at the Max Planck Institute in Germany, not a graduate position posting.",
    "checked_by": "AI"
   }
  },

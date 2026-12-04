@@ -54,9 +54,14 @@
   "https://jobs.rwfm.tamu.edu/view-job/?id=120511",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120514",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120543",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=120631",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=120633",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=120634",
   "https://jobs.rwfm.tamu.edu/view-job?id=119468",
   "https://jobs.rwfm.tamu.edu/view-job?id=119845",
   "https://jobs.rwfm.tamu.edu/view-job?id=119849",
+  "https://kaiyuguan.nres.illinois.edu",
+  "https://lnkd.in/p/gbBwSgJb",
   "https://miriamjohnston.com/opportunities",
   "https://nextgenscholarship.com/university-of-georgia-graduate-research-assistantship-2027-fully-funded-masters-and-phd-study-in-the-usa",
   "https://oceanpolicy.stanford.edu/team",
@@ -74,15 +79,20 @@
   "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
   "https://www.agronomy.k-state.edu/academics/graduate-programs/future-graduate-students/documents/GRA_1002_Kusmec_PhD_Su27.pdf",
   "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
+  "https://www.applykite.com/positions/fully-funded-phd-assistantship-in-plasma-technologies-for-environmental-and-agricultural-engineering-ry5zkqfkxa",
   "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
   "https://www.applykite.com/search/positions/master/all/ecology",
   "https://www.applykite.com/search/positions/master/canada/environmental-science",
   "https://www.applykite.com/search/positions/master/canada/remote-sensing",
+  "https://www.applykite.com/search/positions/master/united-states/freshwater-ecology",
+  "https://www.applykite.com/search/positions/phd/canada/agriculture",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
   "https://www.applykite.com/search/positions/phd/canada/environmental-science",
   "https://www.applykite.com/search/positions/phd/canada/freshwater-ecology",
   "https://www.applykite.com/search/positions/phd/canada/hydrology",
+  "https://www.applykite.com/search/positions/phd/united-states/biotechnology",
   "https://www.applykite.com/search/positions/phd/united-states/climate-science",
+  "https://www.applykite.com/search/positions/phd/united-states/finance",
   "https://www.applykite.com/search/positions/phd/united-states/mechatronics",
   "https://www.beforeborders.com/job/arctic-ballast-water-aquatic-invasive-species-research-canada-mortgage-and-489311",
   "https://www.clemson.edu/cafls/plant-environmental-sciences/students/assistantships.html",
@@ -107,11 +117,17 @@
   "https://www.joshswaterjobs.com/wp-content/uploads/2026/11/UBC_OldenLab_GradRecruitment2027.pdf",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01456.html",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
+  "https://www.owlindex.com/academic-research-opportunities/fully-funded-ph-d-research-assistantship-automated-phytoplankton/86524343-3578-4c17-ac9c-28de8ed221a2",
   "https://www.owlindex.com/service-explorer/phd-explorer/details/2ee54ba5-e8d4-490c-826d-baa99fd268c6?category-drop=6c5bd51e-7a18-4a97-a85e-bd9ecd4f846e",
   "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
   "https://www.us-ocb.org/student-opportunities"
  ],
  "history": [
+  {
+   "date": "2026-12-04",
+   "positions": 24,
+   "post_id": "749483168464013_1675688257684536"
+  },
   {
    "date": "2026-12-03",
    "positions": 4,
@@ -154,6 +170,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-04",
+   "url": "https://www.owlindex.com/academic-research-opportunities/fully-funded-ph-d-research-assistantship-automated-phytoplankton/86524343-3578-4c17-ac9c-28de8ed221a2",
+   "id": "fc8b51cadb43",
+   "university": "mississippi state university",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2026-12-05T14:15:00+00:00",
+   "post_id": "1675688291017866"
+  },
+  {
+   "date": "2026-12-04",
+   "url": "https://www.applykite.com/positions/fully-funded-phd-assistantship-in-plasma-technologies-for-environmental-and-agricultural-engineering-ry5zkqfkxa",
+   "id": "edd9c978d635",
+   "university": "university of arkansas",
+   "field": "Agricultural & Biological Engineering",
+   "scheduled_for": "2026-12-06T01:00:00+00:00",
+   "post_id": "1675688374351191"
+  },
   {
    "date": "2026-12-03",
    "url": "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
@@ -210,6 +244,16 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-04",
+   "kind": "new",
+   "post_id": "1487612226811492",
+   "positions": [
+    "fc8b51cadb43",
+    "edd9c978d635",
+    "865ec6317a83"
+   ]
+  },
   {
    "date": "2026-12-03",
    "kind": "new",
