@@ -1,0 +1,27 @@
+name: Paste a posting (site owner only)
+description: Paste a LinkedIn post (text, screenshot or link). The robot writes it up and publishes it within a few minutes.
+title: "Paste: "
+labels: ["paste"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **For the site owner.** Give any one of the three below; more is better.
+        Visitors: please use **Submit a position** instead (postings pasted here by anyone else are ignored).
+  - type: textarea
+    id: text
+    attributes:
+      label: Post text
+      description: Copy the whole post (tap "…see more" first so nothing is cut off) and paste it here.
+      placeholder: I'm looking for one M.S. and one Ph.D. student to join our ... program at ... University ...
+  - type: textarea
+    id: picture
+    attributes:
+      label: Screenshot or photo
+      description: Attach the flyer or a screenshot of the post (drag it in, paste it, or tap the paperclip / "Attach files").
+  - type: input
+    id: link
+    attributes:
+      label: Link to the post (optional)
+      description: The LinkedIn post link, or the university page if there is one.
+      placeholder: https://lnkd.in/... or https://www.linkedin.com/posts/...
