@@ -314,5 +314,42 @@
    "last_checked": "2026-12-02",
    "category": "main"
   }
+ },
+ "ddbc4cf7286e": {
+  "closed_on": "2026-12-04",
+  "listing": {
+   "id": "ddbc4cf7286e",
+   "title": "Master of Science opportunities in Biology",
+   "university": "Eastern Washington University",
+   "department": "Biology",
+   "advisor": "",
+   "city": "",
+   "state": "Washington",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Ecology & Conservation",
+   "topics": [
+    "applied ecology",
+    "environmental biology",
+    "disease ecology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the department website to check specific faculty openings and application instructions.",
+   "summary": "The university is offering thesis-based Master of Science opportunities in biology across various research areas such as applied ecology and environmental biology. Faculty research spans topics including prairie restoration, infectious disease, and climate change.",
+   "url": "https://www.applykite.com/search/positions/master/all/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "category": "main"
+  }
  }
 }

@@ -2,22 +2,22 @@
  "date": "2026-12-04",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 211,
- "minutes": 11.8,
+ "listings": 234,
+ "minutes": 6.8,
  "stats": {
-  "opened": 62,
+  "opened": 44,
   "unchanged": 0,
-  "ai_checks": 47,
+  "ai_checks": 35,
   "rule_checks": 0,
-  "published_pages": 14,
-  "rejected_pages": 33,
-  "fetch_errors": 14,
+  "published_pages": 9,
+  "rejected_pages": 26,
+  "fetch_errors": 9,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 121
+   "candidates": 123
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -97,7 +97,7 @@
   },
   "UConn EEB Job Opportunities List": {
    "ok": true,
-   "candidates": 7
+   "candidates": 8
   },
   "Canadian Society for Ecology and Evolution Job Board": {
    "ok": true,
@@ -126,14 +126,15 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 84,
+   "candidates": 79,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "deadline long past: MS/PhD Integrative Biology",
-  "low confidence (0.20): PhD Position in Decision Neuroscience",
-  "off-topic: PhD Opportunity in Computer Vision for Veterinary Medicine"
+  "low confidence (0.50): PhD Studentship in Rapid Adaptation in Insects",
+  "low confidence (0.00): PhD Opportunity in Deep-Sea Ecology and Bioluminescence",
+  "off-topic: PhD in Chemistry and Biochemistry",
+  "low confidence (0.50): PhD Opportunity: Physics-Informed AI & Satellite Remote Sens"
  ]
 }

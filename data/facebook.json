@@ -14,6 +14,8 @@
   "https://eeb.uconn.edu/2026/11/19/masters-opportunity-in-diatom-viral-interactions-at-nc-state-university/",
   "https://eeb.uconn.edu/2026/11/19/ph-d-research-opportunity-in-ries-lab-northeastern-impacts-of-alkalinity-enhancement-on-marine-calcifiers/",
   "https://eeb.uconn.edu/2026/11/19/two-phd-positions-antarctic-snow-biogeochemistry-cryosphere-remote-sensing-cu-boulder/",
+  "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/",
+  "https://eeb.uconn.edu/2026/12/04/ms-student-position-in-the-ecology-and-evolution-of-thermal-seasonal-physiology/",
   "https://ffgs.ifas.ufl.edu/jobs/Assistantship-Student",
   "https://findajob.agu.org/jobs/geochemistry/academia",
   "https://findajob.agu.org/jobs/global-environmental-change",
@@ -78,18 +80,23 @@
   "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology",
   "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
   "https://www.agronomy.k-state.edu/academics/graduate-programs/future-graduate-students/documents/GRA_1002_Kusmec_PhD_Su27.pdf",
+  "https://www.applykite.com/positions/fully-funded-ms-and-phd-positions-in-turfgrass-research-at-oklahoma-state-university-vnmsyit7zd",
   "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
   "https://www.applykite.com/positions/fully-funded-phd-assistantship-in-plasma-technologies-for-environmental-and-agricultural-engineering-ry5zkqfkxa",
   "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
+  "https://www.applykite.com/positions/phd-or-msc-positions-in-indigenous-planetary-well-being-and-climate-action-w5hcy85xim",
   "https://www.applykite.com/search/positions/master/all/ecology",
   "https://www.applykite.com/search/positions/master/canada/environmental-science",
   "https://www.applykite.com/search/positions/master/canada/remote-sensing",
+  "https://www.applykite.com/search/positions/master/united-states/ecology",
   "https://www.applykite.com/search/positions/master/united-states/freshwater-ecology",
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
   "https://www.applykite.com/search/positions/phd/canada/environmental-science",
   "https://www.applykite.com/search/positions/phd/canada/freshwater-ecology",
   "https://www.applykite.com/search/positions/phd/canada/hydrology",
+  "https://www.applykite.com/search/positions/phd/canada/veterinary-science",
+  "https://www.applykite.com/search/positions/phd/united-states/agriculture",
   "https://www.applykite.com/search/positions/phd/united-states/biotechnology",
   "https://www.applykite.com/search/positions/phd/united-states/climate-science",
   "https://www.applykite.com/search/positions/phd/united-states/finance",
@@ -112,17 +119,24 @@
   "https://www.gvsu.edu/wri",
   "https://www.inested.com/pub/scholarship",
   "https://www.jobleads.com/us/job/fully-funded-phd-mule-deer-migration-habitat-modeling--college-station--e0098138baaedd626d6c2844712d647aa",
+  "https://www.jobleads.com/us/job/phd-graduate-research-assistant--alpine--e2d375b81aa6f124aa24fe9c213b9391a",
   "https://www.jobleads.com/us/job/research-assistant-phd-student-in-forest-science-and-remote-sensing--minnesota--ea1d1cc5327b88fd97770c2206c789b21",
   "https://www.joshswaterjobs.com/jobs/387336",
   "https://www.joshswaterjobs.com/wp-content/uploads/2026/11/UBC_OldenLab_GradRecruitment2027.pdf",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01456.html",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
   "https://www.owlindex.com/academic-research-opportunities/fully-funded-ph-d-research-assistantship-automated-phytoplankton/86524343-3578-4c17-ac9c-28de8ed221a2",
+  "https://www.owlindex.com/academic-research-opportunities/graduate-research-assistant-phd-ms-cinnamon-teal-movement/9ff01f11-0c66-4237-ab86-4210663a8a78",
   "https://www.owlindex.com/service-explorer/phd-explorer/details/2ee54ba5-e8d4-490c-826d-baa99fd268c6?category-drop=6c5bd51e-7a18-4a97-a85e-bd9ecd4f846e",
   "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
   "https://www.us-ocb.org/student-opportunities"
  ],
  "history": [
+  {
+   "date": "2026-12-04",
+   "positions": 22,
+   "post_id": "749483168464013_1675894770997218"
+  },
   {
    "date": "2026-12-04",
    "positions": 24,
@@ -170,6 +184,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-04",
+   "url": "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/",
+   "id": "50c6f7804479",
+   "university": "north carolina state university",
+   "field": "Remote Sensing, GIS & Data Science",
+   "scheduled_for": "2026-12-06T14:15:00+00:00",
+   "post_id": "1675894804330548"
+  },
+  {
+   "date": "2026-12-04",
+   "url": "https://eeb.uconn.edu/2026/12/04/ms-student-position-in-the-ecology-and-evolution-of-thermal-seasonal-physiology/",
+   "id": "e56772a0c981",
+   "university": "university of colorado, denver",
+   "field": "Ecology & Conservation",
+   "scheduled_for": "2026-12-07T01:00:00+00:00",
+   "post_id": "1675894847663877"
+  },
   {
    "date": "2026-12-04",
    "url": "https://www.owlindex.com/academic-research-opportunities/fully-funded-ph-d-research-assistantship-automated-phytoplankton/86524343-3578-4c17-ac9c-28de8ed221a2",
