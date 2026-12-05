@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-04 14:14 EST",
- "count": 191,
- "possibly_related": 9,
- "new_this_week": 191,
+ "last_updated": "2026-12-05 13:53 EST",
+ "count": 214,
+ "possibly_related": 12,
+ "new_this_week": 214,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,1027 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "b777b18fc7af",
+   "title": "Ph.D. student in AI-enabled modeling of natural hazards and critical infrastructure resilience",
+   "university": "Colorado State University",
+   "department": "",
+   "advisor": "Debasish Jana",
+   "city": "",
+   "state": "Colorado",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "ecohydrology",
+    "natural hazards",
+    "artificial intelligence",
+    "infrastructure resilience"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The project examines how wildfires and cascading hazards affect critical infrastructure by combining ecohydrology, artificial intelligence, and infrastructure resilience. The student may contribute to research on ecohydrologic modeling and vegetation moisture sensing.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "374abfcc4055",
+   "title": "MSc thesis on structural controls on blind geothermal systems",
+   "university": "New Mexico Institute of Mining and Technology",
+   "department": "Earth and Environmental Science",
+   "advisor": "Veronica Prush",
+   "city": "Socorro",
+   "state": "New Mexico",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Other related field",
+   "topics": [
+    "geothermal systems",
+    "structural geology",
+    "geomorphology",
+    "geochronology"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This funded graduate research opportunity focuses on geology, geothermal systems, structural geology, and related disciplines in New Mexico. The research will examine fault-controlled geothermal systems in the Rio Grande rift through remote sensing and field methods.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "aff35c185b95",
+   "title": "PhD position in Earth and Environmental Sciences",
+   "university": "University of Illinois Chicago",
+   "department": "Earth and Environmental Sciences",
+   "advisor": "Kerry Lee Callaghan",
+   "city": "",
+   "state": "Illinois",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "hydrological change",
+    "water storage",
+    "landscape morphology",
+    "hydrological models"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The research group investigates long-term, large-scale hydrological change, water storage in the landscape, and landscape morphology. Possible research directions include evaluating large-scale hydrological models and examining relationships between water and the changing environment.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "d76602c34a09",
+   "title": "Ph.D. and M.S. positions in sustainable biorefining and food-processing resource valorization",
+   "university": "University of Massachusetts Amherst",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Massachusetts",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Agronomy & Crop Science",
+   "topics": [
+    "biorefining",
+    "food-processing valorization",
+    "agricultural resources",
+    "functional ingredients"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This USDA-funded project focuses on developing innovative biorefining technologies that transform underutilized agricultural and food-processing resources into value-added functional ingredients. Research themes include bubble-mediated separation, flotation, fractionation, and multiphase flow.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "e62a36783ed5",
+   "title": "PhD opportunities in microbial electrochemical technology",
+   "university": "Utah State University",
+   "department": "Department of Biological and Chemical Engineering",
+   "advisor": "Luguang Wang",
+   "city": "Logan",
+   "state": "Utah",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "microbial electrochemical technology",
+    "wastewater resource recovery",
+    "microbial electrolysis",
+    "hydrogen production"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The research combines microbial processes, electrochemical technology, and wastewater resource recovery. The projects focus on applications such as hydrogen production from organic wastewater using scalable microbial electrolysis cells.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "92bcd1318a56",
+   "title": "Graduate or PhD intern in Grid Technologies and Systems",
+   "university": "National Renewable Energy Laboratory",
+   "department": "Grid Technologies and Systems Group",
+   "advisor": "",
+   "city": "",
+   "state": "Colorado",
+   "country": "United States",
+   "category": "possible",
+   "degree": "Graduate (unspecified)",
+   "field": "Other related field",
+   "topics": [
+    "inverter-based resources",
+    "grid studies",
+    "solar and wind systems",
+    "power systems"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The project focuses on studying the dynamic behavior of inverter-based resources and developing transparent, reduced-order models for grid studies. The work examines devices such as solar and wind systems, batteries, and large power-electronic loads.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.85
+  },
+  {
+   "id": "570595e5903c",
+   "title": "Graduate or PhD intern in electrical engineering",
+   "university": "National Laboratory of the Rockies",
+   "department": "Grid Technologies and Systems Group",
+   "advisor": "",
+   "city": "Golden",
+   "state": "Colorado",
+   "country": "United States",
+   "category": "possible",
+   "degree": "Graduate (unspecified)",
+   "field": "Other related field",
+   "topics": [
+    "electrical engineering",
+    "inverter-based resources",
+    "renewable energy modeling",
+    "power systems"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The intern will work with the Grid Technologies and Systems Group to characterize and model the dynamic behavior of inverter-based resources. Work involves identifying parameters for physical models using measured external output data from solar, wind, and battery systems.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.85
+  },
+  {
+   "id": "0f6ddac87c65",
+   "title": "PhD student in forest soil biogeochemistry and forest ecology",
+   "university": "University of Maine",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Maine",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "forest soils",
+    "nitrogen cycling",
+    "shelterwood harvesting",
+    "forest ecology"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Summer 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This DOE-funded project will investigate how shelterwood harvesting changes nitrogen cycling, nutrient uptake, and decomposition in forest soils. The research sits at the intersection of forest soil biogeochemistry, forest ecology, and environmental science.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/energy-engineering",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "0471fb1a69a8",
+   "title": "Ph.D. Assistantships in Geospatial Analytics",
+   "university": "North Carolina State University",
+   "department": "Center for Geospatial Analytics",
+   "advisor": "",
+   "city": "",
+   "state": "North Carolina",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This position offers doctoral assistantships focused on advancing spatial data science and analytics to address real-world challenges. Students will join an interdisciplinary research community at the Center for Geospatial Analytics.",
+   "url": "https://findajob.agu.org/jobs/earth-and-space-science-informatics",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95,
+   "also_at": [
+    "https://findajob.agu.org/jobs/student-graduate/north-america"
+   ]
+  },
+  {
+   "id": "0f25ec0bd477",
+   "title": "PhD / MS Student Positions in Carbon & H2Optics Lab",
+   "university": "Cleveland State University",
+   "department": "Department of Biological, Geological, and Environmental Sciences",
+   "advisor": "",
+   "city": "",
+   "state": "Ohio",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "These graduate student openings focus on investigating land-sea connectivity and applying remote sensing technologies. Students will be integrated into the Carbon & H2Optics Lab to pursue water and environmental research.",
+   "url": "https://findajob.agu.org/jobs/earth-and-space-science-informatics",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95,
+   "also_at": [
+    "https://findajob.agu.org/jobs/student-graduate/north-america"
+   ]
+  },
+  {
+   "id": "761e57c350d6",
+   "title": "MSc Position in Movement and habitat use of Greenland Halibut",
+   "university": "Memorial University of Newfoundland",
+   "department": "Department of Geography",
+   "advisor": "Dr. Benjamin Misiuk",
+   "city": "St. John's",
+   "state": "Newfoundland and Labrador",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "fisheries",
+    "marine ecology",
+    "habitat use",
+    "geospatial science"
+   ],
+   "funding_status": "Funded",
+   "funding": "fully funded",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Forward a transcript to Dr. Benjamin Misiuk.",
+   "summary": "This two-year MSc position in the Earth & Geospatial Science Lab focuses on the movement and habitat use of Greenland Halibut in collaboration with Fisheries and Oceans Newfoundland and Labrador. The successful candidate will work within the Department of Geography and must forward a transcript to Dr. Benjamin Misiuk to apply.",
+   "url": "https://mun.ca/geography/news-articles/mun-geography-msc-position.php",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "928acb66a4cc",
+   "title": "PhD in Environmental Health and Data Science",
+   "university": "University of Texas Health Science Center at Houston",
+   "department": "School of Public Health",
+   "advisor": "",
+   "city": "",
+   "state": "Texas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "environmental health",
+    "satellite remote sensing",
+    "geospatial data science",
+    "epidemiology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Health-Atmosphere Nexus Group at the School of Public Health is recruiting PhD students to study how environmental exposures impact human health. The research combines exposure science, epidemiology, satellite remote sensing, geospatial data science, and artificial intelligence.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/remote-sensing",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "dc81d9f8f864",
+   "title": "PhD in Water and Energy Resilience",
+   "university": "Dartmouth College",
+   "department": "Thayer School of Engineering",
+   "advisor": "Fangni Lei",
+   "city": "",
+   "state": "New Hampshire",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "satellite remote sensing",
+    "process-based modeling",
+    "machine learning",
+    "hydrology"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Fangni Lei’s research group at the Thayer School of Engineering is recruiting fully funded PhD students to work on water and energy resilience challenges. The position utilizes satellite remote sensing, process-based modeling, geospatial analysis, and machine learning.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/remote-sensing",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "1ca68e092dac",
+   "title": "PhD in Aquaculture Monitoring and Environmental Data Science",
+   "university": "Mississippi State University",
+   "department": "Thad Cochran National Warmwater Aquaculture Center (NWAC)",
+   "advisor": "",
+   "city": "",
+   "state": "Mississippi",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "aquaculture",
+    "phytoplankton monitoring",
+    "machine learning",
+    "aquatic biology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Thad Cochran National Warmwater Aquaculture Center is offering a PhD student position focused on improving phytoplankton monitoring in aquaculture systems. The research uses an Imaging FlowCytobot alongside artificial intelligence and machine learning for automated observation.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/remote-sensing",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "27deb9f2bc81",
+   "title": "PhD Assistantship in Remote Sensing and Geospatial Analysis",
+   "university": "University of Arkansas at Monticello",
+   "department": "",
+   "advisor": "Hamdi A. Zurqani",
+   "city": "",
+   "state": "Arkansas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "remote sensing",
+    "GeoAI",
+    "wetlands",
+    "hydrology",
+    "LiDAR"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Arkansas at Monticello is recruiting a PhD student for a USGS Southeast Climate Adaptation Science Center project. The research involves remote sensing, GeoAI, Google Earth Engine, LiDAR, and hydrology to study how drought and flood extremes reshape wetlands, forests, and waterfowl.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/remote-sensing",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "efede1af2425",
+   "title": "PhD in Remote Sensing, Reservoirs, and AI-Assisted Hazard Monitoring",
+   "university": "University of Hawaii at Manoa",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Hawaii",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "remote sensing",
+    "reservoirs",
+    "AI-assisted hazard monitoring",
+    "environmental observation"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Hawaiʻi Mesonet at the University of Hawaiʻi at Mānoa is recruiting a PhD student to focus on remote sensing, reservoirs, and AI-assisted hazard monitoring. The research supports environmental observation and hazard assessment in the region.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/remote-sensing",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "be1452678045",
+   "title": "PhD in Environmental Sciences",
+   "university": "University of Massachusetts Boston",
+   "department": "School for the Environment",
+   "advisor": "Shijuan Chen",
+   "city": "",
+   "state": "Massachusetts",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Ecology & Conservation",
+   "topics": [
+    "multi-hazard risks",
+    "land use and land cover change",
+    "agriculture",
+    "machine learning"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The School for the Environment offers a fully funded PhD opportunity associated with the GEOSIA Lab focusing on multi-hazard risks and resilience. The work examines wildfires, extreme heat, flooding, land use change, and agriculture using machine learning and AI.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/remote-sensing",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "076304114e93",
+   "title": "Graduate Student in Fish Movement and Spatial Dynamics (PhD or MSc)",
+   "university": "Concordia University",
+   "department": "Department of Biology",
+   "advisor": "Dr. Pedersen",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "fish movement",
+    "spatial ecology",
+    "population dynamics",
+    "statistical modeling"
+   ],
+   "funding_status": "Partially funded",
+   "funding": "Department fellowships available for strong applicants, along with external funding opportunities through NSERC and FRQNT.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "2027-2028 academic year",
+   "international": "Open to international applicants",
+   "how_to_apply": "Contact Dr. Pedersen directly with a brief statement of research interests, a CV, and unofficial transcripts.",
+   "summary": "The Pedersen Movement and Spatial Dynamics Lab is recruiting graduate students to study fish movement tracking in Lac Saint Pierre and James Bay. Students may also focus on developing statistical tools for movement or addressing theoretical questions linking movement to population dynamics.",
+   "url": "https://www.pedersenfisherieslab.com/join",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "afd0ddf60ffc",
+   "title": "Mark B. Bain Doctoral Fellowship",
+   "university": "Hudson River National Estuarine Research Reserve",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "New York",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "$19,000/year",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This one-year fellowship supports a doctoral student conducting research on the Hudson River and Watershed focusing on physical, chemical, and biological aspects, or addressing social, economic, and public policy issues. The position provides financial support plus a research budget to advance environmental understanding.",
+   "url": "https://hrnerr.org/research-monitoring/student-research-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "6b2eed94a0ac",
+   "title": "Funded PhD Opportunity in Hydrologic and Water-Quality Modeling",
+   "university": "University of Maryland",
+   "department": "Appalachian Lab",
+   "advisor": "",
+   "city": "",
+   "state": "Maryland",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "Hydrologic Modeling",
+    "Water Quality",
+    "Watershed Management"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Maryland Center for Environmental Science offers a funded PhD opportunity in hydrologic and water-quality modeling. The research will focus on floods, droughts, best management practices, and watershed management for Fall 2027.",
+   "url": "https://findajob.agu.org/jobs/student-graduate/north-america",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "8c302055af55",
+   "title": "Doctoral (Ph.D.) Student in Watershed Sediment Dynamics",
+   "university": "University of Idaho",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Idaho",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "Wildfire Effects",
+    "Sediment Delivery",
+    "Watersheds"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Idaho is looking for a motivated PhD student to investigate how wildfire alters sediment delivery. The research tracks sediment movement from source watersheds to drinking-water reservoirs.",
+   "url": "https://findajob.agu.org/jobs/student-graduate/north-america",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "04d0008b7de3",
+   "title": "Graduate Assistant in Wildfire Workforce Assessment",
+   "university": "University of Hawaiʻi at Mānoa",
+   "department": "Department of Natural Resources and Environmental Management",
+   "advisor": "Dr. EJ Davis",
+   "city": "Honolulu",
+   "state": "Hawaii",
+   "country": "United States",
+   "category": "main",
+   "degree": "Graduate (unspecified)",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "wildfire",
+    "workforce assessment",
+    "natural resource management",
+    "social science"
+   ],
+   "funding_status": "Funded",
+   "funding": "$2,732 monthly or higher depending on qualification",
+   "stipend": "$2,732 monthly",
+   "tuition": "Not stated",
+   "deadline": "2027-11-09",
+   "deadline_note": "Application review will begin on Nov. 9th",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Please submit a statement of research interest, curriculum vitae, and three professional references as a single PDF document to Dr. EJ Davis via email.",
+   "summary": "The graduate assistant will analyze Hawai'i's wildfire mitigation workforce by reviewing literature, cleaning secondary data, and co-authoring a white paper. Responsibilities also include presenting research at a conference and publishing findings in a peer-reviewed journal.",
+   "url": "https://www.frames.gov/announcement/634101",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "9b5e12b6f027",
+   "title": "Graduate Assistantship - M.S. Aquaculture",
+   "university": "Kentucky State University",
+   "department": "School of Aquaculture and Aquatic Science",
+   "advisor": "Dr. Patrick Erbland",
+   "city": "Frankfort",
+   "state": "Kentucky",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "aquaculture",
+    "sensors",
+    "fish behavior",
+    "feeding systems"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "$30,000 per year",
+   "tuition": "Not stated",
+   "deadline": "2027-09-01",
+   "deadline_note": "",
+   "start_term": "Summer/Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send a single email containing a cover letter, resume, unofficial transcripts, and three professional references to Dr. Patrick Erbland.",
+   "summary": "The student will pursue an M.S. degree in Aquaculture under the supervision of Dr. Patrick Erbland, conducting research that uses low-cost sensors to quantify fish behavior and improve automated feeding systems. The position requires a bachelor's degree in engineering, biology, or a related field and offers a starting stipend of $30,000 per year.",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120664",
+   "sources": [
+    "Texas A&M Natural Resources Job Board"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "b0984bb19a83",
+   "title": "Shooting Sports Education Center Graduate Assistant",
+   "university": "Georgia Southern University",
+   "department": "Campus Recreation and Intramurals",
+   "advisor": "",
+   "city": "Statesboro",
+   "state": "Georgia",
+   "country": "United States",
+   "category": "possible",
+   "degree": "Graduate (unspecified)",
+   "field": "Other related field",
+   "topics": [
+    "Recreation Administration",
+    "Shooting Sports",
+    "Facility Management"
+   ],
+   "funding_status": "Funded",
+   "funding": "Stipend of $11,000 for a 10-month appointment with a full tuition waiver.",
+   "stipend": "$11,000 for a 10-month appointment",
+   "tuition": "Covered",
+   "deadline": "2027-03-01",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the provided job link after admission into a GSU graduate program.",
+   "summary": "The Graduate Assistant will assist in the administration and programming of the indoor shooting and archery range at Georgia Southern University. Duties involve facility management, staff supervision, program facilitation, and data collection.",
+   "url": "https://warnell.uga.edu/job/georgia-southern-university-shooting-sports-education-center-graduate-assistant/",
+   "sources": [
+    "UGA Warnell Job Board"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "897d981e6af0",
+   "title": "Field Research Lead (M.S. or Ph.D.)",
+   "university": "University of Florida",
+   "department": "Department of Wildlife Ecology and Conservation",
+   "advisor": "Dr. Robert McCleery and Dr. Chris Dutton",
+   "city": "Titusville",
+   "state": "Florida",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "wildlife ecology",
+    "small-mammal trapping",
+    "telemetry",
+    "conservation biology"
+   ],
+   "funding_status": "Funded",
+   "funding": "$65,000 annually plus benefits",
+   "stipend": "$65,000 annually",
+   "tuition": "Not stated",
+   "deadline": "2027-01-30",
+   "deadline_note": "Rolling review of applications until position is filled",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Email a single message containing a CV, a brief letter, and contact information for three professional references to Dr. Robert McCleery.",
+   "summary": "This University of Florida project investigates how rocket launches impact the behavior, survival, and population dynamics of the threatened southeastern beach mouse at Cape Canaveral. The Field Research Lead will manage day-to-day field operations, coordinate small-mammal trapping and telemetry, and oversee field technicians.",
+   "url": "https://warnell.uga.edu/job/field-research-lead-m-s-or-ph-d/",
+   "sources": [
+    "UGA Warnell Job Board"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "89ffe84a3e30",
+   "title": "PhD Studentship: How do Invasive Non-native Species Transform Ecological Connectivity Across Landscapes and Ecosystems, and What are the Consequences for Biodiversity, Ecosystems, and Ecosystem Services?",
+   "university": "University of Exeter",
+   "department": "Ecology and Conservation",
+   "advisor": "",
+   "city": "Exeter",
+   "state": "",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Ecology & Conservation",
+   "topics": [
+    "Invasive species",
+    "Landscape connectivity",
+    "Spatial modeling",
+    "Biodiversity",
+    "Ecosystem services"
+   ],
+   "funding_status": "Funded",
+   "funding": "Home tuition fees plus an annual tax-free stipend.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "2027-01-07",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Open to international applicants",
+   "how_to_apply": "Follow the application instructions on the University of Exeter website using reference 6083.",
+   "summary": "This PhD project investigates how invasive non-native species and land-use change interact to alter landscape connectivity, ecosystem functions, and biodiversity on the Isles of Scilly. The doctoral researcher will combine spatial modeling and field approaches while engaging with local stakeholders and communities.",
+   "url": "https://www.jobs.ac.uk/job/DTQ162/phd-studentship-how-do-invasive-non-native-species-transform-ecological-connectivity-across-landscapes-and-ecosystems-and-what-are-the-consequences-for-biodiversity-ecosystems-and-ecosystem-services",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.8
+  },
+  {
+   "id": "5ecc05a866f8",
+   "title": "Grad Teaching Fellowship",
+   "university": "University of Idaho",
+   "department": "Department of Natural Resources and Society (NRS)",
+   "advisor": "Dr. Jaap Vos",
+   "city": "Moscow",
+   "state": "Idaho",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "pedagogy",
+    "teaching fellowship",
+    "natural resources",
+    "environmental science"
+   ],
+   "funding_status": "Funded",
+   "funding": "Teaching assistantships and stipend each fall and spring semester, plus summer TA or optional research focus.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2026-12-15",
+   "deadline_note": "Application Deadline All application materials must be received by December 15, 2026.",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Submit a statement of intent to nrs@uidaho.edu and the intended major professor, along with University of Idaho College of Graduate Studies application materials.",
+   "summary": "The University of Idaho is seeking two PhD students for a three-year Graduate Teaching Fellowship Program in Natural Resources and Environmental Science. Fellows will receive pedagogical training, teaching assistantships, and support to develop as higher education educators.",
+   "url": "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/grad-teaching-fellowship.html",
+   "sources": [
+    "Purdue FNR Job Board"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "1fa161c16b64",
+   "title": "NOAA Margaret A. Davidson Graduate Fellowship",
+   "university": "Hudson River National Estuarine Research Reserve",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "New York",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Ecology & Conservation",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "$60,000/year",
+   "tuition": "Not stated",
+   "deadline": "2026-12-07",
+   "deadline_note": "December 7, 2026",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This two-year graduate research fellowship brings a student to the Hudson River Reserve to conduct collaborative research addressing key reserve management questions. The work helps scientists and communities understand coastal challenges and impacts to inform future policy and management strategies.",
+   "url": "https://hrnerr.org/research-monitoring/student-research-opportunities",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
   {
    "id": "fc8b51cadb43",
    "title": "Fully funded Ph.D. research assistantship in Automated Phytoplankton Monitoring and AI-Based Image Classification in Aquaculture Ponds",
@@ -158,18 +1179,23 @@
    "confidence": 0.95
   },
   {
-   "id": "7cd0a28f0561",
-   "title": "PhD positions in Agroecosystem Modeling",
+   "id": "cd925405f4a4",
+   "title": "PhD Students in Agroecosystem Modeling",
    "university": "Virginia Tech",
-   "department": "",
-   "advisor": "",
+   "department": "School of Plant and Environmental Sciences",
+   "advisor": "Yongfa You",
    "city": "",
    "state": "Virginia",
    "country": "United States",
    "category": "main",
    "degree": "PhD",
    "field": "Agronomy & Crop Science",
-   "topics": [],
+   "topics": [
+    "agroecosystem modeling",
+    "agricultural diversification",
+    "soil health",
+    "greenhouse gas emissions"
+   ],
    "funding_status": "Funded",
    "funding": "",
    "stipend": "",
@@ -179,15 +1205,18 @@
    "start_term": "Fall 2027",
    "international": "Not stated",
    "how_to_apply": "",
-   "summary": "Two fully funded PhD positions are available in the Agroecosystem Modeling Lab focusing on agricultural diversification and grazing and pasture management. Research topics include crop rotation, cover cropping, soil health, and greenhouse gas emissions.",
-   "url": "https://www.applykite.com/search/positions/master/united-states/freshwater-ecology",
+   "summary": "The Agroecosystem Modeling Lab is recruiting two fully funded PhD students to investigate agricultural diversification, crop rotations, cover crops, and pasture management. Research topics include crop productivity, soil health, greenhouse gas emissions, and nutrient cycling.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/remote-sensing",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/freshwater-ecology"
+   ]
   },
   {
    "id": "d01e08e1a6f3",
@@ -747,7 +1776,10 @@
    "first_seen": "2026-12-04",
    "last_checked": "2026-12-04",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/remote-sensing"
+   ]
   },
   {
    "id": "47c41d8322d7",
@@ -1007,43 +2039,6 @@
    "last_checked": "2026-12-04",
    "checked_by": "AI",
    "confidence": 0.9
-  },
-  {
-   "id": "326b178e4769",
-   "title": "Graduate Research in Turfgrass Genomics and Molecular Genetics",
-   "university": "Oklahoma State University",
-   "department": "Department of Horticulture and Landscape Architecture",
-   "advisor": "",
-   "city": "",
-   "state": "Oklahoma",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Plant Science, Breeding & Genetics",
-   "topics": [
-    "genomics",
-    "molecular genetics",
-    "turfgrass",
-    "CRISPR"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Oklahoma State University is seeking master's and PhD students for research in turfgrass genomics and molecular genetics. The project examines gene function and seeks to improve turfgrass performance and adaptation using molecular approaches.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04",
-   "checked_by": "AI",
-   "confidence": 0.95
   },
   {
    "id": "6165e4e9ceed",
@@ -1677,6 +2672,47 @@
    "confidence": 1.0
   },
   {
+   "id": "8a065c15da3e",
+   "title": "Master's and PhD Positions in Turfgrass Genomics and Molecular Genetics",
+   "university": "Oklahoma State University",
+   "department": "Department of Horticulture and Landscape Architecture",
+   "advisor": "Dr. Shuhao Yu",
+   "city": "Stillwater",
+   "state": "Oklahoma",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Horticulture",
+   "topics": [
+    "turfgrass genomics",
+    "molecular genetics",
+    "CRISPR-Cas9",
+    "transcriptomics",
+    "plant breeding"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded graduate research assistantships include a stipend and tuition support.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "2026-12-15",
+   "deadline_note": "Review beginning 15 December 2026",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply to Oklahoma State University for the relevant graduate opportunity and indicate interest in Dr. Shuhao Yu's turfgrass genomics and molecular genetics research.",
+   "summary": "Oklahoma State University is recruiting master's and PhD students for research in turfgrass genomics and molecular genetics, focusing on gene function and improved plant performance. Students will gain training in techniques such as CRISPR-Cas9 gene editing, transcriptomics, and QTL mapping under the supervision of Dr. Shuhao Yu.",
+   "url": "https://www.applykite.com/positions/fully-funded-masters-and-phd-positions-in-turfgrass-genomics-and-molecular-genetics-4w3kunfbs1",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-04",
+   "last_checked": "2026-12-05",
+   "checked_by": "AI",
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/agriculture"
+   ]
+  },
+  {
    "id": "865ec6317a83",
    "title": "Ph.D. Research Assistantship: Agricultural and Food Markets, Policy, and Trade",
    "university": "Michigan State University",
@@ -1957,7 +2993,8 @@
    "also_at": [
     "https://www.applykite.com/search/positions/phd/all/ecology",
     "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-    "https://www.applykite.com/search/positions/phd/united-states/finance"
+    "https://www.applykite.com/search/positions/phd/united-states/finance",
+    "https://www.applykite.com/search/positions/phd/united-states/remote-sensing"
    ]
   },
   {
@@ -3631,6 +4668,46 @@
    "confidence": 0.8
   },
   {
+   "id": "7d40fbbd0c48",
+   "title": "Master of Science in Biology",
+   "university": "Eastern Washington University",
+   "department": "Biology",
+   "advisor": "Rebecca Brown and Krisztian Magori",
+   "city": "Cheney",
+   "state": "Washington",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Ecology & Conservation",
+   "topics": [
+    "applied ecology",
+    "environmental biology",
+    "disease ecology",
+    "restoration"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the respective faculty members for application instructions.",
+   "summary": "Eastern Washington University offers thesis-based Master of Science opportunities in biology across various applied research areas. Students can pursue topics in applied ecology, environmental biology, disease ecology, and laboratory-based biological research.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-12-04",
+   "checked_by": "AI",
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/all/ecology"
+   ]
+  },
+  {
    "id": "e7ced7b94b96",
    "title": "Funded M.S. Research Assistantship: Wildland Fire Investigation Science",
    "university": "Utah State University",
@@ -3901,7 +4978,7 @@
    "confidence": 0.9
   },
   {
-   "id": "c3ccdca24688",
+   "id": "db630d8b6610",
    "title": "MSc Position in Postglacial Soil Chronosequences",
    "university": "University of Northern British Columbia",
    "department": "",
@@ -3912,9 +4989,13 @@
    "category": "main",
    "degree": "MS",
    "field": "Soil Science",
-   "topics": [],
+   "topics": [
+    "Soil Science",
+    "Chronosequences",
+    "Postglacial Soils"
+   ],
    "funding_status": "Funded",
-   "funding": "",
+   "funding": "Fully funded for 2 years",
    "stipend": "",
    "tuition": "Not stated",
    "deadline": "",
@@ -3922,18 +5003,19 @@
    "start_term": "",
    "international": "Not stated",
    "how_to_apply": "",
-   "summary": "The University of Northern British Columbia offers a fully funded two-year Master of Science position focused on postglacial soil chronosequences. The selected student will conduct field and laboratory research to understand soil development over time.",
-   "url": "https://findajob.agu.org/jobs/geochemistry/academia",
+   "summary": "The University of Northern British Columbia is offering a fully funded two-year MSc position studying postglacial soil chronosequences. The student will conduct field and laboratory research to understand soil development over time.",
+   "url": "https://findajob.agu.org/jobs/student-graduate/north-america",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-11-30",
-   "last_checked": "2026-11-30",
+   "last_checked": "2026-12-05",
    "checked_by": "AI",
-   "confidence": 1.0,
+   "confidence": 0.95,
    "also_at": [
     "https://academicradar.org/opportunity/540728",
     "https://academicradar.org/opportunity/540935",
+    "https://findajob.agu.org/jobs/geochemistry/academia",
     "https://findajob.agu.org/jobs/student-graduate"
    ]
   },
@@ -3969,7 +5051,8 @@
    "checked_by": "AI",
    "confidence": 1.0,
    "also_at": [
-    "https://findajob.agu.org/jobs/global-environmental-change"
+    "https://findajob.agu.org/jobs/global-environmental-change",
+    "https://findajob.agu.org/jobs/student-graduate/north-america"
    ]
   },
   {
@@ -4506,46 +5589,6 @@
     "https://www.applykite.com/search/positions/phd/all/ecology",
     "https://www.applykite.com/search/positions/phd/canada/agriculture",
     "https://www.applykite.com/search/positions/phd/canada/ecology"
-   ]
-  },
-  {
-   "id": "7d40fbbd0c48",
-   "title": "Master of Science in Biology",
-   "university": "Eastern Washington University",
-   "department": "Biology",
-   "advisor": "Rebecca Brown and Krisztian Magori",
-   "city": "Cheney",
-   "state": "Washington",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS",
-   "field": "Ecology & Conservation",
-   "topics": [
-    "applied ecology",
-    "environmental biology",
-    "disease ecology",
-    "restoration"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact the respective faculty members for application instructions.",
-   "summary": "Eastern Washington University offers thesis-based Master of Science opportunities in biology across various applied research areas. Students can pursue topics in applied ecology, environmental biology, disease ecology, and laboratory-based biological research.",
-   "url": "https://www.applykite.com/search/positions/master/united-states/ecology",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-11-30",
-   "last_checked": "2026-12-04",
-   "checked_by": "AI",
-   "confidence": 0.9,
-   "also_at": [
-    "https://www.applykite.com/search/positions/master/all/ecology"
    ]
   },
   {
@@ -5260,12 +6303,16 @@
    "summary": "These graduate research assistantships focus on ocean and atmospheric physics, involving autonomous vehicles, remote sensing, and field measurements of coastal dynamics. Students will apply quantitative and programming skills to model marine atmospheric boundary layers and coastal processes.",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120479",
    "sources": [
-    "Texas A&M Natural Resources Job Board"
+    "Texas A&M Natural Resources Job Board",
+    "Web search"
    ],
    "first_seen": "2026-11-30",
    "last_checked": "2026-11-30",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://findajob.agu.org/jobs/student-graduate/north-america"
+   ]
   },
   {
    "id": "a8026116dfa7",
@@ -6278,7 +7325,8 @@
    "checked_by": "AI",
    "confidence": 0.9,
    "also_at": [
-    "https://findajob.agu.org/jobs/geochemistry/academia"
+    "https://findajob.agu.org/jobs/geochemistry/academia",
+    "https://findajob.agu.org/jobs/student-graduate/north-america"
    ]
   },
   {
@@ -6311,7 +7359,10 @@
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-30",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://findajob.agu.org/jobs/student-graduate/north-america"
+   ]
   },
   {
    "id": "e48c542c9d6b",
@@ -6343,7 +7394,10 @@
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-30",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://findajob.agu.org/jobs/student-graduate/north-america"
+   ]
   },
   {
    "id": "8e6e6905c785",
@@ -6480,7 +7534,8 @@
    "checked_by": "AI",
    "confidence": 1.0,
    "also_at": [
-    "https://findajob.agu.org/jobs/student-graduate"
+    "https://findajob.agu.org/jobs/student-graduate",
+    "https://findajob.agu.org/jobs/student-graduate/north-america"
    ]
   },
   {
@@ -8005,12 +9060,17 @@
    "summary": "A Graduate Research Assistant is sought to complete a Master of Science project investigating the demography, survival, cause-specific mortality, and reproduction of gray foxes across the northern forest of Michigan. The student will capture and GPS-collar foxes, monitor dens, model demographic data in R, and collaborate closely with the Michigan Department of Natural Resources.",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120368",
    "sources": [
-    "Texas A&M Natural Resources Job Board"
+    "Texas A&M Natural Resources Job Board",
+    "Web search"
    ],
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-30",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.scholarshipregion.com/northern-michigan-university-scholarship",
+    "https://www.scholarshipregion.com?p=97614"
+   ]
   },
   {
    "id": "4afa52c7caa0",
@@ -8042,12 +9102,17 @@
    "summary": "The Wildlife Ecology and Conservation Science Lab at Northern Michigan University seeks a Master of Science student to investigate the foraging ecology of gray wolves in Alaska using stable isotope analysis and spatial modeling. The student will analyze biological samples, manage data in R, and potentially assist with field work in the Yukon-Charley Rivers National Preserve.",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120366",
    "sources": [
-    "Texas A&M Natural Resources Job Board"
+    "Texas A&M Natural Resources Job Board",
+    "Web search"
    ],
    "first_seen": "2026-11-28",
    "last_checked": "2026-11-30",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.scholarshipregion.com/northern-michigan-university-scholarship",
+    "https://www.scholarshipregion.com?p=97614"
+   ]
   },
   {
    "id": "d1769154fb57",
@@ -8085,8 +9150,10 @@
    "checked_by": "AI",
    "confidence": 0.9,
    "also_at": [
+    "https://findajob.agu.org/jobs/earth-and-space-science-informatics",
     "https://findajob.agu.org/jobs/geochemistry/academia",
-    "https://findajob.agu.org/jobs/student-graduate"
+    "https://findajob.agu.org/jobs/student-graduate",
+    "https://findajob.agu.org/jobs/student-graduate/north-america"
    ]
   },
   {

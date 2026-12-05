@@ -1,27 +1,27 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 234,
- "minutes": 6.8,
+ "listings": 262,
+ "minutes": 5.7,
  "stats": {
-  "opened": 44,
+  "opened": 67,
   "unchanged": 0,
-  "ai_checks": 35,
+  "ai_checks": 49,
   "rule_checks": 0,
-  "published_pages": 9,
-  "rejected_pages": 26,
-  "fetch_errors": 9,
+  "published_pages": 16,
+  "rejected_pages": 33,
+  "fetch_errors": 18,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 123
+   "candidates": 125
   },
   "UGA Warnell Job Board": {
    "ok": true,
-   "candidates": 10
+   "candidates": 12
   },
   "Raven's Roles (Graduate)": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "Purdue FNR Job Board": {
    "ok": true,
-   "candidates": 7
+   "candidates": 8
   },
   "APS Plant Pathology Jobs": {
    "ok": true,
@@ -105,7 +105,7 @@
   },
   "Canadian Society of Zoologists Job Postings": {
    "ok": true,
-   "candidates": 13
+   "candidates": 12
   },
   "Canadian Society of Soil Science Opportunities": {
    "ok": true,
@@ -121,20 +121,21 @@
    "error": "HTTPSConnectionPool(host='gradpositions.ales.ualberta.ca', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='gra"
   },
   "UBC Forestry Career Opportunities": {
-   "ok": true,
-   "candidates": 2
+   "ok": false,
+   "candidates": 0,
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 79,
+   "candidates": 110,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): PhD Studentship in Rapid Adaptation in Insects",
-  "low confidence (0.00): PhD Opportunity in Deep-Sea Ecology and Bioluminescence",
-  "off-topic: PhD in Chemistry and Biochemistry",
-  "low confidence (0.50): PhD Opportunity: Physics-Informed AI & Satellite Remote Sens"
+  "off-topic: PhD position in neural engineering and advanced materials",
+  "low confidence (0.50): PhD Scholarship Opportunity in Natural Hazards and Remote Se",
+  "low confidence (0.00): PhD Graduate position in population ecology",
+  "off-topic: Graduate Research Assistantship"
  ]
 }

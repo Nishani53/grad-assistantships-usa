@@ -1,40 +1,4 @@
 {
- "04d0008b7de3": {
-  "closed_on": "2026-12-02",
-  "listing": {
-   "id": "04d0008b7de3",
-   "title": "Graduate Assistant in Wildfire Workforce Assessment",
-   "university": "University of Hawaiʻi at Mānoa",
-   "department": "Department of Natural Resources and Environmental Management",
-   "advisor": "Dr. EJ Davis",
-   "city": "Honolulu",
-   "state": "Hawaii",
-   "country": "United States",
-   "degree": "Graduate (unspecified)",
-   "field": "Forestry & Forest Ecology",
-   "topics": [
-    "wildfire",
-    "workforce assessment",
-    "natural resource management",
-    "wildland fire"
-   ],
-   "funding_status": "Funded",
-   "funding": "$2,732 monthly or higher depending on qualification",
-   "deadline": "2026-11-09",
-   "deadline_note": "Application review will begin on Nov. 9th",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "Submit a statement of research interest, curriculum vitae, and three professional references as a single PDF document to Dr. EJ Davis via email.",
-   "summary": "The selected graduate student will work on a collaborative project to define and analyze Hawaii's wildfire mitigation workforce through literature reviews and data analysis. Responsibilities include co-authoring a white paper, publishing in a peer-reviewed journal, and presenting findings at a conference.",
-   "url": "https://www.frames.gov/announcement/634101",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-11-28",
-   "last_checked": "2026-11-28",
-   "category": "main"
-  }
- },
  "0f3471633081": {
   "closed_on": "2026-12-02",
   "listing": {
@@ -344,6 +308,110 @@
    "how_to_apply": "Visit the department website to check specific faculty openings and application instructions.",
    "summary": "The university is offering thesis-based Master of Science opportunities in biology across various research areas such as applied ecology and environmental biology. Faculty research spans topics including prairie restoration, infectious disease, and climate change.",
    "url": "https://www.applykite.com/search/positions/master/all/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "category": "main"
+  }
+ },
+ "326b178e4769": {
+  "closed_on": "2026-12-05",
+  "listing": {
+   "id": "326b178e4769",
+   "title": "Graduate Research in Turfgrass Genomics and Molecular Genetics",
+   "university": "Oklahoma State University",
+   "department": "Department of Horticulture and Landscape Architecture",
+   "advisor": "",
+   "city": "",
+   "state": "Oklahoma",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Plant Science, Breeding & Genetics",
+   "topics": [
+    "genomics",
+    "molecular genetics",
+    "turfgrass",
+    "CRISPR"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Oklahoma State University is seeking master's and PhD students for research in turfgrass genomics and molecular genetics. The project examines gene function and seeks to improve turfgrass performance and adaptation using molecular approaches.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-04",
+   "last_checked": "2026-12-04",
+   "category": "main"
+  }
+ },
+ "7cd0a28f0561": {
+  "closed_on": "2026-12-05",
+  "listing": {
+   "id": "7cd0a28f0561",
+   "title": "PhD positions in Agroecosystem Modeling",
+   "university": "Virginia Tech",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Virginia",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Agronomy & Crop Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Two fully funded PhD positions are available in the Agroecosystem Modeling Lab focusing on agricultural diversification and grazing and pasture management. Research topics include crop rotation, cover cropping, soil health, and greenhouse gas emissions.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/freshwater-ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-04",
+   "last_checked": "2026-12-04",
+   "category": "main"
+  }
+ },
+ "c3ccdca24688": {
+  "closed_on": "2026-12-05",
+  "listing": {
+   "id": "c3ccdca24688",
+   "title": "MSc Position in Postglacial Soil Chronosequences",
+   "university": "University of Northern British Columbia",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "British Columbia",
+   "country": "Canada",
+   "degree": "MS",
+   "field": "Soil Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Northern British Columbia offers a fully funded two-year Master of Science position focused on postglacial soil chronosequences. The selected student will conduct field and laboratory research to understand soil development over time.",
+   "url": "https://findajob.agu.org/jobs/geochemistry/academia",
    "sources": [
     "Web search"
    ],
