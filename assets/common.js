@@ -1,3 +1,16 @@
+// Visitor counter shared with nareshkhanal.com.np (see /visitors/): one tiny request per page.
+// The counter counts a browser once per 30 minutes, stores only the approximate place, and uses no cookies.
+// "Don't count my own visits" on the visitors page also works here (same website).
+(() => {
+  const API = "https://visitors.khanal-nishani53.workers.dev/hit";
+  try { if (localStorage.getItem("visitors-ignore") === "1") return; } catch (e) {}
+  try {
+    if (!(navigator.sendBeacon && navigator.sendBeacon(API, ""))) {
+      fetch(API, { method: "POST", body: "", keepalive: true, mode: "no-cors" });
+    }
+  } catch (e) {}
+})();
+
 // Shared helpers for the list page and the position pages. Plain JavaScript, no build step.
 (() => {
   const KEY = "gau:saved";
