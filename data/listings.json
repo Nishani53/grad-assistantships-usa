@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-06 11:10 EST",
- "count": 231,
- "possibly_related": 14,
- "new_this_week": 185,
+ "last_updated": "2026-12-06 13:47 EST",
+ "count": 249,
+ "possibly_related": 17,
+ "new_this_week": 203,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -89,36 +89,43 @@
    "confidence": 0.95
   },
   {
-   "id": "013ce4fcd12f",
-   "title": "Master's and PhD positions in Food Microbiology and Safety",
+   "id": "3302dd3af7dd",
+   "title": "Masters and PhD Positions in Food Microbiology and Safety",
    "university": "North Carolina State University",
-   "department": "Department of Food, Bioprocessing and Nutrition Sciences",
-   "advisor": "Dr. Mairui Gao",
+   "department": "Food, Bioprocessing and Nutrition Sciences",
+   "advisor": "Mairui Gao",
    "city": "",
    "state": "North Carolina",
    "country": "United States",
    "category": "main",
    "degree": "MS or PhD",
    "field": "Food Science & Nutrition",
-   "topics": [],
+   "topics": [
+    "food microbiology",
+    "food safety",
+    "experimental microbiology"
+   ],
    "funding_status": "Funded",
-   "funding": "",
+   "funding": "Fully funded",
    "stipend": "",
    "tuition": "Not stated",
    "deadline": "",
    "deadline_note": "",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Fully funded Masters and PhD positions are available in Food Microbiology and Safety within Dr. Mairui Gao's Lab. The research involves wet-lab and computational approaches in experimental microbiology and food safety.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
+   "how_to_apply": "Contact Dr. Mairui Gao for application instructions.",
+   "summary": "These fully funded graduate positions involve experimental microbiology, data analysis, and food safety research. The projects combine both wet-lab and computational methods.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/microbiology",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-06",
    "last_checked": "2026-12-06",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/food-science"
+   ]
   },
   {
    "id": "315a0f78707b",
@@ -254,6 +261,7 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.applykite.com/search/positions/phd/united-states/biomedical-engineering",
+    "https://www.applykite.com/search/positions/phd/united-states/computer-vision",
     "https://www.applykite.com/search/positions/phd/united-states/geology"
    ]
   },
@@ -616,6 +624,757 @@
    "last_checked": "2026-12-06",
    "checked_by": "AI",
    "confidence": 0.95
+  },
+  {
+   "id": "592a04882b6b",
+   "title": "MSc or PhD in Pharmacy and Patient Partnerships",
+   "university": "University of Manitoba",
+   "department": "College of Pharmacy",
+   "advisor": "Anna Maria Chudyk",
+   "city": "",
+   "state": "Manitoba",
+   "country": "Canada",
+   "category": "possible",
+   "degree": "MS or PhD",
+   "field": "Food Science & Nutrition",
+   "topics": [
+    "patient engagement",
+    "community partnerships",
+    "pharmacy"
+   ],
+   "funding_status": "Funded",
+   "funding": "Funded",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "September 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Anna Maria Chudyk to apply.",
+   "summary": "Anna Maria Chudyk is recruiting graduate students for the Beyond Tokenism research program in the College of Pharmacy. The research investigates how to build authentic, meaningful partnerships with patients, community members, and organizations.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/medical-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.85
+  },
+  {
+   "id": "b9e39e9205ef",
+   "title": "MSc and PhD Students in Pharmaceutical Sciences and Respiratory Health",
+   "university": "University of Ottawa",
+   "department": "School of Pharmaceutical Sciences",
+   "advisor": "Nadia Milad",
+   "city": "",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Other related field",
+   "topics": [
+    "inhalation toxicology",
+    "respiratory health",
+    "pharmaceutical sciences"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the Milad Lab to apply.",
+   "summary": "The Milad Lab is recruiting graduate students for hands-on research in respiratory health, inhalation toxicology, and pharmaceutical sciences. The lab investigates how inhaled exposures such as cigarette and cannabis smoke affect lung biology and disease.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/medical-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/canada/chemistry"
+   ]
+  },
+  {
+   "id": "94cba3d334b0",
+   "title": "MSc and PhD Applications in Environmental Analytical Chemistry",
+   "university": "University of Alberta",
+   "department": "Chemistry",
+   "advisor": "Shira Joudan",
+   "city": "",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Other related field",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Department of Chemistry at the University of Alberta is welcoming applications for graduate recruitment with a focus on environmental analytical chemistry. Students will receive graduate research training in analytical and environmental chemistry.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/chemistry",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "ec97cb7a2f7e",
+   "title": "Fully Funded Master's and PhD Positions in Sustainable Building Materials",
+   "university": "University of Calgary",
+   "department": "Civil Engineering",
+   "advisor": "",
+   "city": "",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Other related field",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Smart Building Materials Lab is offering fully funded master's and PhD research positions focused on low-carbon construction materials. The work involves sustainable manufacturing, circular construction, and AI-enabled sensing.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/chemistry",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "d2060518e829",
+   "title": "MSc and PhD Research Positions in Arctic Sea-Ice Remote Sensing",
+   "university": "McGill University",
+   "department": "",
+   "advisor": "Mallik Mahmud",
+   "city": "",
+   "state": "Quebec",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "remote sensing",
+    "Arctic sea ice",
+    "synthetic aperture radar"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Polar Remote Sensing Research Group is recruiting graduate students to focus on radar remote sensing of Arctic sea ice using multi-frequency synthetic aperture radar. Students will contribute to polar observation and the interpretation of SAR data.",
+   "url": "https://www.applykite.com/search/positions/master/canada/earth-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "7aa48c698dbe",
+   "title": "Graduate Positions in Civil Engineering and Infrastructure Resilience",
+   "university": "Memorial University",
+   "department": "",
+   "advisor": "",
+   "city": "St. John's",
+   "state": "Newfoundland and Labrador",
+   "country": "Canada",
+   "category": "possible",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "infrastructure resilience",
+    "natural hazards",
+    "civil engineering"
+   ],
+   "funding_status": "Partially funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "January, May, or September 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Department of Civil Engineering is recruiting graduate students to join a research group focused on improving community resilience and reducing risks to buried infrastructure from natural hazards. Anticipated start terms include January, May, or September 2027.",
+   "url": "https://www.applykite.com/search/positions/master/canada/earth-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "0261182c3911",
+   "title": "Graduate Cohort in Freshwater Science, Management, and Conservation",
+   "university": "University of British Columbia",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "British Columbia",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "water management",
+    "climate adaptation",
+    "restoration",
+    "water security"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Olden Lab is recruiting multiple graduate students for an inaugural cohort spanning hydropower and water management, climate adaptation, nature-based restoration, species at risk, and water security. The research incorporates community co-production and conservation technology.",
+   "url": "https://www.applykite.com/search/positions/master/canada/earth-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "7a2c626c2365",
+   "title": "PhD Positions in Stormwater Contaminants",
+   "university": "University of British Columbia",
+   "department": "",
+   "advisor": "Rachel Scholes",
+   "city": "",
+   "state": "British Columbia",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [
+    "stormwater contaminants",
+    "environmental chemistry",
+    "trace organics"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Rachel Scholes is recruiting multiple PhD students for a fall 2027 intake focused on stormwater contaminants, with an emphasis on trace organics analysis. This is a fit for candidates with experience in environmental chemistry and pollutant analysis.",
+   "url": "https://www.applykite.com/search/positions/master/canada/earth-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "29c6301c0b3d",
+   "title": "Graduate Research Assistantship (PhD) – Poultry Science",
+   "university": "Auburn University",
+   "department": "Department of Poultry Science",
+   "advisor": "",
+   "city": "Auburn",
+   "state": "Alabama",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Animal, Dairy & Poultry Science",
+   "topics": [
+    "Salmonella",
+    "Campylobacter",
+    "Poultry Science",
+    "Genomics",
+    "Bioinformatics"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send your resume and cover letter tailored to the job requirements.",
+   "summary": "This PhD position at Auburn University involves studying Salmonella and Campylobacter in commercial poultry production using molecular microbiology, genomics, and bioinformatics. The successful candidate will conduct laboratory research, analyze microbiome data, and contribute to peer-reviewed publications starting in Spring 2027.",
+   "url": "https://www.jobleads.com/us/job/graduate-research-assistantship-phd-poultry-science-auburn-university--auburn--e81bf1b95e23e77be9410e45bae0d82e5",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "f298436a9f4e",
+   "title": "PhD Student in Host-Microbe Interactions",
+   "university": "Rensselaer Polytechnic Institute",
+   "department": "",
+   "advisor": "Andrea Unzueta Martinez",
+   "city": "",
+   "state": "New York",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Other related field",
+   "topics": [
+    "immunology",
+    "microbiome",
+    "symbiosis",
+    "biomineralization"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the advisor to inquire about application steps.",
+   "summary": "This PhD project explores how animals use their immune systems to regulate their microbiomes and harness microbial metabolism to build structures like shells. The research integrates immunology, microbiology, and host-microbe interactions.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/microbiology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "90832b05332a",
+   "title": "PhD in Soil and Environmental Sciences",
+   "university": "University of Wisconsin-Madison",
+   "department": "Soil and Environmental Sciences",
+   "advisor": "Zac Freedman",
+   "city": "",
+   "state": "Wisconsin",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Soil Science",
+   "topics": [
+    "plant-soil-microbe",
+    "sustainable agriculture",
+    "cannabis production"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Check the lab website and apply to the department.",
+   "summary": "This fully funded PhD position focuses on plant-soil-microbe interactions for sustainable cannabis production. The project is hosted in the Department of Soil and Environmental Sciences.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/microbiology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "af3dea50985e",
+   "title": "PhD in Environmental Engineering and Microbiology",
+   "university": "Oklahoma State University",
+   "department": "Environmental Engineering",
+   "advisor": "Dr. Goel",
+   "city": "",
+   "state": "Oklahoma",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "PFAS",
+    "environmental microbiology",
+    "bioinformatics"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Goel's Research Group for application details.",
+   "summary": "These PhD openings focus on PFAS extraction, analytical chemistry, environmental microbiology, and bioinformatics. Research centers on environmental contaminants and molecular-based environmental studies.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/microbiology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "6b33eb3b29f5",
+   "title": "Ph.D. in Environmental Biotechnology",
+   "university": "Texas A&M University",
+   "department": "",
+   "advisor": "Kung-Hui (Bella) Chu",
+   "city": "",
+   "state": "Texas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "environmental biotechnology",
+    "bioremediation",
+    "PFAS biodegradation"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Chu regarding lab openings and applications.",
+   "summary": "This PhD position studies microbial-mediated processes in natural and engineered systems to solve sustainability challenges in water, soils, and food. Current research themes include PFAS biodegradation and bioremediation.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/microbiology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "1c99eb1e799a",
+   "title": "M.Sc. or Ph.D. Assistantship in Plant-Microbe Interactions",
+   "university": "University of Florida",
+   "department": "Plant Pathology",
+   "advisor": "The Martins Lab",
+   "city": "",
+   "state": "Florida",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "topics": [
+    "plant pathology",
+    "soil micro-predators",
+    "organic production"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the Martins Lab in the Department of Plant Pathology.",
+   "summary": "This assistantship is part of a multi-state USDA-NIFA project investigating how soil micro-predators shape microbial communities and promote plant health. The work takes place within organic production systems.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/microbiology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "759bee40f137",
+   "title": "PhD in Exercise and Nutritional Sciences",
+   "university": "Arizona State University",
+   "department": "College of Health Solutions",
+   "advisor": "Joseph Roberts",
+   "city": "",
+   "state": "Arizona",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Food Science & Nutrition",
+   "topics": [
+    "gut microbiome",
+    "bone biology",
+    "nutrition"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded via Presidential Graduate Assistant Scholars program",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the College of Health Solutions and contact Dr. Roberts.",
+   "summary": "These fully funded PhD positions examine the relationship between the gut microbiome and bone biology. The appointments are supported through the Presidential Graduate Assistant Scholars program.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/microbiology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.85
+  },
+  {
+   "id": "661d23cd5eaf",
+   "title": "Fully Funded PhD in Global Watershed Hydrologic Function, Hydrology and Machine Learning",
+   "university": "The University of British Columbia",
+   "department": "",
+   "advisor": "Ali Ameli",
+   "city": "Vancouver",
+   "state": "British Columbia",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "Hydrology",
+    "Machine Learning",
+    "Watershed Function",
+    "Data Science"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded PhD position. No stipend amount or additional funding details are provided in the post.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Review the attached PDF for full project details and application instructions, then follow the stated application process.",
+   "summary": "The doctoral student will investigate global watershed hydrologic function across various landscapes to understand how watersheds collect, store, and release water. The research integrates large-sample hydrology, machine learning, and data science with process-based hydrology concepts.",
+   "url": "https://www.applykite.com/positions/fully-funded-phd-in-global-watershed-hydrologic-function-hydrology-and-machine-learning-ro9p7em3re",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "b6cb87f9225b",
+   "title": "Graduate Students in Aquatic Ecology and Environmental Change",
+   "university": "University of Calgary",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "Graduate (unspecified)",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "aquatic ecology",
+    "phytoplankton",
+    "zooplankton",
+    "food webs"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Loewen Ecology Lab is recruiting two graduate students for projects centered on aquatic ecology and environmental change in urban ponds. One project focuses on phytoplankton and harmful cyanobacterial blooms, while the other investigates zooplankton ecology and food-web responses.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/biology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "a2b7bceeb59d",
+   "title": "PhD Student in Agricultural Robotics and Sensing",
+   "university": "North Carolina State University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "North Carolina",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "agricultural robotics",
+    "sensor design",
+    "crop data",
+    "robotic perception"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The FARM Lab is seeking a PhD student to build intelligent robotic sensing systems for agricultural fields. The research involves multimodal sensor design, robotic perception, and data fusion to autonomously collect crop data.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-vision",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "66fa49b12494",
+   "title": "Master's and PhD Researchers in Sustainable Field Robotics",
+   "university": "Oregon State University",
+   "department": "Sustainable Field Robotics Lab",
+   "advisor": "Ranjan Sapkota",
+   "city": "",
+   "state": "Oregon",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the lab director to express interest.",
+   "summary": "The Sustainable Field Robotics Lab is recruiting graduate researchers to work on agricultural automation and machine perception. The project focuses on autonomous and semi-autonomous machines designed for real-world field environments.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-vision",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "664ed855c554",
+   "title": "PhD Students in Intelligent Systems and Robotics for Harsh Environments",
+   "university": "University of Nevada, Reno",
+   "department": "",
+   "advisor": "Behrooz (Bruce) Abbasi",
+   "city": "Reno",
+   "state": "Nevada",
+   "country": "United States",
+   "category": "possible",
+   "degree": "PhD",
+   "field": "Other related field",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This research group is recruiting fully funded PhD students to develop intelligent systems and automation for heavy industry, mining, and underground spaces. The work focuses on operating in challenging, GPS-denied environments.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-vision",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.85
+  },
+  {
+   "id": "422d6910ddc8",
+   "title": "Fully funded PhD position in AI, Machine Learning, and Energy Management",
+   "university": "Université du Québec à Trois-Rivières",
+   "department": "UQTR",
+   "advisor": "",
+   "city": "Trois-Rivières",
+   "state": "Quebec",
+   "country": "Canada",
+   "category": "possible",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "AI",
+    "Machine Learning",
+    "Hydrogen Fuel Cells",
+    "Energy Management"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded position.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Check the university's application portal for submission details.",
+   "summary": "This project focuses on AI, Machine Learning, Hydrogen Fuel Cells, and Energy Management. It is a strong fit for students interested in computational methods for energy systems and sustainable energy technologies.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/climate-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.85
   },
   {
    "id": "c129f8e1664d",
@@ -1207,7 +1966,10 @@
    "first_seen": "2026-12-05",
    "last_checked": "2026-12-05",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/computer-vision"
+   ]
   },
   {
    "id": "27deb9f2bc81",
@@ -1717,6 +2479,41 @@
    "confidence": 0.95
   },
   {
+   "id": "115838045cc7",
+   "title": "PhD and MS Students in Sustainable Biorefining",
+   "university": "University of Massachusetts Amherst",
+   "department": "",
+   "advisor": "",
+   "city": "Amherst",
+   "state": "Massachusetts",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "USDA-funded research project",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the research group at the University of Massachusetts Amherst.",
+   "summary": "The University of Massachusetts Amherst is recruiting graduate students for a USDA-funded project to develop innovative biorefining technologies. The research transforms underutilized agricultural and food-processing resources into value-added functional ingredients.",
+   "url": "https://www.applykite.com/en-cn/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-04",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/agriculture"
+   ]
+  },
+  {
    "id": "cd925405f4a4",
    "title": "PhD Students in Agroecosystem Modeling",
    "university": "Virginia Tech",
@@ -1987,7 +2784,10 @@
    "first_seen": "2026-12-04",
    "last_checked": "2026-12-04",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/canada/climate-science"
+   ]
   },
   {
    "id": "4ae9d5b7984d",
@@ -2132,7 +2932,8 @@
    "checked_by": "AI",
    "confidence": 0.95,
    "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/food-science"
+    "https://www.applykite.com/search/positions/phd/united-states/food-science",
+    "https://www.applykite.com/search/positions/phd/united-states/microbiology"
    ]
   },
   {
@@ -2715,41 +3516,6 @@
    "confidence": 0.9
   },
   {
-   "id": "115838045cc7",
-   "title": "PhD and MS Students in Sustainable Biorefining",
-   "university": "University of Massachusetts Amherst",
-   "department": "",
-   "advisor": "",
-   "city": "Amherst",
-   "state": "Massachusetts",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Agricultural & Biological Engineering",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "USDA-funded research project",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact the research group at the University of Massachusetts Amherst.",
-   "summary": "The University of Massachusetts Amherst is recruiting graduate students for a USDA-funded project to develop innovative biorefining technologies. The research transforms underutilized agricultural and food-processing resources into value-added functional ingredients.",
-   "url": "https://www.applykite.com/en-cn/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-04",
-   "last_checked": "2026-12-06",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/agriculture"
-   ]
-  },
-  {
    "id": "1faf093a17d3",
    "title": "PhD in Biomedical Sciences",
    "university": "Utah State University",
@@ -2857,25 +3623,27 @@
    "first_seen": "2026-12-04",
    "last_checked": "2026-12-04",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/canada/biology"
+   ]
   },
   {
-   "id": "c50a109f7abb",
-   "title": "PhD Position in Computer Vision for Veterinary Medicine",
+   "id": "3fcd657cd0d2",
+   "title": "PhD in Computer Vision for Veterinary Medicine",
    "university": "Université de Montréal",
    "department": "Faculté de médecine vétérinaire",
-   "advisor": "",
+   "advisor": "Pablo Valdes Donoso",
    "city": "",
    "state": "Quebec",
    "country": "Canada",
    "category": "possible",
    "degree": "PhD",
-   "field": "Other related field",
+   "field": "Animal, Dairy & Poultry Science",
    "topics": [
     "computer vision",
-    "artificial intelligence",
-    "veterinary ophthalmology",
-    "deep learning"
+    "veterinary medicine",
+    "artificial intelligence"
    ],
    "funding_status": "Funded",
    "funding": "",
@@ -2885,16 +3653,19 @@
    "deadline_note": "",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "Contact the Plateforme IA-Agrosanté (PIAAS) at the Faculty of Veterinary Medicine for application instructions.",
-   "summary": "This PhD position applies artificial intelligence, computer vision, and deep learning to veterinary medicine applications. Specifically, the project involves the automated analysis of corneal optical coherence tomography images from dogs and cats to support the diagnosis of corneal diseases.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/veterinary-science",
+   "how_to_apply": "Contact the Plateforme IA-Agrosanté for application information.",
+   "summary": "This PhD project applies artificial intelligence, computer vision, and deep learning to veterinary medicine applications. The research will develop automated analysis of corneal optical coherence tomography images from cats and dogs to support veterinary ophthalmology.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/medical-science",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-06",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/canada/veterinary-science"
+   ]
   },
   {
    "id": "2795612c869c",
@@ -4160,7 +4931,10 @@
    "first_seen": "2026-12-03",
    "last_checked": "2026-12-03",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/earth-science"
+   ]
   },
   {
    "id": "a3f25a249096",
@@ -4749,7 +5523,10 @@
    "first_seen": "2026-12-02",
    "last_checked": "2026-12-02",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/earth-science"
+   ]
   },
   {
    "id": "62bebff8bf7e",
@@ -4813,7 +5590,10 @@
    "first_seen": "2026-12-02",
    "last_checked": "2026-12-02",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/earth-science"
+   ]
   },
   {
    "id": "2123d487d41f",
@@ -4850,7 +5630,10 @@
    "first_seen": "2026-12-02",
    "last_checked": "2026-12-02",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/canada/biology"
+   ]
   },
   {
    "id": "2b3e4ce838e8",
@@ -6185,36 +6968,39 @@
    "confidence": 0.9
   },
   {
-   "id": "c0639dca1598",
-   "title": "PhD Positions in Event-Based Drone Autonomy",
+   "id": "e3d318004b08",
+   "title": "PhD Student in Event-Based Drone Autonomy",
    "university": "University of Colorado Boulder",
-   "department": "",
+   "department": "Perception, Robotics, AI and Sensing (PRAISe) Lab",
    "advisor": "",
-   "city": "",
+   "city": "Boulder",
    "state": "Colorado",
    "country": "United States",
-   "category": "possible",
+   "category": "main",
    "degree": "PhD",
    "field": "Remote Sensing, GIS & Data Science",
    "topics": [],
    "funding_status": "Funded",
-   "funding": "",
+   "funding": "Fully funded",
    "stipend": "",
-   "tuition": "Covered",
+   "tuition": "Not stated",
    "deadline": "",
    "deadline_note": "",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This funded PhD opportunity centers on event-based drone autonomy and neuromorphic perception for real aerial robots. The research investigates how robots can perceive and act in microseconds using event-based cameras and asynchronous sensing.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/mechatronics",
+   "how_to_apply": "Apply directly through the lab's recruitment process.",
+   "summary": "The PRAISe Lab is recruiting a PhD student to research event-based drone autonomy and neuromorphic perception. The project focuses on enabling real aerial robots to perceive and act in microseconds using event-based cameras.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-vision",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-11-30",
-   "last_checked": "2026-11-30",
+   "last_checked": "2026-12-06",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/mechatronics"
+   ]
   },
   {
    "id": "a8b1b712bc44",
@@ -6286,10 +7072,10 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.applykite.com/search/positions/master/all/ecology",
+    "https://www.applykite.com/search/positions/master/canada/earth-science",
     "https://www.applykite.com/search/positions/master/canada/ecology",
     "https://www.applykite.com/search/positions/master/canada/environmental-science",
-    "https://www.applykite.com/search/positions/phd/all/ecology",
-    "https://www.applykite.com/search/positions/phd/canada/agriculture"
+    "https://www.applykite.com/search/positions/phd/all/ecology"
    ]
   },
   {
@@ -6364,7 +7150,10 @@
    "first_seen": "2026-11-30",
    "last_checked": "2026-11-30",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/earth-science"
+   ]
   },
   {
    "id": "0663960e7951",
@@ -6820,6 +7609,7 @@
    "checked_by": "AI",
    "confidence": 1.0,
    "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/earth-science",
     "https://www.applykite.com/search/positions/phd/canada/agriculture",
     "https://www.applykite.com/search/positions/phd/canada/freshwater-ecology",
     "https://www.applykite.com/search/positions/phd/canada/veterinary-science"
@@ -7910,6 +8700,7 @@
    "checked_by": "AI",
    "confidence": 1.0,
    "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/earth-science",
     "https://www.applykite.com/search/positions/phd/canada/agriculture"
    ]
   },
@@ -9157,9 +9948,10 @@
    "confidence": 1.0,
    "also_at": [
     "https://www.applykite.com/search/positions/master/all/ecology",
+    "https://www.applykite.com/search/positions/master/canada/earth-science",
     "https://www.applykite.com/search/positions/master/canada/ecology",
-    "https://www.applykite.com/search/positions/phd/canada/ecology",
-    "https://www.applykite.com/search/positions/phd/canada/environmental-science"
+    "https://www.applykite.com/search/positions/phd/canada/biology",
+    "https://www.applykite.com/search/positions/phd/canada/climate-science"
    ]
   },
   {

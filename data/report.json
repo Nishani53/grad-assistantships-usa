@@ -2,16 +2,16 @@
  "date": "2026-12-06",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 279,
- "minutes": 3.3,
+ "listings": 302,
+ "minutes": 2.9,
  "stats": {
-  "opened": 43,
+  "opened": 18,
   "unchanged": 0,
-  "ai_checks": 24,
+  "ai_checks": 14,
   "rule_checks": 0,
-  "published_pages": 6,
-  "rejected_pages": 18,
-  "fetch_errors": 19,
+  "published_pages": 9,
+  "rejected_pages": 5,
+  "fetch_errors": 4,
   "carried_over": 0
  },
  "sources": {
@@ -45,11 +45,11 @@
   },
   "APS Plant Pathology Jobs": {
    "ok": true,
-   "candidates": 3
+   "candidates": 2
   },
   "APS Graduate Research Jobs": {
    "ok": true,
-   "candidates": 2
+   "candidates": 1
   },
   "ECOLOG-L (Ecological Society of America list)": {
    "ok": true,
@@ -126,21 +126,25 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 93,
+   "candidates": 80,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: PhD in Medicinal Chemistry and Drug Discovery",
-  "low confidence (0.20): Master of Science in Technology and Design (Robotics & Autom",
-  "off-topic: MSc Position in Generative AI",
-  "low confidence (0.20): Managing interactions between fire regimes and invasive plan",
-  "off-topic: PhD or Postdoc Researcher in Biostatistics and Generative Mo",
-  "off-topic: PhD in Pharmaceutical Chemistry",
-  "off-topic: Graduate Research Associate in Microbial Infection and Immun",
-  "off-topic: PhD Student in Neuromechanics of Mobility",
-  "off-topic: PhD Student in Advanced Materials and Manufacturing",
-  "off-topic: PhD Opportunity in Advanced Materials and Nuclear Engineerin"
+  "off-topic: Master's and PhD students in Stem Cell Biology and Neuroscie",
+  "off-topic: PhD Students in Bioanalytical Chemistry",
+  "off-topic: MSc or PhD in CRISPR-Based Therapeutic Genome-Editing",
+  "off-topic: PhD in Musculoskeletal Biomechanics and Pain Science",
+  "off-topic: MSc and PhD Students in Mucosal Immunity and Microbiome",
+  "off-topic: PhD/Master’s Students in Translational Oncology",
+  "off-topic: PhD in Human-Centered AI for Healthcare",
+  "off-topic: Fully Funded Postdoctoral, PhD, and MASc Positions in Advanc",
+  "off-topic: PhD Student in Quantum Materials",
+  "off-topic: Fully Funded PhD Positions in Time-Resolved and Correlation ",
+  "off-topic: PhD in Computational Modeling of Gas-Phase Carbon Quantum Do",
+  "off-topic: PhD Position in Computational Modeling of Carbon Quantum Dot",
+  "off-topic: Funded Master’s or PhD Positions in Hepatitis C Immunity and",
+  "off-topic: PhD Students in Robotic Nondestructive Evaluation"
  ]
 }

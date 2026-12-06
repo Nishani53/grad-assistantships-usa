@@ -713,5 +713,109 @@
    "last_checked": "2026-12-04",
    "category": "main"
   }
+ },
+ "013ce4fcd12f": {
+  "closed_on": "2026-12-06",
+  "listing": {
+   "id": "013ce4fcd12f",
+   "title": "Master's and PhD positions in Food Microbiology and Safety",
+   "university": "North Carolina State University",
+   "department": "Department of Food, Bioprocessing and Nutrition Sciences",
+   "advisor": "Dr. Mairui Gao",
+   "city": "",
+   "state": "North Carolina",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Food Science & Nutrition",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Fully funded Masters and PhD positions are available in Food Microbiology and Safety within Dr. Mairui Gao's Lab. The research involves wet-lab and computational approaches in experimental microbiology and food safety.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "category": "main"
+  }
+ },
+ "c0639dca1598": {
+  "closed_on": "2026-12-06",
+  "listing": {
+   "id": "c0639dca1598",
+   "title": "PhD Positions in Event-Based Drone Autonomy",
+   "university": "University of Colorado Boulder",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Colorado",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This funded PhD opportunity centers on event-based drone autonomy and neuromorphic perception for real aerial robots. The research investigates how robots can perceive and act in microseconds using event-based cameras and asynchronous sensing.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/mechatronics",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30",
+   "category": "possible"
+  }
+ },
+ "c50a109f7abb": {
+  "closed_on": "2026-12-06",
+  "listing": {
+   "id": "c50a109f7abb",
+   "title": "PhD Position in Computer Vision for Veterinary Medicine",
+   "university": "Université de Montréal",
+   "department": "Faculté de médecine vétérinaire",
+   "advisor": "",
+   "city": "",
+   "state": "Quebec",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Other related field",
+   "topics": [
+    "computer vision",
+    "artificial intelligence",
+    "veterinary ophthalmology",
+    "deep learning"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact the Plateforme IA-Agrosanté (PIAAS) at the Faculty of Veterinary Medicine for application instructions.",
+   "summary": "This PhD position applies artificial intelligence, computer vision, and deep learning to veterinary medicine applications. Specifically, the project involves the automated analysis of corneal optical coherence tomography images from dogs and cats to support the diagnosis of corneal diseases.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/veterinary-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-04",
+   "last_checked": "2026-12-04",
+   "category": "possible"
+  }
  }
 }

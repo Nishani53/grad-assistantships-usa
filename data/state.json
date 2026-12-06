@@ -8498,11 +8498,15 @@
   },
   "https://applykite.com/search/positions/master/canada/earth-science": {
    "url": "https://www.applykite.com/search/positions/master/canada/earth-science",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-02",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "Master's opportunities in Earth Science in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-06",
+   "hash": "ac338f8072be601b",
+   "fails": 0,
+   "reason": "Successfully extracted multiple valid graduate positions in Canadian universities related to earth sciences, ecology, and natural resources.",
+   "checked_by": "AI"
   },
   "https://scasscsa.mcjobboard.net/": {
    "url": "https://scasscsa.mcjobboard.net",
@@ -10538,11 +10542,15 @@
   },
   "https://applykite.com/search/positions/phd/united-states/microbiology": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/microbiology",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-04",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD opportunities in Microbiology in United States | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-06",
+   "hash": "25d71f57ae540f8c",
+   "fails": 0,
+   "reason": "The page lists multiple specific graduate research opportunities matching the search criteria across various US universities.",
+   "checked_by": "AI"
   },
   "https://drimadkhan.com/publications": {
    "url": "https://drimadkhan.com/publications",
@@ -10595,7 +10603,7 @@
   "https://l.facebook.com/l.php?__tn__=-UK-R&c%5B0%5D=AUCvDmJTynyfV8zDbqLDsfsXKxkjO_VzcSY9ZKvq1qZpF3XJw1fqJdWFuCJZIa0tF65oO-RAnwOE4hHR2KkhRlZPebU9Um5gAr5DpY4m4AmeishogrqRmn-3RJJe2hARnc-eyfdpgTDN0kb4fJUROh6XFyRTa26TxvlgQOnijp1FjXGnsK7nYFY7nO5s4prvPsJzFBTthnJFHMunzZLg-x92_g&h=AUB8Lacq_ew4J-v0Ptd3o8K77ENRtJjDafqgSx6FgZbCjN41FQBnKEq8yhz-B3CXOjo8jsrtqffDpgzRzSLOYJO35nJSQsQOg2WA6ACl6BZ8MShFwV2P6mZXRSuOFmcAoZyBsu0Q0klfRBRR&u=https%3A%2F%2Fnareshkhanal.com.np%2Fgrad-assistantships-usa%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFqdWVOSUVmQmh1eXZrS0c5c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH3v7R5t6N5xA1X_P4PhgQaDRmcn0NFQYqi32vANd84YiJJPn5pG8Mqk-ddqj_aem_PvYOYO0C8-sygCoQG3bNOg": {
    "url": "https://l.facebook.com/l.php?u=https%3A%2F%2Fnareshkhanal.com.np%2Fgrad-assistantships-usa%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFqdWVOSUVmQmh1eXZrS0c5c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH3v7R5t6N5xA1X_P4PhgQaDRmcn0NFQYqi32vANd84YiJJPn5pG8Mqk-ddqj_aem_PvYOYO0C8-sygCoQG3bNOg&h=AUB8Lacq_ew4J-v0Ptd3o8K77ENRtJjDafqgSx6FgZbCjN41FQBnKEq8yhz-B3CXOjo8jsrtqffDpgzRzSLOYJO35nJSQsQOg2WA6ACl6BZ8MShFwV2P6mZXRSuOFmcAoZyBsu0Q0klfRBRR&__tn__=-UK-R&c[0]=AUCvDmJTynyfV8zDbqLDsfsXKxkjO_VzcSY9ZKvq1qZpF3XJw1fqJdWFuCJZIa0tF65oO-RAnwOE4hHR2KkhRlZPebU9Um5gAr5DpY4m4AmeishogrqRmn-3RJJe2hARnc-eyfdpgTDN0kb4fJUROh6XFyRTa26TxvlgQOnijp1FjXGnsK7nYFY7nO5s4prvPsJzFBTthnJFHMunzZLg-x92_g",
    "status": "error",
-   "fails": 2,
+   "fails": 3,
    "checked": "2026-12-05",
    "last_error": "blocked by robots.txt",
    "source": "Submitted by a visitor"
@@ -11226,11 +11234,15 @@
   },
   "https://applykite.com/search/positions/phd/canada/biology": {
    "url": "https://www.applykite.com/search/positions/phd/canada/biology",
-   "status": "error",
-   "fails": 1,
-   "checked": "2026-12-05",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "title": "PhD opportunities in Biology in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-06",
+   "hash": "e71d0cde3dbc4e2c",
+   "fails": 0,
+   "reason": "The page lists multiple graduate research positions at Canadian universities in fields related to ecology, water resources, and food science.",
+   "checked_by": "AI"
   },
   "https://evoldir.net/django/posts/jobs/1427-collegeofcharlestonplantbiology": {
    "url": "https://evoldir.net/django/posts/jobs/1427-collegeofcharlestonplantbiology",
@@ -11291,18 +11303,22 @@
   "https://applykite.com/search/positions/master/all/nutrition": {
    "url": "https://www.applykite.com/search/positions/master/all/nutrition",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-12-06",
    "last_error": "HTTP 403",
    "source": "Web search"
   },
   "https://jobleads.com/us/job/graduate-research-assistantship-phd-poultry-science-auburn-university--auburn--e81bf1b95e23e77be9410e45bae0d82e5": {
    "url": "https://www.jobleads.com/us/job/graduate-research-assistantship-phd-poultry-science-auburn-university--auburn--e81bf1b95e23e77be9410e45bae0d82e5",
-   "status": "error",
-   "fails": 1,
+   "title": "Graduate Research Assistantship (PhD) – Poultry Science | Auburn University | Auburn | JobLeads.com",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-12-06",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "592862753065d0e3",
+   "fails": 0,
+   "reason": "The page describes a single valid PhD graduate research assistantship in poultry science at Auburn University.",
+   "checked_by": "AI"
   },
   "https://euraxess.ec.europa.eu/jobs/search": {
    "url": "https://euraxess.ec.europa.eu/jobs/search",
@@ -11342,11 +11358,15 @@
   },
   "https://applykite.com/positions/fully-funded-phd-in-global-watershed-hydrologic-function-hydrology-and-machine-learning-ro9p7em3re": {
    "url": "https://www.applykite.com/positions/fully-funded-phd-in-global-watershed-hydrologic-function-hydrology-and-machine-learning-ro9p7em3re",
-   "status": "error",
-   "fails": 1,
+   "title": "Fully Funded PhD in Global Watershed Hydrologic | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-12-06",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "ce70837d8e7c2114",
+   "fails": 0,
+   "reason": "The page describes a specific, fully funded PhD position in hydrology and machine learning at The University of British Columbia.",
+   "checked_by": "AI"
   },
   "https://phdfinder.com/2026/11/06/canada-msc-position-in-tectonic-geology-at-brock-university": {
    "url": "https://phdfinder.com/2026/11/06/canada-msc-position-in-tectonic-geology-at-brock-university",
@@ -11606,11 +11626,15 @@
   },
   "https://applykite.com/search/positions/phd/canada/climate-science": {
    "url": "https://www.applykite.com/search/positions/phd/canada/climate-science",
-   "status": "error",
-   "fails": 1,
+   "title": "PhD opportunities in Climate Science in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
    "checked": "2026-12-06",
-   "last_error": "HTTP 403",
-   "source": "Web search"
+   "hash": "d31144b6feefc0d2",
+   "fails": 0,
+   "reason": "The page contains multiple open graduate student opportunities in Canada related to climate, ecology, and freshwater science.",
+   "checked_by": "AI"
   },
   "https://nrsm.umn.edu/": {
    "url": "https://nrsm.umn.edu/",
@@ -11626,6 +11650,118 @@
    "source": "LinkedIn (added by hand)",
    "status": "pasted",
    "checked": "2026-12-06",
+   "checked_by": "AI"
+  },
+  "https://stratcann.com/news/week-in-weed-november-21-2026": {
+   "url": "https://stratcann.com/news/week-in-weed-november-21-2026",
+   "title": "Week in Weed - November 21, 2026 | StratCann",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-06",
+   "hash": "c6ab186090e86bf9",
+   "fails": 0,
+   "reason": "The page is a news roundup and does not advertise a specific open graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/canada/medical-science": {
+   "url": "https://www.applykite.com/search/positions/phd/canada/medical-science",
+   "title": "PhD opportunities in Medical Science in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-06",
+   "hash": "fb02a86ae6d2be41",
+   "fails": 0,
+   "reason": "Extracted multiple graduate student research opportunities in Canada across various academic fields from the provided list.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/canada/chemistry": {
+   "url": "https://www.applykite.com/search/positions/phd/canada/chemistry",
+   "title": "PhD opportunities in Chemistry in Canada | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-06",
+   "hash": "efb0b159f7063ae0",
+   "fails": 0,
+   "reason": "The page lists multiple graduate research opportunities across various Canadian universities in chemistry, engineering, and biological sciences.",
+   "checked_by": "AI"
+  },
+  "https://builddairy.com/research/research-proposal-form": {
+   "url": "https://builddairy.com/research/research-proposal-form",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-06",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://agsci.colostate.edu/mcfadden-testing/degree/doctor-of-philosophy-in-agricultural-and-resource-economics": {
+   "url": "https://agsci.colostate.edu/mcfadden-testing/degree/doctor-of-philosophy-in-agricultural-and-resource-economics",
+   "title": "Ph.D. in Agricultural and Resource Economics - McFadden Testing",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-06",
+   "hash": "40cafee6684990e3",
+   "fails": 0,
+   "reason": "The page describes a general graduate program degree overview rather than recruiting for a specific funded project or position.",
+   "checked_by": "AI"
+  },
+  "https://gradschool.wwu.edu/environmental-studies": {
+   "url": "https://gradschool.wwu.edu/environmental-studies",
+   "title": "Master of Arts in Environmental Studies - WWU Graduate School",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-06",
+   "hash": "a3a1fbe6c3ccdf3d",
+   "fails": 0,
+   "reason": "This is a general graduate program page for the Master of Arts in Environmental Studies at Western Washington University rather than a specific advertised position.",
+   "checked_by": "AI"
+  },
+  "https://higheredjobs.com/admin/details.cfm?JobCode=179628460": {
+   "url": "https://www.higheredjobs.com/admin/details.cfm?JobCode=179628460",
+   "title": "Temporary Research Assistant - Department of Biology",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-06",
+   "hash": "da39a3ee5e6b4b0d",
+   "fails": 0,
+   "reason": "The page is for a temporary research assistant staff position, not a graduate student position.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/united-states/computer-vision": {
+   "url": "https://www.applykite.com/search/positions/phd/united-states/computer-vision",
+   "title": "PhD opportunities in Computer Vision in United States | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-06",
+   "hash": "414ac7b99aa6534f",
+   "fails": 0,
+   "reason": "The page lists several graduate student research assistantships and opportunities across multiple universities in the United States.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/phd/all/freshwater-ecology": {
+   "url": "https://www.applykite.com/search/positions/phd/all/freshwater-ecology",
+   "status": "error",
+   "fails": 1,
+   "checked": "2026-12-06",
+   "last_error": "HTTP 403",
+   "source": "Web search"
+  },
+  "https://grad.msstate.edu/programs/conservation-education": {
+   "url": "https://www.grad.msstate.edu/programs/conservation-education",
+   "title": "Conservation Education | The Graduate School",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-06",
+   "hash": "987c2e59e6959caf",
+   "fails": 0,
+   "reason": "The page describes a general graduate program overview and admissions requirements rather than a specific project or assistantship opening.",
    "checked_by": "AI"
   }
  },
