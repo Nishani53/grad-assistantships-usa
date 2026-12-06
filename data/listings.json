@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-06 10:47 EST",
- "count": 229,
+ "last_updated": "2026-12-06 11:08 EST",
+ "count": 230,
  "possibly_related": 14,
- "new_this_week": 183,
+ "new_this_week": 184,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -616,6 +616,43 @@
    "last_checked": "2026-12-06",
    "checked_by": "AI",
    "confidence": 0.95
+  },
+  {
+   "id": "f17a9770f1bc",
+   "title": "Graduate Student Opportunity in Tribal Forest Management, Fire Ecology, or Natural Climate Solutions",
+   "university": "University of Minnesota Twin Cities",
+   "department": "Natural Resources Science and Management",
+   "advisor": "Dr. Danielle Ignace",
+   "city": "Minneapolis",
+   "state": "Minnesota",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "Forest Management",
+    "Natural Climate Solutions",
+    "Fire Ecology",
+    "Tribal Partnerships"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully-funded position",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2026-12-15",
+   "deadline_note": "Applications are due December 15, 2026",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Fill out the Google form linked in the posting and contact Dr. Danielle Ignace with any questions. Contact: dignace@umn.edu",
+   "summary": "The successful applicant will pursue an M.S. or Ph.D. in Natural Resources Science and Management to conduct transdisciplinary research involving tribal forest management, natural climate solutions, wildfire impacts, or forest health. Projects involve collaboration with community partners, such as the Coeur d'Alene Tribe in Idaho, to study ecological, economic, and sociological aspects of land management.",
+   "url": "https://nrsm.umn.edu/",
+   "sources": [
+    "LinkedIn (added by hand)"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 1.0
   },
   {
    "id": "b777b18fc7af",

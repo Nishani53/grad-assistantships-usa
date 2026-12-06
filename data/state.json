@@ -11611,6 +11611,14 @@
    "checked": "2026-12-06",
    "last_error": "HTTP 403",
    "source": "Web search"
+  },
+  "https://nrsm.umn.edu/": {
+   "url": "https://nrsm.umn.edu/",
+   "title": "Graduate Student Opportunity in Tribal Forest Management, Fire Ecology, or Natural Climate Solutions",
+   "source": "LinkedIn (added by hand)",
+   "status": "pasted",
+   "checked": "2026-12-06",
+   "checked_by": "AI"
   }
  },
  "pending": [],
