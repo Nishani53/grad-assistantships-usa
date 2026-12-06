@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-06 11:08 EST",
- "count": 230,
+ "last_updated": "2026-12-06 11:10 EST",
+ "count": 231,
  "possibly_related": 14,
- "new_this_week": 184,
+ "new_this_week": 185,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,38 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "efaefc24bde7",
+   "title": "PhD position in forest restoration ecology",
+   "university": "Cornell University",
+   "department": "",
+   "advisor": "Katherine Sinacore",
+   "city": "Ithaca",
+   "state": "New York",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Forestry & Forest Ecology",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send an email to Dr. Katherine Sinacore to schedule an interview before applying. Contact: kas595@cornell.edu",
+   "summary": "A PhD student is being recruited to investigate tropical forest restoration processes in Panama, including tree establishment and nutrient dynamics. The student will conduct substantial fieldwork and collaborate with researchers at the Smithsonian Tropical Research Institute.",
+   "url": "https://www.katherinesinacore.com/opportunities",
+   "sources": [
+    "LinkedIn (added by hand)"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
   {
    "id": "83b94095608f",
    "title": "PhD in Food Science",
