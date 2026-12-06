@@ -11763,6 +11763,14 @@
    "fails": 0,
    "reason": "The page describes a general graduate program overview and admissions requirements rather than a specific project or assistantship opening.",
    "checked_by": "AI"
+  },
+  "https:gail.chmura@mcgill.ca": {
+   "url": "mailto:gail.chmura@mcgill.ca",
+   "title": "MSc Student in Geography - Climate Feedback of Phragmites Eradication",
+   "source": "Added by hand",
+   "status": "pasted",
+   "checked": "2026-12-06",
+   "checked_by": "AI"
   }
  },
  "pending": [],

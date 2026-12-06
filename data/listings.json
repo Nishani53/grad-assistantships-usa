@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-06 13:47 EST",
- "count": 249,
+ "last_updated": "2026-12-06 18:30 EST",
+ "count": 250,
  "possibly_related": 17,
- "new_this_week": 203,
+ "new_this_week": 204,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,43 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "320bf2a1f922",
+   "title": "MSc Student in Geography - Climate Feedback of Phragmites Eradication",
+   "university": "McGill University",
+   "department": "Department of Geography",
+   "advisor": "Gail Chmura",
+   "city": "Montreal",
+   "state": "Quebec",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [
+    "salt marshes",
+    "invasive species",
+    "climate feedback",
+    "Phragmites"
+   ],
+   "funding_status": "Funded",
+   "funding": "Funded",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send transcripts and a resume to Dr. Gail Chmura to determine eligibility. Contact: gail.chmura@mcgill.ca",
+   "summary": "An MSc student is sought to examine the climate feedback resulting from the eradication of invasive Phragmites in salt marshes along the St. Lawrence estuary. Field and lab research must begin during the late spring and summer of 2027 prior to official admission in fall 2027.",
+   "url": "mailto:gail.chmura@mcgill.ca",
+   "sources": [
+    "Added by hand"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
   {
    "id": "efaefc24bde7",
    "title": "PhD position in forest restoration ecology",
