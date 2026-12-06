@@ -1,17 +1,17 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 262,
- "minutes": 5.7,
+ "listings": 279,
+ "minutes": 3.3,
  "stats": {
-  "opened": 67,
+  "opened": 43,
   "unchanged": 0,
-  "ai_checks": 49,
+  "ai_checks": 24,
   "rule_checks": 0,
-  "published_pages": 16,
-  "rejected_pages": 33,
-  "fetch_errors": 18,
+  "published_pages": 6,
+  "rejected_pages": 18,
+  "fetch_errors": 19,
   "carried_over": 0
  },
  "sources": {
@@ -121,21 +121,26 @@
    "error": "HTTPSConnectionPool(host='gradpositions.ales.ualberta.ca', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='gra"
   },
   "UBC Forestry Career Opportunities": {
-   "ok": false,
-   "candidates": 0,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "candidates": 2
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 110,
+   "candidates": 93,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: PhD position in neural engineering and advanced materials",
-  "low confidence (0.50): PhD Scholarship Opportunity in Natural Hazards and Remote Se",
-  "low confidence (0.00): PhD Graduate position in population ecology",
-  "off-topic: Graduate Research Assistantship"
+  "off-topic: PhD in Medicinal Chemistry and Drug Discovery",
+  "low confidence (0.20): Master of Science in Technology and Design (Robotics & Autom",
+  "off-topic: MSc Position in Generative AI",
+  "low confidence (0.20): Managing interactions between fire regimes and invasive plan",
+  "off-topic: PhD or Postdoc Researcher in Biostatistics and Generative Mo",
+  "off-topic: PhD in Pharmaceutical Chemistry",
+  "off-topic: Graduate Research Associate in Microbial Infection and Immun",
+  "off-topic: PhD Student in Neuromechanics of Mobility",
+  "off-topic: PhD Student in Advanced Materials and Manufacturing",
+  "off-topic: PhD Opportunity in Advanced Materials and Nuclear Engineerin"
  ]
 }
