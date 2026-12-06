@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-05 13:53 EST",
+ "last_updated": "2026-12-06 10:43 EST",
  "count": 214,
  "possibly_related": 12,
- "new_this_week": 214,
+ "new_this_week": 168,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -2302,8 +2302,8 @@
    ]
   },
   {
-   "id": "50c6f7804479",
-   "title": "PhD Position in Geospatial Analytics - Air Quality, Greenhouse Gases and Wildfire",
+   "id": "a3d041de81a5",
+   "title": "PhD in Geospatial Analytics - Air Quality, Greenhouse Gases and Wildfire",
    "university": "North Carolina State University",
    "department": "Center for Geospatial Analytics",
    "advisor": "",
@@ -2320,27 +2320,31 @@
     "Machine learning"
    ],
    "funding_status": "Funded",
-   "funding": "Stipend of at least $30,000/year ($33,000 after candidacy), health insurance, and a tuition waiver.",
+   "funding": "A stipend of at least $30,000/year ($33,000 after candidacy), health insurance, and a tuition waiver, renewable for up to four years.",
    "stipend": "$30,000/year",
    "tuition": "Covered",
    "deadline": "2027-02-01",
-   "deadline_note": "Deadline: February 1, 2027",
+   "deadline_note": "",
    "start_term": "Fall 2027",
-   "international": "Open to international applicants",
-   "how_to_apply": "Apply through the online application link provided on the details page.",
-   "summary": "This PhD position focuses on estimating emissions and predicting atmospheric concentrations by combining satellite observations, air quality models, and weather data with machine learning. Students receive full funding including a tuition waiver and health insurance.",
-   "url": "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/",
+   "international": "Not stated",
+   "how_to_apply": "Visit go.ncsu.edu/geospatialphd to submit an application and view details. Contact: rachelkasten@ncsu.edu",
+   "summary": "This PhD position focuses on estimating emissions and predicting atmospheric concentrations by combining satellite observations, air quality models, and weather data with machine learning. The student will be fully funded through the Center for Geospatial Analytics.",
+   "url": "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
    "sources": [
+    "LinkedIn (added by hand)",
     "UConn EEB Job Opportunities List"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-06",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/"
+   ]
   },
   {
-   "id": "0a56679bdbfa",
-   "title": "PhD Position in Geospatial Analytics - Flood and Landslide Forecasting",
+   "id": "2e601300c60f",
+   "title": "PhD in Geospatial Analytics - Flood and Landslide Forecasting",
    "university": "North Carolina State University",
    "department": "Center for Geospatial Analytics",
    "advisor": "",
@@ -2352,32 +2356,36 @@
    "field": "Water, Hydrology & Watersheds",
    "topics": [
     "Flood forecasting",
-    "Landslide",
-    "Natural hazards",
-    "High-performance computing"
+    "Landslides",
+    "High-performance computing",
+    "Natural hazards"
    ],
    "funding_status": "Funded",
-   "funding": "Stipend of at least $30,000/year ($33,000 after candidacy), health insurance, and a tuition waiver.",
-   "stipend": "$30,000/year",
+   "funding": "$40,000 stipend with health insurance and a tuition waiver, renewable for up to four years.",
+   "stipend": "$40,000",
    "tuition": "Covered",
    "deadline": "2027-02-01",
-   "deadline_note": "Deadline: February 1, 2027",
+   "deadline_note": "",
    "start_term": "Fall 2027",
-   "international": "Open to international applicants",
-   "how_to_apply": "Apply through the online application link provided on the details page.",
-   "summary": "This PhD project involves developing automated workflows that run natural-hazard simulations from start to finish on high-performance computing. The position offers complete financial support with a tuition waiver and health insurance.",
-   "url": "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Visit go.ncsu.edu/geospatialphd to submit an application and view details. Contact: rachelkasten@ncsu.edu",
+   "summary": "This PhD project involves developing automated workflows that run natural-hazard simulations from start to finish on high-performance computing. The position is part of the funded opportunities through the Center for Geospatial Analytics.",
+   "url": "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
    "sources": [
+    "LinkedIn (added by hand)",
     "UConn EEB Job Opportunities List"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-06",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/"
+   ]
   },
   {
-   "id": "2403c7d30b4e",
-   "title": "PhD Position in Geospatial Analytics - Biomass and the Rural Bioeconomy",
+   "id": "321512f8a541",
+   "title": "PhD in Geospatial Analytics - Biomass and the Rural Bioeconomy",
    "university": "North Carolina State University",
    "department": "Center for Geospatial Analytics",
    "advisor": "",
@@ -2386,35 +2394,39 @@
    "country": "United States",
    "category": "main",
    "degree": "PhD",
-   "field": "Agronomy & Crop Science",
+   "field": "Forestry & Forest Ecology",
    "topics": [
     "Biomass",
     "Rural bioeconomy",
-    "REFRAME",
-    "Geospatial analysis"
+    "Geospatial analysis",
+    "Policy"
    ],
    "funding_status": "Funded",
-   "funding": "$40,000 stipend, health insurance, and a tuition waiver.",
-   "stipend": "$40,000 stipend",
+   "funding": "$40,000 stipend with health insurance and a tuition waiver, renewable for up to four years.",
+   "stipend": "$40,000",
    "tuition": "Covered",
    "deadline": "2027-02-01",
-   "deadline_note": "Deadline: February 1, 2027",
+   "deadline_note": "",
    "start_term": "Fall 2027",
    "international": "US citizens / permanent residents only",
-   "how_to_apply": "Apply through the online application link provided on the details page.",
-   "summary": "This PhD position leads geospatial analysis of biomass availability for growers and policymakers as part of the REFRAME project funded by Schmidt Sciences. This specific position is restricted to U.S. citizens and permanent residents with a higher stipend.",
-   "url": "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/",
+   "how_to_apply": "Visit go.ncsu.edu/geospatialphd to submit an application and view details. Contact: rachelkasten@ncsu.edu",
+   "summary": "The student will lead geospatial analysis of biomass availability for growers and policymakers as part of the REFRAME project funded by Schmidt Sciences. The position offers full funding and is housed within the Center for Geospatial Analytics.",
+   "url": "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
    "sources": [
+    "LinkedIn (added by hand)",
     "UConn EEB Job Opportunities List"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-06",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/"
+   ]
   },
   {
-   "id": "d4d6b1263b1f",
-   "title": "PhD Position in Geospatial Analytics - Land and Climate Decision-Making",
+   "id": "61b02942ebe9",
+   "title": "PhD in Geospatial Analytics - Land and Climate Decision-Making",
    "university": "North Carolina State University",
    "department": "Center for Geospatial Analytics",
    "advisor": "",
@@ -2426,32 +2438,36 @@
    "field": "Climate, Carbon & Environmental Science",
    "topics": [
     "Land-use decisions",
-    "Climate policy",
+    "Climate decision-making",
     "Participatory games",
     "Spatial modeling"
    ],
    "funding_status": "Funded",
-   "funding": "Stipend of at least $30,000/year ($33,000 after candidacy), health insurance, and a tuition waiver.",
-   "stipend": "$30,000/year",
+   "funding": "$40,000 stipend with health insurance and a tuition waiver, renewable for up to four years.",
+   "stipend": "$40,000",
    "tuition": "Covered",
    "deadline": "2027-02-01",
-   "deadline_note": "Deadline: February 1, 2027",
+   "deadline_note": "",
    "start_term": "Fall 2027",
-   "international": "Open to international applicants",
-   "how_to_apply": "Apply through the online application link provided on the details page.",
-   "summary": "The student will study how groups make long-term land-use and climate decisions using participatory games and spatial modeling. The fellowship includes a yearly stipend, tuition waiver, and health benefits.",
-   "url": "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Visit go.ncsu.edu/geospatialphd to submit an application and view details. Contact: rachelkasten@ncsu.edu",
+   "summary": "This project investigates how groups make long-term land-use and climate decisions using participatory games and spatial modeling. The student will be supported by a multi-year funded assistantship.",
+   "url": "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
    "sources": [
+    "LinkedIn (added by hand)",
     "UConn EEB Job Opportunities List"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-06",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/"
+   ]
   },
   {
-   "id": "c915832794a4",
-   "title": "PhD Position in Geospatial Analytics - Open Source Geospatial Software",
+   "id": "8fdb1bd52b4b",
+   "title": "PhD in Geospatial Analytics - Open Source Geospatial Software",
    "university": "North Carolina State University",
    "department": "Center for Geospatial Analytics",
    "advisor": "",
@@ -2465,26 +2481,30 @@
     "Open source software",
     "GRASS GIS",
     "OSGeo",
-    "Coding tools"
+    "Software engineering"
    ],
    "funding_status": "Funded",
-   "funding": "Stipend of at least $30,000/year ($33,000 after candidacy), health insurance, and a tuition waiver.",
+   "funding": "A stipend of at least $30,000/year ($33,000 after candidacy), health insurance, and a tuition waiver, renewable for up to four years.",
    "stipend": "$30,000/year",
    "tuition": "Covered",
    "deadline": "2027-02-01",
-   "deadline_note": "Deadline: February 1, 2027",
+   "deadline_note": "",
    "start_term": "Fall 2027",
-   "international": "Open to international applicants",
-   "how_to_apply": "Apply through the online application link provided on the details page.",
-   "summary": "This PhD project helps researchers contribute to GRASS and other OSGeo projects while studying how new coding tools affect open source communities. Full financial support consisting of a stipend, tuition waiver, and health insurance is provided.",
-   "url": "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/",
+   "international": "Not stated",
+   "how_to_apply": "Visit go.ncsu.edu/geospatialphd to submit an application and view details. Contact: rachelkasten@ncsu.edu",
+   "summary": "The student will help researchers contribute to GRASS and other OSGeo projects while studying how new coding tools impact open source communities. Full financial support and tuition waivers are provided.",
+   "url": "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
    "sources": [
+    "LinkedIn (added by hand)",
     "UConn EEB Job Opportunities List"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-06",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://eeb.uconn.edu/2026/12/04/funded-phd-positions-in-geospatial-analytics-at-nc-state/"
+   ]
   },
   {
    "id": "b189b9576efa",

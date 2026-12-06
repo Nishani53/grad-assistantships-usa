@@ -11235,6 +11235,14 @@
    "fails": 0,
    "reason": "The page is a job posting for a tenure-track Assistant Professor position, not a graduate student position.",
    "checked_by": "AI"
+  },
+  "https://linkedin.com/safety/go?isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt": {
+   "url": "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
+   "title": "PhD in Geospatial Analytics - Open Source Geospatial Software",
+   "source": "LinkedIn (added by hand)",
+   "status": "pasted",
+   "checked": "2026-12-06",
+   "checked_by": "AI"
   }
  },
  "pending": [],
