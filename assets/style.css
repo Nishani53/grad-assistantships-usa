@@ -455,3 +455,15 @@ h1 { font-family: var(--display); font-weight: 400; font-size: clamp(2.4rem, 4.6
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; }
 }
+
+/* Common questions (FAQ) below "How positions get here" */
+.faq { padding: 64px 0 70px; }
+.faq h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 3.4vw, 2.4rem); margin: 0 0 10px; }
+.faq .intro { margin: 0 0 26px; max-width: 46em; color: var(--ink-soft); font-size: 1.05rem; }
+.faq-list { display: grid; gap: 10px; max-width: 52em; }
+.faq-item { background: #fff; border: 1px solid var(--rule); border-radius: var(--radius); padding: 0 20px; }
+.faq-item summary { cursor: pointer; list-style: none; padding: 16px 28px 16px 0; position: relative; font-weight: 600; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 0; top: 12px; font-size: 1.4rem; color: var(--spruce); }
+.faq-item[open] summary::after { content: "–"; }
+.faq-item p { margin: 0 0 18px; color: var(--ink-soft); line-height: 1.6; }
