@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-06 18:30 EST",
- "count": 250,
+ "last_updated": "2026-12-06 21:11 EST",
+ "count": 251,
  "possibly_related": 17,
- "new_this_week": 204,
+ "new_this_week": 205,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,43 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "e6f136f03bbd",
+   "title": "M.S. Student in Sustainable Vegetable Production",
+   "university": "University of Florida",
+   "department": "Horticultural Sciences",
+   "advisor": "Dr. Xiaoying Li",
+   "city": "Homestead",
+   "state": "Florida",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Horticulture",
+   "topics": [
+    "Vegetable Production",
+    "Sustainability",
+    "Horticulture",
+    "Extension"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Xiaoying Li via email to express interest. Contact: xiaoying.li@ufl.edu",
+   "summary": "Two fully funded M.S. positions are available in the Sustainable Vegetable Production Research and Extension Program at the University of Florida starting in Fall 2027. Students will conduct research and extension activities focused on sustainable vegetable production systems.",
+   "url": "https://lnkd.in/p/g6ZMMVWs",
+   "sources": [
+    "LinkedIn (added by hand)"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-06",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
   {
    "id": "320bf2a1f922",
    "title": "MSc Student in Geography - Climate Feedback of Phragmites Eradication",
