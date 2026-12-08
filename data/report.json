@@ -1,23 +1,23 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 302,
- "minutes": 2.9,
+ "listings": 320,
+ "minutes": 11.2,
  "stats": {
-  "opened": 18,
-  "unchanged": 0,
-  "ai_checks": 14,
+  "opened": 161,
+  "unchanged": 43,
+  "ai_checks": 95,
   "rule_checks": 0,
-  "published_pages": 9,
-  "rejected_pages": 5,
-  "fetch_errors": 4,
+  "published_pages": 46,
+  "rejected_pages": 49,
+  "fetch_errors": 23,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 125
+   "candidates": 129
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -80,8 +80,9 @@
    "candidates": 5
   },
   "Auburn Forestry, Wildlife & Environment": {
-   "ok": true,
-   "candidates": 14
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTPSConnectionPool(host='cfwe.auburn.edu', port=443): Read timed out. (read timeout=20)"
   },
   "NCSU Plant Phenomics Lab": {
    "ok": true,
@@ -126,25 +127,19 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 80,
+   "candidates": 86,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: Master's and PhD students in Stem Cell Biology and Neuroscie",
-  "off-topic: PhD Students in Bioanalytical Chemistry",
-  "off-topic: MSc or PhD in CRISPR-Based Therapeutic Genome-Editing",
-  "off-topic: PhD in Musculoskeletal Biomechanics and Pain Science",
-  "off-topic: MSc and PhD Students in Mucosal Immunity and Microbiome",
-  "off-topic: PhD/Master’s Students in Translational Oncology",
-  "off-topic: PhD in Human-Centered AI for Healthcare",
-  "off-topic: Fully Funded Postdoctoral, PhD, and MASc Positions in Advanc",
-  "off-topic: PhD Student in Quantum Materials",
-  "off-topic: Fully Funded PhD Positions in Time-Resolved and Correlation ",
-  "off-topic: PhD in Computational Modeling of Gas-Phase Carbon Quantum Do",
-  "off-topic: PhD Position in Computational Modeling of Carbon Quantum Dot",
-  "off-topic: Funded Master’s or PhD Positions in Hepatitis C Immunity and",
-  "off-topic: PhD Students in Robotic Nondestructive Evaluation"
+  "low confidence (0.20): PhD Position: Ecology of Waterway Management",
+  "off-topic: PhD Student in Communication Sciences and Disorders",
+  "off-topic: PhD Student in Pharmaceutical and Biomedical Sciences",
+  "off-topic: PhD Student in Biomedical Engineering",
+  "off-topic: Fully Funded PhD Opportunity in Cancer Metastasis (Fall 2027",
+  "off-topic: PhD student and postdoc positions in aging and age-related d",
+  "off-topic: Funded PhDs in multi-agent AI safety, security, and privacy",
+  "off-topic: PhD Position in Mechanical Engineering (University at Buffal"
  ]
 }
