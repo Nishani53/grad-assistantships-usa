@@ -2041,5 +2041,109 @@
    "last_checked": "2026-11-30",
    "category": "main"
   }
+ },
+ "7dbce9c00df4": {
+  "closed_on": "2026-12-08",
+  "listing": {
+   "id": "7dbce9c00df4",
+   "title": "Graduate Student in Ecohydrology",
+   "university": "Kansas State University",
+   "department": "Ecohydrology Lab",
+   "advisor": "",
+   "city": "Manhattan",
+   "state": "Kansas",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "ecohydrology",
+    "hydrology",
+    "plant ecophysiology",
+    "soil science"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the university graduate application portal.",
+   "summary": "The Ecohydrology Lab at Kansas State University is hiring graduate students to study interactions between ecological and hydrological processes in grasslands, savannas, and shrublands. Research combines plant ecophysiology, ecology, hydrology, and soil science to evaluate water movement under changing climates.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-04",
+   "last_checked": "2026-12-04",
+   "category": "main"
+  }
+ },
+ "b2bba434ab59": {
+  "closed_on": "2026-12-08",
+  "listing": {
+   "id": "b2bba434ab59",
+   "title": "Graduate Research Assistantships in AI and Remote Sensing for Water Resources",
+   "university": "Marquette University",
+   "department": "Civil, Construction, and Environmental Engineering",
+   "advisor": "Dr. Walter McDonald",
+   "city": "",
+   "state": "Wisconsin",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Dr. Walter McDonald is seeking graduate students to work on artificial intelligence and remote sensing applications for water resources. The positions are located within the Department of Civil, Construction, and Environmental Engineering.",
+   "url": "https://findajob.agu.org/jobs/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-11-28",
+   "last_checked": "2026-11-30",
+   "category": "main"
+  }
+ },
+ "bdc34091fcbf": {
+  "closed_on": "2026-12-08",
+  "listing": {
+   "id": "bdc34091fcbf",
+   "title": "PhD Graduate Assistantship in Biological and Agricultural Engineering",
+   "university": "University of Arkansas",
+   "department": "Department of Biological and Agricultural Engineering",
+   "advisor": "",
+   "city": "",
+   "state": "Arkansas",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Partially funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Arkansas is advertising a PhD graduate assistantship opportunity in the Department of Biological and Agricultural Engineering. The position is relevant to prospective doctoral students interested in biological and agricultural engineering applications.",
+   "url": "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-03",
+   "category": "main"
+  }
  }
 }
