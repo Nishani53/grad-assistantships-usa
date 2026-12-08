@@ -3,6 +3,10 @@ name: Daily update
 on:
   schedule:
     - cron: "17 10 * * *"   # every day at 10:17 UTC (about 5-6 am US Eastern)
+    # Backups: GitHub sometimes starts scheduled runs hours late or skips them. These two only run the update
+    # if today's has not happened yet; otherwise they stop within seconds and use no Gemini or Tavily quota.
+    - cron: "47 12 * * *"   # backup, about 7:47 am US Eastern
+    - cron: "47 15 * * *"   # backup, about 10:47 am US Eastern
   workflow_dispatch:         # lets you press "Run workflow" by hand
     inputs:
       ai_limit:
@@ -18,7 +22,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.c.outputs.run }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: data/report.json
+          sparse-checkout-cone-mode: false
+      - id: c
+        name: Has today's update already run?
+        run: |
+          last=$(python3 -c "import json; print(json.load(open('data/report.json')).get('date', ''))" 2>/dev/null || true)
+          # A timer run (main or backup) skips if today's update already happened; "Run workflow" by hand always runs.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$last" = "$(date -u +%F)" ]; then
+            echo "Today's update already ran ($last) - this timer has nothing to do."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
+    needs: check
+    if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:

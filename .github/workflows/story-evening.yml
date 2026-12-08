@@ -1,0 +1,51 @@
+name: Evening story
+
+# The second Facebook story of the day: "deadlines coming up", never repeating the morning story's positions.
+# Uses no Gemini or Tavily at all (it only draws a picture from the saved listings).
+on:
+  schedule:
+    - cron: "37 22 * * *"   # 22:37 UTC = about 5:37 pm US Eastern in winter (6:37 pm in summer)
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "Preview only (do not post)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update        # never at the same time as the daily update
+  cancel-in-progress: false
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Post the evening story
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          if [ "${{ github.event.inputs.preview }}" = "true" ]; then
+            python -m pipeline.fbstory --evening --preview
+          else
+            python -m pipeline.fbstory --evening
+          fi
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/facebook.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Evening story"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase --autostash || git rebase --abort || true; sleep 10; done
+          exit 1
