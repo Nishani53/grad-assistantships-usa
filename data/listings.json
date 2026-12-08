@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-07 19:02 EST",
- "count": 265,
+ "last_updated": "2026-12-08 16:24 EST",
+ "count": 264,
  "possibly_related": 17,
- "new_this_week": 224,
+ "new_this_week": 184,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,43 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "9b5d0179493f",
+   "title": "MS Assistantship in Lowland Conifer Forest Regeneration",
+   "university": "University of Minnesota",
+   "department": "Department of Forest Resources",
+   "advisor": "Dr. Connor Crouch",
+   "city": "St. Paul",
+   "state": "Minnesota",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "forest regeneration",
+    "aerial seeding",
+    "remote sensing",
+    "conifer forests"
+   ],
+   "funding_status": "Funded",
+   "funding": "Annual stipend of $30,000, tuition waiver, and health insurance",
+   "stipend": "$30,000 per year",
+   "tuition": "Covered",
+   "deadline": "2026-12-22",
+   "deadline_note": "For full consideration, apply by December 22, 2026",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit a single PDF containing a cover letter, CV, unofficial transcripts, and three references to Dr. Connor Crouch. Contact: crouchc@umn.edu",
+   "summary": "An MS student is sought to evaluate regeneration outcomes of aerial seeding and harvesting practices in lowland conifer forests using field and remote sensing data. The project involves collaborating with state and industry partners to develop landscape-level regeneration assessment methods.",
+   "url": "https://nrsm.umn.edu/",
+   "sources": [
+    "LinkedIn (added by hand)"
+   ],
+   "first_seen": "2026-12-08",
+   "last_checked": "2026-12-08",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
   {
    "id": "70d51af879e9",
    "title": "M.S. Student in Wildfire Investigations",
