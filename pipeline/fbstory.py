@@ -342,12 +342,21 @@ def post_story(graph: str, page_id: str, token: str, png: bytes) -> str:
 
 
 def run(new: list[dict], listings: list[dict], record: dict, today: date, graph: str, page_id: str, token: str,
-        preview: bool = False, out: Path | None = None) -> bool:
-    """Make (and post) today's story. Updates record["stories"]. Returns True when something was posted."""
-    if any(s.get("date") == today.isoformat() for s in record.get("stories", [])):
-        print("Facebook story: already posted today.")
+        preview: bool = False, out: Path | None = None, slot: str = "morning") -> bool:
+    """Make (and post) one of today's stories. Updates record["stories"]. Returns True when something was posted.
+
+    slot "morning" (with the daily update): today's new positions, or deadlines coming up on a quiet day.
+    slot "evening" (.github/workflows/story-evening.yml): deadlines coming up, never repeating the morning's positions.
+    """
+    todays = [s for s in record.get("stories", []) if s.get("date") == today.isoformat()]
+    if any(s.get("slot", "morning") == slot for s in todays):
+        print(f"Facebook story: the {slot} story was already posted today.")
         return False
-    kind, picks, on_map = choose(new, listings, today)
+    if slot == "evening":
+        shown = {i for s in todays for i in s.get("positions", [])}
+        kind, picks, on_map = choose([], [x for x in listings if x.get("id") not in shown], today)
+    else:
+        kind, picks, on_map = choose(new, listings, today)
     if not picks:
         print("Facebook story: nothing to show today.")
         return False
@@ -360,7 +369,34 @@ def run(new: list[dict], listings: list[dict], record: dict, today: date, graph:
         print(f"Facebook story ({kind}): picture saved to {path}")
         return False
     pid = post_story(graph, page_id, token, png)
-    record["stories"] = ([{"date": today.isoformat(), "kind": kind, "post_id": pid,
+    record["stories"] = ([{"date": today.isoformat(), "slot": slot, "kind": kind, "post_id": pid,
                            "positions": [x.get("id") for x in picks]}] + record.get("stories", []))[:60]
-    print(f"Facebook story ({kind}) posted ({pid}).")
+    print(f"Facebook {slot} story ({kind}) posted ({pid}).")
     return True
+
+
+def main(argv=None) -> int:
+    """python -m pipeline.fbstory --evening [--preview]: the second story of the day."""
+    import argparse
+    import json
+    import os
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    from . import facebook
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--evening", action="store_true", help="post the evening story (deadlines coming up)")
+    ap.add_argument("--preview", action="store_true", help="save the picture without posting")
+    a = ap.parse_args(argv)
+    today = datetime.now(ZoneInfo("America/New_York")).date()
+    listings = facebook.load(facebook.LISTINGS, {}).get("listings", [])
+    record = facebook.load(facebook.POSTED, {"posted": [], "history": []})
+    page_id, token = os.environ.get("FB_PAGE_ID", "").strip(), os.environ.get("FB_PAGE_TOKEN", "").strip()
+    live = bool(page_id and token) and not a.preview
+    if run([], listings, record, today, facebook.GRAPH, page_id, token, preview=not live,
+           slot="evening" if a.evening else "morning"):
+        facebook.POSTED.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
