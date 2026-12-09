@@ -12952,6 +12952,14 @@
    "fails": 0,
    "reason": "This page is a news and Q and A spotlight article profiling an existing graduate student, not a position posting.",
    "checked_by": "AI"
+  },
+  "https://lnkd.in/p/ghKBeJW2": {
+   "url": "https://lnkd.in/p/ghKBeJW2",
+   "title": "Graduate Assistantship – Ecologically based post-fire forest management",
+   "source": "LinkedIn (added by hand)",
+   "status": "pasted",
+   "checked": "2026-12-09",
+   "checked_by": "AI"
   }
  },
  "pending": [],

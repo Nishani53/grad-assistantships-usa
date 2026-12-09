@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-08 16:33 EST",
+ "last_updated": "2026-12-09 14:13 EST",
  "count": 270,
  "possibly_related": 17,
- "new_this_week": 190,
+ "new_this_week": 191,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,43 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "a1e410956556",
+   "title": "Graduate Assistantship – Ecologically based post-fire forest management",
+   "university": "University of Montana",
+   "department": "W.A. Franke College of Forestry & Conservation",
+   "advisor": "Andrew Larson",
+   "city": "Missoula",
+   "state": "Montana",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "forest ecology",
+    "silviculture",
+    "burned forests",
+    "fuels"
+   ],
+   "funding_status": "Funded",
+   "funding": "Compensation includes a competitive salary and consideration of tuition, fees, and insurance.",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "2027-01-03",
+   "deadline_note": "Early applications are encouraged and will be considered as received. Apply by January 3, 2027.",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Send a cover letter indicating the degree program of interest, current CV, unofficial transcripts, and names and contacts of three professional references to Andrew Larson with 'Post-fire Assistantship' in the subject line. Contact: a.larson@umontana.edu",
+   "summary": "The student will investigate outcomes of ecologically based silvicultural treatments in burned forests, leading field measurements to assess forest structure and fuels. Both MS and PhD applicants are welcome for this position starting in Spring 2027.",
+   "url": "https://lnkd.in/p/ghKBeJW2",
+   "sources": [
+    "LinkedIn (added by hand)"
+   ],
+   "first_seen": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
   {
    "id": "9e9e95f2dfd9",
    "title": "Funded Master’s Position in Food and Environmental History",
