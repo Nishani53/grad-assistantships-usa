@@ -60,7 +60,8 @@ NEW_MIN = 4                    # at least this many new positions in the week: "
 MIN_DAYS_TO_DEADLINE = 7
 SOON_WINDOW_DAYS = 45
 NO_REPEAT_DAYS = 28            # do not show the same position in two reels within four weeks
-WEEK_GAP_DAYS = 6              # at most one reel a week
+WEEK_GAP_DAYS = 2              # at least 2 days between reels (3 a week: Sunday, Tuesday, Thursday)
+NEW_REEL_WEEKDAY = 6           # Sunday's reel shows "new this week"; the others show "closing soon" (Monday = 0)
 AUDIO = True                   # the generated tune; False = silent reel
 
 HOOK_S, MAP_S, CARD_S, CTA_S = 3.4, 4.6, 3.2, 3.6
@@ -84,7 +85,7 @@ def choose(listings: list[dict], record: dict, today: date) -> tuple[str, list[d
             seen.update(r.get("positions", []))
 
     fresh = [x for x in usable if (x.get("first_seen") or "") >= week]
-    if len(fresh) >= NEW_MIN:
+    if len(fresh) >= NEW_MIN and today.weekday() == NEW_REEL_WEEKDAY:
         kind, count = "new", len(fresh)
         pool = sorted(fresh, key=lambda x: (-score(x), x.get("deadline") or "9999", x.get("title", "")))
     else:
@@ -608,7 +609,7 @@ def run(listings: list[dict], record: dict, today: date, graph: str, page_id: st
     """Make (and post) this week's reel. Updates record["reels"]. Returns True when a reel was posted."""
     last = max((r.get("date", "") for r in record.get("reels", [])), default="")
     if not preview and not force and last and (today - date.fromisoformat(last)).days < WEEK_GAP_DAYS:
-        print(f"Facebook reel: one was posted on {last}; next one next week.")
+        print(f"Facebook reel: one was posted on {last}; waiting for the next reel day.")
         return False
     kind, picks, on_map, count = choose(listings, record, today)
     if not picks:
