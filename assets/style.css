@@ -467,3 +467,17 @@ h1 { font-family: var(--display); font-weight: 400; font-size: clamp(2.4rem, 4.6
 .faq-item summary::after { content: "+"; position: absolute; right: 0; top: 12px; font-size: 1.4rem; color: var(--spruce); }
 .faq-item[open] summary::after { content: "–"; }
 .faq-item p { margin: 0 0 18px; color: var(--ink-soft); line-height: 1.6; }
+
+/* Weekly email sign-up (Buttondown), above Common questions */
+.nl { padding: 56px 0 8px; }
+.nl-inner { display: flex; flex-wrap: wrap; gap: 22px 40px; align-items: center; justify-content: space-between;
+  background: #fff; border: 1px solid var(--rule); border-radius: var(--radius); padding: 28px 30px; }
+.nl-text { flex: 1 1 340px; }
+.nl h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.5rem, 2.8vw, 2rem); margin: 0 0 8px; }
+.nl p { margin: 0; color: var(--ink-soft); line-height: 1.55; }
+.nl-form { display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 320px; max-width: 460px; }
+.nl-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.nl-form input[type=email] { flex: 1 1 200px; font: inherit; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 10px; }
+.nl-form button { font: inherit; font-weight: 600; padding: 12px 20px; border: 0; border-radius: 10px; cursor: pointer;
+  background: var(--spruce); color: #fff; }
+.nl-form button:hover { filter: brightness(1.1); }
