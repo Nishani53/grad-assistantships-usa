@@ -4,7 +4,7 @@ import shutil
 import tempfile
 import unittest
 import wave
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from unittest import mock
 
@@ -173,15 +173,21 @@ class RunTests(unittest.TestCase):
         Path(out).write_bytes(b"mp4")
         return out
 
-    def test_posts_then_waits_a_week(self):
+    def test_posts_then_waits_two_days(self):
         record = {}
+        start = TODAY
         with mock.patch.object(fr, "make_video", side_effect=self._fake_video), \
                 mock.patch.object(fr, "post_reel", return_value="55") as post:
-            self.assertTrue(fr.run(self.L, record, TODAY, "g", "p", "t"))
+            self.assertTrue(fr.run(self.L, record, start, "g", "p", "t"))
             self.assertEqual(record["reels"][0]["video_id"], "55")
-            self.assertFalse(fr.run(self.L, record, date(2026, 12, 9), "g", "p", "t"))      # three days later: no
-            self.assertTrue(fr.run(self.L, record, date(2026, 12, 13), "g", "p", "t"))      # a week later: yes
+            self.assertFalse(fr.run(self.L, record, start + timedelta(days=1), "g", "p", "t"))  # next day: no
+            self.assertTrue(fr.run(self.L, record, start + timedelta(days=2), "g", "p", "t"))   # two days later: yes
             self.assertEqual(post.call_count, 2)
+
+    def test_sunday_new_other_days_closing_soon(self):
+        sunday = date(2026, 12, 6)
+        self.assertEqual(fr.choose(self.L, {}, sunday)[0], "new")
+        self.assertEqual(fr.choose(self.L, {}, sunday + timedelta(days=2))[0], "soon")
 
     def test_preview_never_posts(self):
         record = {}
