@@ -1,8 +1,9 @@
-name: Weekly Facebook reel
+name: Facebook reel (3 a week)
 
 on:
   schedule:
-    - cron: "0 23 * * 0"     # every Sunday at 23:00 UTC (6 pm US Eastern in winter, 7 pm in summer)
+    - cron: "0 23 * * 0,2,4" # Sunday, Tuesday and Thursday at 23:00 UTC (6 pm US Eastern in winter, 7 pm in summer)
+                              # Sunday: "new this week". Tuesday and Thursday: "closing soon", with different positions.
   workflow_dispatch:          # lets you press "Run workflow" by hand
     inputs:
       preview:
