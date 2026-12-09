@@ -35,6 +35,8 @@ SITES = [
 DAYS = 7              # "new this week" = first seen in the last 7 days
 MAX_PER_SECTION = 15  # the rest are one click away on the website
 GAP_DAYS = 6          # never two weekly emails within 6 days
+# Postal address shown at the bottom of every email (required by US anti-spam rules for bulk email)
+MAILING_ADDRESS = "School of Forest Resources, 5755 Nutting Hall, University of Maine, Orono, ME 04469-5755"
 
 
 def today_et() -> date:
@@ -95,7 +97,8 @@ def build(sections: list[tuple[dict, list[dict]]], today: date) -> tuple[str, st
     parts.append("---\n\nPositions are collected every day from university job boards, lab pages and mailing "
                  "lists, and checked before they are listed. Always confirm the details on the original posting.\n\n"
                  "Know someone looking for a funded MS or PhD? Forward them this email.\n\n"
-                 "Naresh Khanal · [nareshkhanal.com.np](https://nareshkhanal.com.np/)")
+                 "Naresh Khanal · [nareshkhanal.com.np](https://nareshkhanal.com.np/)  \n"
+                 f"{MAILING_ADDRESS}")
     return subject, "\n".join(parts)
 
 
