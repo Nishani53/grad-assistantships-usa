@@ -1,0 +1,53 @@
+name: Weekly email
+
+# Every Friday morning: one email with the past week's new positions from both trackers, sent through Buttondown.
+# Uses no Gemini or Tavily. Needs the BUTTONDOWN_API_KEY secret.
+on:
+  schedule:
+    - cron: "7 13 * * 5"     # Fridays 13:07 UTC = about 8:07 am US Eastern in winter (9:07 am in summer)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "draft = save in Buttondown to look at first; send = send to subscribers now"
+        type: choice
+        options: [draft, send]
+        default: draft
+
+permissions:
+  contents: write   # to remember when the last email went out
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  email:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Make and send the weekly email
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "draft" ]; then
+            python -m pipeline.newsletter --draft
+          elif [ "${{ github.event.inputs.mode }}" = "send" ]; then
+            python -m pipeline.newsletter --force
+          else
+            python -m pipeline.newsletter
+          fi
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/newsletter.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Weekly email"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase --autostash || git rebase --abort || true; sleep 10; done
+          exit 1
