@@ -13,6 +13,7 @@ Uses no Gemini and no Tavily. Needs the BUTTONDOWN_API_KEY secret (a key with Em
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
 from datetime import date, datetime, timedelta
@@ -27,13 +28,13 @@ RECORD = ROOT / "data" / "newsletter.json"
 API = "https://api.buttondown.com/v1/emails"
 
 SITES = [
-    {"name": "Forestry, wildlife, agriculture & natural resources",
+    {"name": "Forestry, wildlife, agriculture & natural resources", "short": "🌲 Forestry, agriculture & natural resources",
      "url": "https://nareshkhanal.com.np/grad-assistantships-usa/", "local": LISTINGS},
-    {"name": "Engineering",
+    {"name": "Engineering", "short": "⚙️ Engineering",
      "url": "https://nareshkhanal.com.np/engineering-assistantships-usa/", "local": None},
 ]
 DAYS = 7              # "new this week" = first seen in the last 7 days
-MAX_PER_SECTION = 15  # the rest are one click away on the website
+MAX_PER_SECTION = 5   # the rest are one click away on the website
 GAP_DAYS = 6          # never two weekly emails within 6 days
 # Postal address shown at the bottom of every email (required by US anti-spam rules for bulk email)
 MAILING_ADDRESS = "School of Forest Resources, 5755 Nutting Hall, University of Maine, Orono, ME 04469-5755"
@@ -68,37 +69,35 @@ def new_this_week(listings: list[dict], today: date) -> list[dict]:
 
 def nice_date(iso: str) -> str:
     d = date.fromisoformat(iso)
-    return f"{d:%b} {d.day}, {d.year}"
+    return f"{d:%b} {d.day}"
 
 
-def line(x: dict, base: str) -> str:
-    where = ", ".join(v for v in (x.get("university"), x.get("state")) if v)
-    degree = x.get("degree") if "unspecified" not in (x.get("degree") or "") else ""
-    funding = x.get("funding_status") if x.get("funding_status") != "Not stated" else ""
-    bits = [b for b in (where, degree, funding) if b]
-    bits.append(f"apply by {nice_date(x['deadline'])}" if x.get("deadline") else (x.get("deadline_note") or "open until filled"))
-    title = x.get("title", "Graduate position").replace("[", "(").replace("]", ")")
-    return f"- **[{title}]({base}p/{x['id']}/)**  \n  {' · '.join(bits)}"
+def esc(text: str) -> str:
+    return html.escape(text or "", quote=True)
+
+
+def item(x: dict, base: str) -> str:
+    where = esc(x.get("university", ""))
+    when = f"apply by {nice_date(x['deadline'])}" if x.get("deadline") else "open until filled"
+    return (f'<li style="margin:0 0 10px"><a href="{base}p/{esc(x["id"])}/" style="color:#1e6b4e;font-weight:600">'
+            f'{esc(x.get("title", "Graduate position"))}</a><br><span style="color:#5b6b63">{where} · {when}</span></li>')
 
 
 def build(sections: list[tuple[dict, list[dict]]], today: date) -> tuple[str, str]:
     total = sum(len(p) for _, p in sections)
-    subject = f"{total} new funded MS & PhD position{'s' if total != 1 else ''} this week ({today:%b} {today.day})"
-    parts = [f"Here are the funded graduate positions added in the past week. Each link opens the full "
-             f"details, deadline and how to apply.\n"]
+    subject = f"{total} new funded grad position{'s' if total != 1 else ''} this week"
+    parts = [f"<p>Hi! <strong>{total} new funded MS &amp; PhD position{'s were' if total != 1 else ' was'} added "
+             f"this week.</strong> Here are the ones closing soonest:</p>"]
     for site, picks in sections:
         if not picks:
             continue
-        parts.append(f"## {site['name']} ({len(picks)} new)\n")
-        parts.extend(line(x, site["url"]) for x in picks[:MAX_PER_SECTION])
-        if len(picks) > MAX_PER_SECTION:
-            parts.append(f"\n[See all {len(picks)} new positions →]({site['url']})")
-        parts.append("")
-    parts.append("---\n\nPositions are collected every day from university job boards, lab pages and mailing "
-                 "lists, and checked before they are listed. Always confirm the details on the original posting.\n\n"
-                 "Know someone looking for a funded MS or PhD? Forward them this email.\n\n"
-                 "Naresh Khanal · [nareshkhanal.com.np](https://nareshkhanal.com.np/)  \n"
-                 f"{MAILING_ADDRESS}")
+        parts.append(f'<h3 style="margin:24px 0 8px">{esc(site["short"])} <span style="color:#5b6b63;font-weight:400">'
+                     f'({len(picks)} new)</span></h3>')
+        parts.append('<ul style="padding-left:18px;margin:0">' + "".join(item(x, site["url"]) for x in picks[:MAX_PER_SECTION])
+                     + "</ul>")
+        parts.append(f'<p style="margin:6px 0 0"><a href="{site["url"]}" style="color:#1e6b4e">See all {len(picks)} →</a></p>')
+    parts.append('<p style="margin-top:28px">Know someone looking for a funded MS or PhD? Forward this email.</p>')
+    parts.append(f'<p style="color:#8a958f;font-size:12px">{esc(MAILING_ADDRESS)}</p>')
     return subject, "\n".join(parts)
 
 
