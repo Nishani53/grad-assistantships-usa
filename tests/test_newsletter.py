@@ -19,16 +19,18 @@ class WeeklyEmailTests(unittest.TestCase):
 
     def test_email_text(self):
         site = n.SITES[0]
+        base = site["url"]
         subject, body = n.build([(site, [pos(1)]), (n.SITES[1], [])], TODAY)
-        self.assertEqual(subject, "1 new funded MS & PhD position this week (Dec 11)")
-        self.assertIn(f"({site['url']}p/id1/)", body)
-        self.assertIn("apply by Jan 15, 2027", body)
-        self.assertNotIn("## Engineering", body)   # empty sections are left out
+        self.assertEqual(subject, "1 new funded grad position this week")
+        self.assertIn(f'href="{base}p/id1/"', body)
+        self.assertIn("apply by Jan 15", body)
+        self.assertNotIn("Engineering", body)   # empty sections are left out
+        self.assertNotIn("Naresh", body)        # no name in the email text
 
     def test_long_sections_link_to_the_site(self):
         _, body = n.build([(n.SITES[0], [pos(i) for i in range(20)])], TODAY)
-        self.assertEqual(body.count("- **["), n.MAX_PER_SECTION)
-        self.assertIn("See all 20 new positions", body)
+        self.assertEqual(body.count("<li"), n.MAX_PER_SECTION)
+        self.assertIn("See all 20", body)
 
 
 if __name__ == "__main__":
