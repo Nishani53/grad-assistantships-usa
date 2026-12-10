@@ -58,6 +58,12 @@ def score(x: dict) -> int:
     return s
 
 
+def citizens_only(x: dict) -> bool:
+    """Most followers are international students, so US-citizen-only positions are left out of
+    spotlights, stories and reels (they stay on the website and in the daily roundup)."""
+    return x.get("international") == "US citizens / permanent residents only"
+
+
 def _pair(x: dict) -> tuple[str, str]:
     return ((x.get("university") or "").strip().lower(), x.get("field") or "")
 
@@ -65,7 +71,7 @@ def _pair(x: dict) -> tuple[str, str]:
 def _usable(x: dict, today: date, already: set[str]) -> bool:
     cut = (today + timedelta(days=MIN_DAYS_TO_DEADLINE)).isoformat()
     return bool(x.get("id")) and x.get("url") not in already and x.get("category", "main") == "main" \
-        and (not x.get("deadline") or x["deadline"] >= cut)
+        and not citizens_only(x) and (not x.get("deadline") or x["deadline"] >= cut)
 
 
 def reminder_score(x: dict, today: date) -> int:

@@ -64,18 +64,19 @@ def _diverse(pool: list[dict], n: int) -> list[dict]:
 
 def choose(new: list[dict], listings: list[dict], today: date) -> tuple[str, list[dict], list[dict]]:
     """Returns (kind, three positions to show, positions to put on the map)."""
-    from .fbspotlight import score
+    from .fbspotlight import citizens_only, score
     cut = (today + timedelta(days=SOON_DAYS[0])).isoformat()
     open_ = [x for x in listings if x.get("category", "main") == "main" and (not x.get("deadline") or x["deadline"] >= today.isoformat())]
-    fresh = [x for x in new if x.get("category", "main") == "main" and (not x.get("deadline") or x["deadline"] >= cut)]
+    fresh = [x for x in new if x.get("category", "main") == "main" and not citizens_only(x)
+             and (not x.get("deadline") or x["deadline"] >= cut)]
     if len(new) >= STORY_MIN_NEW and fresh:
         pool = sorted(fresh, key=lambda x: (-score(x), x.get("deadline") or "9999", x.get("title", "")))
         return "new", _diverse(pool, 3), new
     hi = (today + timedelta(days=SOON_DAYS[1])).isoformat()
-    soon = [x for x in open_ if x.get("deadline") and cut <= x["deadline"] <= hi]
+    soon = [x for x in open_ if x.get("deadline") and cut <= x["deadline"] <= hi and not citizens_only(x)]
     soon.sort(key=lambda x: (x["deadline"], -score(x)))
     if len(soon) < 3:                   # few deadlines coming up: add the best of the rest
-        rest = [x for x in open_ if x not in soon and (not x.get("deadline") or x["deadline"] >= cut)]
+        rest = [x for x in open_ if x not in soon and not citizens_only(x) and (not x.get("deadline") or x["deadline"] >= cut)]
         soon += sorted(rest, key=lambda x: (-score(x), x.get("deadline") or "9999"))
     return "soon", _diverse(soon, 3), open_
 

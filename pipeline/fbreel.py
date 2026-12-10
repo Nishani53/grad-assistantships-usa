@@ -70,13 +70,13 @@ HOOK_S, MAP_S, CARD_S, CTA_S = 3.4, 4.6, 3.2, 3.6
 # --------------------------------------------------------------------------- choosing
 def choose(listings: list[dict], record: dict, today: date) -> tuple[str, list[dict], list[dict], int]:
     """Returns (kind, positions to show, open positions for the map, the number for the headline)."""
-    from .fbspotlight import score
+    from .fbspotlight import citizens_only, score
     iso = today.isoformat()
     cut = (today + timedelta(days=MIN_DAYS_TO_DEADLINE)).isoformat()
     hi = (today + timedelta(days=SOON_WINDOW_DAYS)).isoformat()
     week = (today - timedelta(days=7)).isoformat()
     open_ = [x for x in listings if x.get("category", "main") == "main" and (not x.get("deadline") or x["deadline"] >= iso)]
-    usable = [x for x in open_ if not x.get("deadline") or x["deadline"] >= cut]
+    usable = [x for x in open_ if (not x.get("deadline") or x["deadline"] >= cut) and not citizens_only(x)]
 
     seen: set[str] = set()
     since = (today - timedelta(days=NO_REPEAT_DAYS)).isoformat()
