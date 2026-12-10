@@ -37,7 +37,7 @@ DAYS = 7              # "new this week" = first seen in the last 7 days
 MAX_PER_SECTION = 5   # the rest are one click away on the website
 GAP_DAYS = 6          # never two weekly emails within 6 days
 # Postal address shown at the bottom of every email (required by US anti-spam rules for bulk email)
-MAILING_ADDRESS = "School of Forest Resources, 5755 Nutting Hall, University of Maine, Orono, ME 04469-5755"
+MAILING_ADDRESS = "Babarmahal-11, Kathmandu 44600, Nepal"
 
 
 def today_et() -> date:
