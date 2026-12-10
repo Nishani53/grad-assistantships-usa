@@ -34,7 +34,7 @@
   "https://interninsider.me/internships/agriculture-and-agri-food-canada-agriculture-et-agroalimentaire-canada/msc-student-nitrogen-budgeting-in-perennial-cropping-systems-a57d76b3-73c1-4624-b3d2-8f549be33db0",
   "https://jingzhang.wordpress.ncsu.edu/opportunities/",
   "https://jobrxiv.org/job-category/phd",
-  "https://jobs.apsnet.org/job/postdoc-and-phd-student-opportunities-in-plant-nematode-microbe-interactions-at-purdue-university-west-lafayette-indiana-1652",
+  "https://jobrxiv.org/job/doctoral-student-in-biology-5",
   "https://jobs.bridgew.edu/postings/34228",
   "https://jobs.fisheries.org/job/coastal-sciences-doctoral-fellowship-division-of-coastal-sciences-school-of-ocean-science-and-engineering-the-university-of-southern-mississippi-ocean-springs-mississippi-2696",
   "https://jobs.rwfm.tamu.edu/view-job/?id=119772",
@@ -86,6 +86,7 @@
   "https://scasscsa.mcjobboard.net",
   "https://severudlab.weebly.com/lab-news.html",
   "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology",
+  "https://warnell.uga.edu/job-type/assistantship",
   "https://warnell.uga.edu/job/field-research-lead-m-s-or-ph-d/",
   "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
   "https://watershed.ucdavis.edu/articles/environment",
@@ -104,6 +105,7 @@
   "https://www.applykite.com/search/positions/master/canada/remote-sensing",
   "https://www.applykite.com/search/positions/master/united-states/ecology",
   "https://www.applykite.com/search/positions/master/united-states/freshwater-ecology",
+  "https://www.applykite.com/search/positions/master/united-states/geology",
   "https://www.applykite.com/search/positions/master/united-states/medical-science",
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
   "https://www.applykite.com/search/positions/phd/canada/chemistry",
@@ -165,11 +167,18 @@
   "https://www.owlindex.com/service-explorer/phd-explorer/details/2ee54ba5-e8d4-490c-826d-baa99fd268c6?category-drop=6c5bd51e-7a18-4a97-a85e-bd9ecd4f846e",
   "https://www.pedersenfisherieslab.com/join",
   "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
+  "https://www.scholarshipregion.com/mississippi-state-university-scholarship",
+  "https://www.successtonicsblog.com/2026/11/apply-now-kansas-state-university-scholarship-2027",
   "https://www.successtonicsblog.com/2026/11/apply-now-towson-university-masters-scholarship",
   "https://www.us-ocb.org/student-opportunities",
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-09",
+   "positions": 8,
+   "post_id": "749483168464013_1681885077064854"
+  },
   {
    "date": "2026-12-09",
    "positions": 21,
@@ -252,6 +261,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-09",
+   "url": "https://www.successtonicsblog.com/2026/11/apply-now-kansas-state-university-scholarship-2027",
+   "id": "2a0fe3caa99f",
+   "university": "kansas state university",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2026-12-13T14:15:00+00:00",
+   "post_id": "1681885103731518"
+  },
+  {
+   "date": "2026-12-09",
+   "url": "https://www.applykite.com/search/positions/master/united-states/geology",
+   "id": "4ec77021a271",
+   "university": "utah state university",
+   "field": "Remote Sensing, GIS & Data Science",
+   "scheduled_for": "2026-12-14T01:00:00+00:00",
+   "post_id": "1681885167064845"
+  },
   {
    "date": "2026-12-09",
    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-the-us-with-the-ms-assistantship-in-texas-wildlife-census-2027",

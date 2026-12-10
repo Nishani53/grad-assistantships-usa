@@ -1,24 +1,23 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 350,
- "minutes": 9.3,
+ "listings": 358,
+ "minutes": 5.0,
  "stats": {
-  "opened": 81,
-  "unchanged": 3,
-  "ai_checks": 61,
+  "opened": 65,
+  "unchanged": 0,
+  "ai_checks": 39,
   "rule_checks": 0,
-  "published_pages": 27,
-  "rejected_pages": 34,
-  "fetch_errors": 17,
+  "published_pages": 15,
+  "rejected_pages": 24,
+  "fetch_errors": 26,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "candidates": 133
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -127,19 +126,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 114,
+   "candidates": 105,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: PhD Student in Physical Activity and Epigenetics",
-  "off-topic: Postdoctoral Associate in Analytical Chemistry",
-  "off-topic: Ph.D. in Chemistry",
-  "off-topic: PhD and Master's Opportunities in Advanced Manufacturing",
-  "off-topic: ORISE Research Fellowship in Regulatory Science",
-  "off-topic: CDC Training Fellowship in Prion Disease Epidemiology",
-  "off-topic: Graduate Student Position in Biomechanical Engineering",
-  "off-topic: Fully Funded PhD in Health Services Research"
+  "off-topic: Full time, funded MSc position at University of Toronto: com",
+  "low confidence (0.30): Master's thesis position in Distributed and Federated AI for",
+  "low confidence (0.40): ILRI MSc. Graduate Fellowship: Restoration of Livestock Serv"
  ]
 }

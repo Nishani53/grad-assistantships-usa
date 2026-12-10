@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-09 14:24 EST",
- "count": 289,
- "possibly_related": 16,
- "new_this_week": 218,
+ "last_updated": "2026-12-09 20:01 EST",
+ "count": 295,
+ "possibly_related": 17,
+ "new_this_week": 224,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,491 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "cd44bbbf2d38",
+   "title": "Graduate Positions in Freshwater Science",
+   "university": "The University of British Columbia",
+   "department": "",
+   "advisor": "Olden",
+   "city": "Vancouver",
+   "state": "British Columbia",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "freshwater ecology",
+    "climate change",
+    "water security",
+    "invasive species"
+   ],
+   "funding_status": "Funded",
+   "funding": "CAD $40,000/year for 4 years for PhD students and CAD $20,000/year for 2 years for MSc students",
+   "stipend": "CAD $40,000/year for PhD / CAD $20,000/year for MSc",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Apply through the university admissions portal following Olden Lab guidelines.",
+   "summary": "Graduate students will join the Olden Lab to conduct research on freshwater science themes including freshwater ecology, climate change, and water security. The positions provide financial support over several years for both master's and doctoral students.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "3643bf197a7e",
+   "title": "Graduate Research Assistantships in Aquatic Sciences",
+   "university": "Grand Valley State University",
+   "department": "Department of Biology",
+   "advisor": "Stuart Jones",
+   "city": "Muskegon",
+   "state": "Michigan",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Visit the AWRI graduate studies website for application instructions and contact the graduate program coordinator or executive director.",
+   "summary": "The Annis Water Resources Institute offers Graduate Research Assistantships for full-time students pursuing a Master of Science in Biology with an emphasis in aquatic sciences. Accepted students will engage in faculty-led research projects alongside their own thesis work using state-of-the-art laboratory and field facilities.",
+   "url": "https://www.gvsu.edu/wri",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "2a0fe3caa99f",
+   "title": "Master of Science (M.S.) Graduate Research Assistantship in Fisheries and Aquatic Sciences",
+   "university": "Kansas State University",
+   "department": "Horticulture and Natural Resources",
+   "advisor": "Dr. Joe Gerken",
+   "city": "Manhattan",
+   "state": "Kansas",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Fisheries",
+    "Aquatic Sciences",
+    "Water Quality",
+    "Wildlife Management"
+   ],
+   "funding_status": "Funded",
+   "funding": "Full tuition waiver, health insurance, and annual living stipend starting at $32,500 per year.",
+   "stipend": "$32,500 per year",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Applications reviewed until filled",
+   "start_term": "Spring or Summer 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Contact Dr. Joe Gerken with academic background and lab goals.",
+   "summary": "The student will pursue an M.S. degree focusing on applied ecological and fisheries research within the Department of Horticulture and Natural Resources. The role integrates scientific fieldwork, extension components, and collaboration with state agencies on topics such as Great Plains fisheries and water quality management.",
+   "url": "https://www.successtonicsblog.com/2026/11/apply-now-kansas-state-university-scholarship-2027",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "9f9b0866154c",
+   "title": "Black Bear Population Ecology Graduate Research Opportunity",
+   "university": "University of Wisconsin–Madison",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Wisconsin",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Wildlife & Fisheries",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This fully funded master's research opportunity investigates black bear population ecology at Sleeping Bear Dunes National Lakeshore. The project combines field sampling, genetics, stable isotope analysis, and statistical methods to examine population dynamics and conservation.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/geology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "ad9530dc44f6",
+   "title": "Natural Resources and Fisheries Graduate Opportunities",
+   "university": "University of Vermont",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Vermont",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Rubenstein School of Environment and Natural Resources is offering multiple funded graduate opportunities for natural resources and fisheries. The openings include PhD assistantships, a fisheries-focused MSc/PhD assistantship, and competitive fellowship opportunities associated with the Gund Institute.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/geology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "4ec77021a271",
+   "title": "Master's and PhD Graduate Research Assistantships in LEGASYS Lab",
+   "university": "Utah State University",
+   "department": "Department of Environment and Society",
+   "advisor": "Elise Laugier",
+   "city": "",
+   "state": "Utah",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The LEGASYS Lab is inviting applications for funded graduate research assistantships focusing on the use of remote sensing, GIS, and GeoAI to investigate environmental and landscape change. Potential research involves historical aerial photography, satellite imagery, land-use change, vegetation monitoring, and machine learning.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/geology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "90e3cba11466",
+   "title": "PhD in Coastal Processes and Biogeomorphology",
+   "university": "University of Maryland at College Park",
+   "department": "",
+   "advisor": "Danghan Xie",
+   "city": "",
+   "state": "Maryland",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The university is recruiting fully funded PhD students to research coastal geomorphology, sediment transport, coastal hazards, wetlands, and coastal process modeling. The work offers a strong fit for students interested in Earth Science and Environmental Science topics related to coastal processes.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/geology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "bf4637300917",
+   "title": "Doctoral student in biology",
+   "university": "Lund University",
+   "department": "Department of Biology",
+   "advisor": "",
+   "city": "Lund",
+   "state": "",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "marine mammal ecology",
+    "bioacoustics",
+    "conservation",
+    "harbour porpoise"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Open to international applicants",
+   "how_to_apply": "Submit an application in English following the instructions on the application portal.",
+   "summary": "This PhD project focuses on the multi-methodological study of harbour porpoise distribution, habitat use, and behavior across spatiotemporal scales. The student will combine passive acoustic monitoring, UAV-based observations, and fieldwork to investigate anthropogenic disturbances and marine conservation.",
+   "url": "https://jobrxiv.org/job/doctoral-student-in-biology-5",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "85d183919fd1",
+   "title": "Graduate Assistant",
+   "university": "Georgia Southern University",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Georgia",
+   "country": "United States",
+   "category": "possible",
+   "degree": "Graduate (unspecified)",
+   "field": "Other related field",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Follow application instructions on the posting page.",
+   "summary": "Georgia Southern University is seeking a graduate assistant for their shooting sports education center. The position provides support for center operations and related educational activities.",
+   "url": "https://warnell.uga.edu/job-type/assistantship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 0.8
+  },
+  {
+   "id": "57b44a6dd41c",
+   "title": "Geospatial Graduate Assistantships",
+   "university": "University of Calgary",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "Graduate (unspecified)",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Check the University of Calgary application guidelines for details.",
+   "summary": "The University of Calgary offers graduate assistantships focused on geospatial applications. Students will engage in research and academic support involving geographic information science and remote sensing.",
+   "url": "https://warnell.uga.edu/job-type/assistantship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 0.9
+  },
+  {
+   "id": "b4a3f240ee19",
+   "title": "Doctoral Student in Waterfowl and Wetlands Conservation",
+   "university": "Mississippi State University",
+   "department": "",
+   "advisor": "J. Brian Davis",
+   "city": "Mississippi State",
+   "state": "Mississippi",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Waterfowl ecology",
+    "Wetlands conservation",
+    "Remote sensing",
+    "GIS",
+    "Landscape ecology"
+   ],
+   "funding_status": "Funded",
+   "funding": "$28,000 annual stipend, plus tuition waiver and health insurance",
+   "stipend": "$28,000 per year",
+   "tuition": "Covered",
+   "deadline": "2027-01-31",
+   "deadline_note": "January 31, 2027",
+   "start_term": "April 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Submit a CV, cover letter, transcripts, and contact information for three professional references.",
+   "summary": "A doctoral position is available to investigate ecosystem change, specifically estimating changes in water surface hydrology and landscape characteristics in the Mississippi Alluvial Valley. The student will join the James C. Kennedy Endowed Chair in Waterfowl & Wetlands Conservation and MSU Gamebird programs to conduct applied research.",
+   "url": "https://www.scholarshipregion.com/mississippi-state-university-scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "57565b489bc2",
+   "title": "Water Prediction Innovators Summer Institute Student Fellows",
+   "university": "University of Alabama",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Alabama",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "water prediction",
+    "hydrology",
+    "watershed science"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2027-01-12",
+   "deadline_note": "",
+   "start_term": "Summer 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Complete the student fellow application form online.",
+   "summary": "Graduate student fellows work in teams with peers from across the country on operational water prediction research, building professional skills and a national network. The program runs for seven weeks from June 7 to July 21, 2027, and is hosted by CUAHSI and the University of Alabama.",
+   "url": "https://www.cuahsi.org/community/news/cuahsi-e-newsletter-november-2026",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "d079905fb6c9",
+   "title": "PhD Student in OXPHOS Function & Genomics",
+   "university": "University of Miami",
+   "department": "Department of Biology",
+   "advisor": "Dr. Kevin McCracken",
+   "city": "Coral Gables",
+   "state": "Florida",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Genomics",
+    "Mitochondria",
+    "High-altitude adaptation",
+    "Ornithology",
+    "Multiomics"
+   ],
+   "funding_status": "Funded",
+   "funding": "Guaranteed 5 years of support with annual stipends of >$35,000/year, including a full tuition waiver and health benefits.",
+   "stipend": "$35,000 per year",
+   "tuition": "Covered",
+   "deadline": "2026-12-01",
+   "deadline_note": "Applications due 1 December 2026",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Send a statement including background and research interests and curriculum vitae to Dr. Kevin McCracken.",
+   "summary": "A PhD student is sought to investigate the multiomics of oxidative phosphorylation in mitochondria of high-altitude adapted birds and other animals. The project involves integrative genomics data analysis, field travel to the Andes, and essential Spanish language skills.",
+   "url": "https://www.duckdna.org/new-phd-student-positions-available",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "33d5d8018546",
+   "title": "Master of Science in Remote Sensing and Wildfire",
+   "university": "University of Victoria",
+   "department": "Department of Geography",
+   "advisor": "",
+   "city": "",
+   "state": "British Columbia",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "Remote Sensing",
+    "Wildfire",
+    "GIS",
+    "Forest Ecology",
+    "LiDAR"
+   ],
+   "funding_status": "Funded",
+   "funding": "Covers tuition, living, and research expenses",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "2026-11-15",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Submit an application form, CV, academic transcripts, and a statement of research interest by visiting the official application link.",
+   "summary": "The successful student will join the Remote Sensing & AI Lab to research wildfire severity and forest structure using satellite time series and LiDAR data. This two-year master's position provides financial support covering tuition, living, and research expenses.",
+   "url": "https://www.scholarshipregion.com/university-of-victoria-masters-scholarship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
   {
    "id": "6e88cc94ac77",
    "title": "MSc student in solar radiation sensing",
@@ -61,11 +546,11 @@
    "confidence": 0.9
   },
   {
-   "id": "dd06e38c65cb",
-   "title": "PhD fellow in environmental intelligence and water prediction",
+   "id": "139be4f85b2a",
+   "title": "PhD Fellow in Environmental Intelligence and Water Prediction",
    "university": "University of Saskatchewan",
-   "department": "Razavi EnviroFutures Lab",
-   "advisor": "",
+   "department": "",
+   "advisor": "Ali Razavi",
    "city": "Saskatoon",
    "state": "Saskatchewan",
    "country": "Canada",
@@ -73,11 +558,12 @@
    "degree": "PhD",
    "field": "Water, Hydrology & Watersheds",
    "topics": [
-    "environmental intelligence",
     "water prediction",
-    "Earth system science"
+    "environmental intelligence",
+    "Earth system science",
+    "hydroinformatics"
    ],
-   "funding_status": "Not stated",
+   "funding_status": "Funded",
    "funding": "",
    "stipend": "",
    "tuition": "Not stated",
@@ -85,16 +571,19 @@
    "deadline_note": "",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "Sign up on ApplyKite to view and apply.",
-   "summary": "The Razavi EnviroFutures Lab is recruiting a PhD fellow for a program in next-generation environmental intelligence and water prediction. Researchers will contribute to projects connecting environmental data and physical modeling.",
-   "url": "https://www.applykite.com/search/positions/master/canada/environmental-science",
+   "how_to_apply": "Visit the lab or university website for application instructions.",
+   "summary": "The student will join the Razavi EnviroFutures Lab to work on next-generation environmental intelligence, water prediction, and Earth system science. The research connects environmental data, physical modeling, and advanced computational methods for improved prediction of water and Earth-system processes.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/environmental-science"
+   ]
   },
   {
    "id": "84b1c1f9af6d",
@@ -1546,6 +2035,7 @@
    "checked_by": "AI",
    "confidence": 0.9,
    "also_at": [
+    "https://academicradar.org/opportunity/540728",
     "https://academicradar.org/opportunity/540935"
    ]
   },
@@ -3358,12 +3848,57 @@
    "summary": "A PhD position is available to evaluate American Shad spawning habitat in the Santee Basin through field surveys, telemetry, and habitat modeling. The selected student will coordinate field crews, conduct quantitative analyses, and collaborate with diverse agency and university partners.",
    "url": "https://warnell.uga.edu/job/phd-research-assistantships-at-clemson-university-fish-movement-and-habitat-model/",
    "sources": [
-    "UGA Warnell Job Board"
+    "UGA Warnell Job Board",
+    "Web search"
    ],
    "first_seen": "2026-12-07",
    "last_checked": "2026-12-07",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://warnell.uga.edu/job-type/assistantship"
+   ]
+  },
+  {
+   "id": "80d7272eaa52",
+   "title": "Graduate students in aquatic ecology and environmental change",
+   "university": "University of Calgary",
+   "department": "Loewen Ecology Lab",
+   "advisor": "Charlie Loewen",
+   "city": "Calgary",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "Graduate (unspecified)",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "aquatic ecology",
+    "phytoplankton",
+    "zooplankton",
+    "urban ponds"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Sign up on ApplyKite to view and apply.",
+   "summary": "Two graduate students are needed to join the Loewen Ecology Lab to study aquatic ecology and environmental change in urban ponds. Projects focus on phytoplankton, harmful cyanobacterial blooms, and zooplankton ecology.",
+   "url": "https://www.applykite.com/search/positions/master/canada/environmental-science",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-06",
+   "last_checked": "2026-12-09",
+   "checked_by": "AI",
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/en-pk/search/positions/phd/canada/biology",
+    "https://www.applykite.com/search/positions/phd/canada/biology"
+   ]
   },
   {
    "id": "e6f136f03bbd",
@@ -3725,7 +4260,10 @@
    "first_seen": "2026-12-06",
    "last_checked": "2026-12-06",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/biotechnology"
+   ]
   },
   {
    "id": "759bee40f137",
@@ -4627,47 +5165,6 @@
    "confidence": 1.0
   },
   {
-   "id": "80d7272eaa52",
-   "title": "Graduate students in aquatic ecology and environmental change",
-   "university": "University of Calgary",
-   "department": "Loewen Ecology Lab",
-   "advisor": "Charlie Loewen",
-   "city": "Calgary",
-   "state": "Alberta",
-   "country": "Canada",
-   "category": "main",
-   "degree": "Graduate (unspecified)",
-   "field": "Wildlife & Fisheries",
-   "topics": [
-    "aquatic ecology",
-    "phytoplankton",
-    "zooplankton",
-    "urban ponds"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "Sign up on ApplyKite to view and apply.",
-   "summary": "Two graduate students are needed to join the Loewen Ecology Lab to study aquatic ecology and environmental change in urban ponds. Projects focus on phytoplankton, harmful cyanobacterial blooms, and zooplankton ecology.",
-   "url": "https://www.applykite.com/search/positions/master/canada/environmental-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-06",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/en-pk/search/positions/phd/canada/biology",
-    "https://www.applykite.com/search/positions/phd/canada/biology"
-   ]
-  },
-  {
    "id": "a2b7bceeb59d",
    "title": "PhD Student in Agricultural Robotics and Sensing",
    "university": "North Carolina State University",
@@ -4879,6 +5376,46 @@
    "last_checked": "2026-12-06",
    "checked_by": "AI",
    "confidence": 1.0
+  },
+  {
+   "id": "210c4a627fde",
+   "title": "PhD Assistantship in Remote Sensing and Geospatial Analysis",
+   "university": "University of Arkansas at Monticello",
+   "department": "College of Forestry, Agriculture and Natural Resources",
+   "advisor": "Hamdi A. Zurqani",
+   "city": "Monticello",
+   "state": "Arkansas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "Remote Sensing",
+    "GeoAI",
+    "Wetlands",
+    "Hydrology"
+   ],
+   "funding_status": "Funded",
+   "funding": "The project is approved for funding; specific stipend and tuition details are not provided.",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Interested applicants should contact Hamdi A. Zurqani.",
+   "summary": "This PhD position focuses on using remote sensing, GeoAI, and Google Earth Engine to study how climate extremes impact wetlands and hydrology. The student will work within an interdisciplinary team on a USGS-funded project at the College of Forestry, Agriculture and Natural Resources.",
+   "url": "https://www.applykite.com/positions/phd-assistantships-and-postdoctoral-research-associate-positions-in-remote-sensing-geoai-wetlands-waterfowl-modeling-and-climate-adaptation-5dhbh00ug1",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-05",
+   "last_checked": "2026-12-09",
+   "checked_by": "AI",
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/remote-sensing"
+   ]
   },
   {
    "id": "b777b18fc7af",
@@ -5404,46 +5941,6 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.applykite.com/search/positions/phd/united-states/computer-vision"
-   ]
-  },
-  {
-   "id": "210c4a627fde",
-   "title": "PhD Assistantship in Remote Sensing and Geospatial Analysis",
-   "university": "University of Arkansas at Monticello",
-   "department": "College of Forestry, Agriculture and Natural Resources",
-   "advisor": "Hamdi A. Zurqani",
-   "city": "Monticello",
-   "state": "Arkansas",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Remote Sensing, GIS & Data Science",
-   "topics": [
-    "Remote Sensing",
-    "GeoAI",
-    "Wetlands",
-    "Hydrology"
-   ],
-   "funding_status": "Funded",
-   "funding": "The project is approved for funding; specific stipend and tuition details are not provided.",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Interested applicants should contact Hamdi A. Zurqani.",
-   "summary": "This PhD position focuses on using remote sensing, GeoAI, and Google Earth Engine to study how climate extremes impact wetlands and hydrology. The student will work within an interdisciplinary team on a USGS-funded project at the College of Forestry, Agriculture and Natural Resources.",
-   "url": "https://www.applykite.com/positions/phd-assistantships-and-postdoctoral-research-associate-positions-in-remote-sensing-geoai-wetlands-waterfowl-modeling-and-climate-adaptation-5dhbh00ug1",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-05",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 1.0,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/remote-sensing"
    ]
   },
   {
@@ -6342,7 +6839,10 @@
    "first_seen": "2026-12-04",
    "last_checked": "2026-12-04",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/biotechnology"
+   ]
   },
   {
    "id": "7ec3973b7031",
@@ -6380,6 +6880,7 @@
    "checked_by": "AI",
    "confidence": 0.95,
    "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/biotechnology",
     "https://www.applykite.com/search/positions/phd/united-states/food-science",
     "https://www.applykite.com/search/positions/phd/united-states/microbiology"
    ]
@@ -6895,6 +7396,7 @@
    "checked_by": "AI",
    "confidence": 0.95,
    "also_at": [
+    "https://www.applykite.com/search/positions/master/united-states/geology",
     "https://www.applykite.com/search/positions/phd/united-states/analytical-chemistry"
    ]
   },
@@ -7715,46 +8217,9 @@
    ]
   },
   {
-   "id": "4a4ea7644965",
-   "title": "PhD Student Opportunities in Plant-Nematode-Microbe Interactions",
-   "university": "Purdue University",
-   "department": "Plant Nematology Lab",
-   "advisor": "Dr. Lei Zhang",
-   "city": "West Lafayette",
-   "state": "Indiana",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Plant Pathology, Entomology & Weed Science",
-   "topics": [
-    "Nematology",
-    "Plant pathology",
-    "Microbe interactions",
-    "Biological control"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "Review begins immediately and continue until filled",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Candidates should email a CV and a cover letter that summarizes research interests to Dr. Lei Zhang.",
-   "summary": "The Plant Nematology Lab at Purdue University is seeking a Ph.D. student to research plant-nematode-microbe interactions, nematode biology, and sustainable management strategies. The successful candidate will investigate molecular mechanisms of nematode development or biological control in root-knot and soybean cyst nematodes.",
-   "url": "https://jobs.apsnet.org/job/postdoc-and-phd-student-opportunities-in-plant-nematode-microbe-interactions-at-purdue-university-west-lafayette-indiana-1652",
-   "sources": [
-    "APS Plant Pathology Jobs"
-   ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
-   "checked_by": "AI",
-   "confidence": 1.0
-  },
-  {
    "id": "0629fb509075",
    "title": "PhD Student in Global Watershed Hydrologic Function",
-   "university": "University of British Columbia",
+   "university": "The University of British Columbia",
    "department": "",
    "advisor": "Ali Ameli",
    "city": "Vancouver",
@@ -7763,44 +8228,49 @@
    "category": "main",
    "degree": "PhD",
    "field": "Water, Hydrology & Watersheds",
-   "topics": [],
+   "topics": [
+    "watershed hydrology",
+    "hydrologic function",
+    "global watersheds",
+    "watershed management"
+   ],
    "funding_status": "Funded",
-   "funding": "",
+   "funding": "Fully funded",
    "stipend": "",
-   "tuition": "Not stated",
+   "tuition": "Covered",
    "deadline": "",
    "deadline_note": "",
    "start_term": "Fall 2027",
    "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The student will investigate global watershed hydrologic function across forested, mountainous, wetland, agricultural, and urban watersheds. The research combines various landscape analyses to understand water collection, storage, and release over time.",
+   "how_to_apply": "Contact Dr. Ali Ameli with application materials.",
+   "summary": "The doctoral project investigates global watershed hydrologic function, examining how watersheds collect, store, and release water across various landscapes. The student will study global patterns in hydrologic function across forested, mountainous, wetland, agricultural, and urban watersheds.",
    "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-10",
    "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/canada/agriculture",
-    "https://www.applykite.com/search/positions/phd/canada/data-science",
-    "https://www.owlindex.com/service-explorer/phd-explorer/details/c15e4f24-cc53-408f-bcb6-5e653008395c"
-   ]
+   "confidence": 0.95
   },
   {
-   "id": "e15d7fa185ba",
-   "title": "PhD Students in Scan-to-BIM-to-Digital Twin for Climate-Resilient Infrastructure",
+   "id": "12ee43ed771c",
+   "title": "PhD Student in Climate-Resilient Infrastructure Systems",
    "university": "Concordia University",
-   "department": "Department of Building, Civil, and Environmental Engineering (BCEE)",
+   "department": "",
    "advisor": "Chih-Shen (Stephen) Cheng",
-   "city": "",
+   "city": "Montreal",
    "state": "Quebec",
    "country": "Canada",
    "category": "main",
    "degree": "PhD",
    "field": "Water, Hydrology & Watersheds",
-   "topics": [],
+   "topics": [
+    "flood modeling",
+    "climate resilience",
+    "artificial intelligence",
+    "infrastructure"
+   ],
    "funding_status": "Funded",
    "funding": "",
    "stipend": "",
@@ -7809,48 +8279,19 @@
    "deadline_note": "",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Two students will work at the intersection of sensing, artificial intelligence, flood modeling, and uncertainty quantification. The research supports assessing flood impacts on buildings and power infrastructure.",
+   "how_to_apply": "Contact Dr. Chih-Shen (Stephen) Cheng for application details.",
+   "summary": "Students will advance research on Scan-to-BIM-to-Digital Twin and uncertainty-aware methods for climate-resilient infrastructure systems. The work sits at the intersection of sensing, artificial intelligence, flood modeling, and uncertainty quantification to assess flood impacts on infrastructure.",
    "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-10",
    "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "6246d6821475",
-   "title": "Freshwater Science Graduate Positions",
-   "university": "University of British Columbia",
-   "department": "",
-   "advisor": "",
-   "city": "Vancouver",
-   "state": "British Columbia",
-   "country": "Canada",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Wildlife & Fisheries",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "CAD $40,000/year for 4 years for PhD students and CAD $20,000/year for 2 years for MSc students",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Open to international applicants",
-   "how_to_apply": "",
-   "summary": "Students will conduct research on themes including freshwater ecology, climate change, eDNA, invasive species, and water security. The positions are based at UBC Vancouver.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
-   "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/master/canada/remote-sensing"
+   ]
   },
   {
    "id": "20743663eaed",
@@ -7890,6 +8331,7 @@
    "also_at": [
     "https://www.applykite.com/en-cn/search/positions/phd/united-states/agriculture",
     "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
+    "https://www.applykite.com/search/positions/master/united-states/biotechnology",
     "https://www.applykite.com/search/positions/phd/united-states/agriculture"
    ]
   },
@@ -8503,44 +8945,12 @@
    "confidence": 0.9
   },
   {
-   "id": "884b40bacf77",
-   "title": "PhD students for climate-resilient infrastructure systems",
-   "university": "Concordia University",
-   "department": "",
-   "advisor": "Dr. Chih-Shen (Stephen) Cheng",
-   "city": "",
-   "state": "Quebec",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Climate, Carbon & Environmental Science",
-   "topics": [],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Two PhD positions are available to advance research on uncertainty-aware methods for climate-resilient infrastructure systems at the intersection of sensing and artificial intelligence. Students will support the assessment of flood impacts on buildings and power infrastructure.",
-   "url": "https://www.applykite.com/search/positions/master/canada/remote-sensing",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
    "id": "8076461106d4",
    "title": "LCRI — Lake Champlain Long-Term Monitoring Graduate Assistant",
    "university": "State University of New York at Plattsburgh",
    "department": "Natural Resources & Ecology",
    "advisor": "",
-   "city": "Plattsburgh",
+   "city": "",
    "state": "New York",
    "country": "United States",
    "category": "main",
@@ -8548,23 +8958,23 @@
    "field": "Water, Hydrology & Watersheds",
    "topics": [],
    "funding_status": "Funded",
-   "funding": "In-state tuition scholarship and a stipend",
+   "funding": "",
    "stipend": "",
    "tuition": "Covered",
    "deadline": "",
-   "deadline_note": "Rolling basis until filled",
-   "start_term": "Fall 2027",
+   "deadline_note": "",
+   "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "Complete your graduate admissions application and indicate your desired graduate assistantship position when requested on the form.",
-   "summary": "This graduate assistantship supports long-term ecological monitoring and water quality research on Lake Champlain through the LCRI. The position offers professional experience combined with tuition compensation and a stipend.",
+   "how_to_apply": "",
+   "summary": "This graduate assistantship involves participating in long-term environmental monitoring of Lake Champlain. The student will gain hands-on experience in water quality research and ecological data collection.",
    "url": "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-10",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.95
   },
   {
    "id": "e0b1339e5364",
@@ -8572,7 +8982,7 @@
    "university": "State University of New York at Plattsburgh",
    "department": "Natural Resources & Ecology",
    "advisor": "",
-   "city": "Plattsburgh",
+   "city": "",
    "state": "New York",
    "country": "United States",
    "category": "main",
@@ -8580,65 +8990,29 @@
    "field": "Water, Hydrology & Watersheds",
    "topics": [],
    "funding_status": "Funded",
-   "funding": "In-state tuition scholarship and a stipend",
+   "funding": "",
    "stipend": "",
    "tuition": "Covered",
    "deadline": "",
-   "deadline_note": "Rolling basis until filled",
-   "start_term": "Fall 2027",
+   "deadline_note": "",
+   "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "Complete your graduate admissions application and indicate your desired graduate assistantship position when requested on the form.",
-   "summary": "This graduate assistantship involves water quality research projects and monitoring activities managed by the Natural Resources and Ecology department. The role provides educational value alongside an in-state tuition scholarship and financial stipend.",
+   "how_to_apply": "",
+   "summary": "This research assistantship focuses on studying water quality issues and watershed management. The student will assist with field sampling, laboratory analyses, and hydrological data interpretation.",
    "url": "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-10",
    "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "b920c51a494a",
-   "title": "Graduate Research Assistantship in Aquatic Sciences",
-   "university": "Grand Valley State University",
-   "department": "Biology / Annis Water Resources Institute",
-   "advisor": "Stuart Jones",
-   "city": "Muskegon",
-   "state": "Michigan",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [
-    "aquatic sciences",
-    "freshwater research",
-    "biology"
-   ],
-   "funding_status": "Funded",
-   "funding": "Generous 12-month stipend that is eligible for annual renewal.",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Visit the AWRI graduate studies website for more information on the application process.",
-   "summary": "Graduate research assistantships are available for students pursuing a Master of Science degree in Biology with an emphasis in aquatic sciences. Students will assist with ongoing water resource research projects at the Annis Water Resources Institute in addition to completing their thesis research.",
-   "url": "https://www.gvsu.edu/wri",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
-   "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.95
   },
   {
    "id": "c296b9e6de87",
    "title": "Fully Funded PhD Position in Remote Sensing, GIS and Boreal Forest Restoration",
    "university": "University of Calgary",
-   "department": "",
+   "department": "Applied Geospatial Research Group",
    "advisor": "",
    "city": "Calgary",
    "state": "Alberta",
@@ -8649,63 +9023,28 @@
    "topics": [
     "Remote Sensing",
     "GIS",
-    "Boreal Forest Restoration",
-    "LiDAR"
+    "Forest Restoration",
+    "Boreal Forest",
+    "Python or R"
    ],
    "funding_status": "Funded",
    "funding": "PhD students receive C$33,000 per year for four years.",
    "stipend": "C$33,000 per year",
    "tuition": "Not stated",
    "deadline": "",
-   "deadline_note": "Applications are reviewed until the positions are filled.",
+   "deadline_note": "Open until filled",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "Review the prospective-students information at the BERA Project website and apply for the PhD position.",
-   "summary": "This PhD project focuses on boreal forest recovery and restoration following industrial disturbance using drone-based data, LiDAR, and GIS. The research combines computational and field-based work involving geospatial methods, programming, and fieldwork in demanding conditions.",
+   "how_to_apply": "Review the prospective-students information at the BERA Project website and apply for the relevant PhD position.",
+   "summary": "The student will pursue a PhD focusing on boreal forest recovery and restoration following industrial disturbance using remote sensing and GIS methods. The project combines computational data analysis with fieldwork in demanding conditions.",
    "url": "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-10",
    "checked_by": "AI",
    "confidence": 1.0
-  },
-  {
-   "id": "07765d4c713a",
-   "title": "Water Prediction Innovators Summer Institute Student Fellow",
-   "university": "University of Alabama",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Alabama",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [
-    "water prediction",
-    "hydrology",
-    "watershed science"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "2027-01-12",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Graduate student fellows work in teams with peers from across the country on water prediction research, building professional skills and a national network. The program is hosted by CUAHSI and the University of Alabama and supported by CIROH.",
-   "url": "https://www.cuahsi.org/community/news/cuahsi-e-newsletter-november-2026",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
-   "checked_by": "AI",
-   "confidence": 0.95
   },
   {
    "id": "f3741fac0577",
@@ -8782,41 +9121,44 @@
    "confidence": 0.95
   },
   {
-   "id": "8b4b8839a4e1",
-   "title": "MSc in Remote Sensing and Wildfire",
-   "university": "University of Victoria",
-   "department": "Department of Geography",
-   "advisor": "",
-   "city": "Victoria",
-   "state": "British Columbia",
+   "id": "125408c4ca30",
+   "title": "PhD opportunity in marine ecology",
+   "university": "Universite du Quebec",
+   "department": "Institut des sciences de la mer de Rimouski",
+   "advisor": "Fanny Noisette",
+   "city": "Rimouski",
+   "state": "Quebec",
    "country": "Canada",
    "category": "main",
-   "degree": "MS",
-   "field": "Remote Sensing, GIS & Data Science",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
    "topics": [
-    "Remote Sensing",
-    "GIS",
-    "Forest Ecology",
-    "Wildfire Science"
+    "marine ecology",
+    "kelp forests",
+    "climate change",
+    "Northwest Atlantic"
    ],
-   "funding_status": "Funded",
-   "funding": "Covers tuition, living, and research expenses for a full time Masters.",
+   "funding_status": "Not stated",
+   "funding": "",
    "stipend": "",
-   "tuition": "Covered",
-   "deadline": "2026-11-15",
-   "deadline_note": "Deadline November 15, 2026",
-   "start_term": "Fall 2027",
-   "international": "Open to international applicants",
-   "how_to_apply": "Submit an application form, CV, academic transcripts, and a statement of research interest by visiting the application link.",
-   "summary": "The successful master's student will join the Remote Sensing & AI Lab to map and quantify wildfire severity using satellite time series and LiDAR data. The research aims to understand how wildfires impact forest structure and combine spatial data analysis with forest ecology.",
-   "url": "https://www.scholarshipregion.com/university-of-victoria-masters-scholarship",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Sign up on ApplyKite to view and apply.",
+   "summary": "This PhD opportunity at ISMER-UQAR investigates how kelp forests evolve in the Northwest Atlantic under a changing climate. The project combines field-based ecological experiments with large-scale comparative analyses and modeling.",
+   "url": "https://www.applykite.com/search/positions/master/canada/environmental-science",
    "sources": [
     "Web search"
    ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-03",
+   "first_seen": "2026-12-02",
+   "last_checked": "2026-12-09",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/canada/environmental-science"
+   ]
   },
   {
    "id": "d0375ca1221a",
@@ -8961,46 +9303,6 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.applykite.com/search/positions/master/canada/environmental-science"
-   ]
-  },
-  {
-   "id": "125408c4ca30",
-   "title": "PhD opportunity in marine ecology",
-   "university": "Universite du Quebec",
-   "department": "Institut des sciences de la mer de Rimouski",
-   "advisor": "Fanny Noisette",
-   "city": "Rimouski",
-   "state": "Quebec",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Wildlife & Fisheries",
-   "topics": [
-    "marine ecology",
-    "kelp forests",
-    "climate change",
-    "Northwest Atlantic"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Sign up on ApplyKite to view and apply.",
-   "summary": "This PhD opportunity at ISMER-UQAR investigates how kelp forests evolve in the Northwest Atlantic under a changing climate. The project combines field-based ecological experiments with large-scale comparative analyses and modeling.",
-   "url": "https://www.applykite.com/search/positions/master/canada/environmental-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-02",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/canada/environmental-science"
    ]
   },
   {
@@ -9531,6 +9833,7 @@
    "also_at": [
     "https://www.applykite.com/search/positions/master/all/ecology",
     "https://www.applykite.com/search/positions/master/all/freshwater-ecology",
+    "https://www.applykite.com/search/positions/master/united-states/geology",
     "https://www.applykite.com/search/positions/master/united-states/medical-science",
     "https://www.ecophys-jobs.org/grad.html"
    ]
@@ -10286,38 +10589,6 @@
    ]
   },
   {
-   "id": "b2fc5360c2eb",
-   "title": "PhD Student in Remote Sensing of Boreal Forest Recovery",
-   "university": "University of Calgary",
-   "department": "Department of Geography",
-   "advisor": "",
-   "city": "Calgary",
-   "state": "Alberta",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Remote Sensing, GIS & Data Science",
-   "topics": [],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "2027-01-30",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "Visit the full job posting link for application details.",
-   "summary": "The PhD student will develop novel methods to assess vegetation recovery on seismic lines and other industrial disturbances using drones and piloted aircraft data. Fieldwork in remote boreal forests and peatlands of northeastern Alberta is required.",
-   "url": "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
-   "sources": [
-    "UGA Warnell Job Board"
-   ],
-   "first_seen": "2026-11-30",
-   "last_checked": "2026-12-07",
-   "checked_by": "AI",
-   "confidence": 1.0
-  },
-  {
    "id": "037341ea6e99",
    "title": "MSc Student in Remote Sensing of Boreal Forest Recovery",
    "university": "University of Calgary",
@@ -10344,6 +10615,41 @@
    "sources": [
     "UGA Warnell Job Board",
     "Web search"
+   ],
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-12-07",
+   "checked_by": "AI",
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7"
+   ]
+  },
+  {
+   "id": "b2fc5360c2eb",
+   "title": "PhD Student in Remote Sensing of Boreal Forest Recovery",
+   "university": "University of Calgary",
+   "department": "Department of Geography",
+   "advisor": "",
+   "city": "Calgary",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "2027-01-30",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Visit the full job posting link for application details.",
+   "summary": "The PhD student will develop novel methods to assess vegetation recovery on seismic lines and other industrial disturbances using drones and piloted aircraft data. Fieldwork in remote boreal forests and peatlands of northeastern Alberta is required.",
+   "url": "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
+   "sources": [
+    "UGA Warnell Job Board"
    ],
    "first_seen": "2026-11-30",
    "last_checked": "2026-12-07",
@@ -11954,6 +12260,7 @@
    "checked_by": "AI",
    "confidence": 1.0,
    "also_at": [
+    "https://sevenseasmedia.org/job/graduate-student-opportunities-in-freshwater-science-msc-and-phd-positions",
     "https://www.applykite.com/en-pk/search/positions/phd/canada/biology"
    ]
   },
@@ -12790,7 +13097,10 @@
    "first_seen": "2026-11-28",
    "last_checked": "2026-12-07",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://warnell.uga.edu/job-type/assistantship"
+   ]
   }
  ]
 }
