@@ -1,4 +1,4 @@
-"""Offline tests for the weekly email (no internet, no Buttondown)."""
+"""Offline tests for the weekly email (no internet, no Kit)."""
 import unittest
 from datetime import date
 
@@ -31,6 +31,24 @@ class WeeklyEmailTests(unittest.TestCase):
         _, body = n.build([(n.SITES[0], [pos(i) for i in range(20)])], TODAY)
         self.assertEqual(body.count("<li"), n.MAX_PER_SECTION)
         self.assertIn("See all 20", body)
+
+
+class KitSendTests(unittest.TestCase):
+    def test_send_schedules_with_classic_template(self):
+        from unittest import mock
+        got = mock.Mock(status_code=200, json=lambda: {"email_templates": [{"id": 7, "name": "Classic"}]})
+        got.raise_for_status = lambda: None
+        posted = mock.Mock(status_code=201, json=lambda: {"broadcast": {"id": 99}})
+        with mock.patch.object(n.requests, "get", return_value=got), \
+                mock.patch.object(n.requests, "post", return_value=posted) as post:
+            self.assertEqual(n.send("S", "<p>B</p>", "key", draft=False), "99")
+            self.assertEqual(n.send("S", "<p>B</p>", "key", draft=True), "99")
+        sent, draft = post.call_args_list[0].kwargs["json"], post.call_args_list[1].kwargs["json"]
+        self.assertEqual(post.call_args.kwargs["headers"], {"X-Kit-Api-Key": "key"})
+        self.assertEqual(sent["email_template_id"], 7)
+        self.assertFalse(sent["public"])
+        self.assertIsNotNone(sent["send_at"])
+        self.assertIsNone(draft["send_at"])
 
 
 if __name__ == "__main__":

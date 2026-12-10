@@ -1,12 +1,13 @@
-"""Weekly email: new funded positions from both trackers, sent through Buttondown.
+"""Weekly email: new funded positions from both trackers, sent through Kit (kit.com).
 
 Run by .github/workflows/newsletter.yml every Friday morning. One email, two sections:
   * Forestry, wildlife, agriculture & natural resources (this site's data/listings.json)
   * Engineering (read from the engineering site's public data/listings.json)
-Uses no Gemini and no Tavily. Needs the BUTTONDOWN_API_KEY secret (a key with Emails read & write + Sending enabled).
+Uses no Gemini and no Tavily. Needs the KIT_API_KEY secret (a Kit v4 API key).
+Kit's "Classic" email template adds the unsubscribe link and the mailing address (Kit Settings -> Email).
 
     python -m pipeline.newsletter --preview     print the email, send nothing
-    python -m pipeline.newsletter --draft       save it as a draft in Buttondown (to look at it there)
+    python -m pipeline.newsletter --draft       save it as a draft in Kit (to look at it there)
     python -m pipeline.newsletter               send it (skips if one went out in the last 6 days)
     python -m pipeline.newsletter --force       send even if one went out recently
 """
@@ -25,7 +26,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 LISTINGS = ROOT / "data" / "listings.json"
 RECORD = ROOT / "data" / "newsletter.json"
-API = "https://api.buttondown.com/v1/emails"
+API = "https://api.kit.com/v4"
 
 SITES = [
     {"name": "Forestry, wildlife, agriculture & natural resources", "short": "🌲 Forestry, agriculture & natural resources",
@@ -36,8 +37,6 @@ SITES = [
 DAYS = 7              # "new this week" = first seen in the last 7 days
 MAX_PER_SECTION = 5   # the rest are one click away on the website
 GAP_DAYS = 6          # never two weekly emails within 6 days
-# Postal address shown at the bottom of every email (required by US anti-spam rules for bulk email)
-MAILING_ADDRESS = "Babarmahal-11, Kathmandu 44600, Nepal"
 
 
 def today_et() -> date:
@@ -97,23 +96,48 @@ def build(sections: list[tuple[dict, list[dict]]], today: date) -> tuple[str, st
                      + "</ul>")
         parts.append(f'<p style="margin:6px 0 0"><a href="{site["url"]}" style="color:#1e6b4e">See all {len(picks)} →</a></p>')
     parts.append('<p style="margin-top:28px">Know someone looking for a funded MS or PhD? Forward this email.</p>')
-    parts.append(f'<p style="color:#8a958f;font-size:12px">{esc(MAILING_ADDRESS)}</p>')
     return subject, "\n".join(parts)
 
 
-def send(subject: str, body: str, key: str, draft: bool) -> str:
-    headers = {"Authorization": f"Token {key}", "X-Buttondown-Live-Dangerously": "true"}
-    payload = {"subject": subject, "body": body, "status": "draft" if draft else "about_to_send"}
-    r = requests.post(API, json=payload, headers=headers, timeout=60)
+def classic_template(key: str) -> int | None:
+    """Kit's "Classic" template adds the unsubscribe link and mailing address around our content."""
+    try:
+        r = requests.get(f"{API}/email_templates", headers={"X-Kit-Api-Key": key}, timeout=30)
+        r.raise_for_status()
+        templates = r.json().get("email_templates", [])
+    except (requests.RequestException, ValueError):
+        return None
+    for t in templates:
+        if (t.get("name") or "").lower() == "classic":
+            return t.get("id")
+    return None   # Kit then uses the account's default template
+
+
+def send(subject: str, body: str, key: str, draft: bool, preview: str = "") -> str:
+    now = datetime.now(ZoneInfo("UTC"))
+    payload = {
+        "subject": subject,
+        "preview_text": preview or subject,
+        "content": body,
+        "description": f"Weekly positions email {now:%Y-%m-%d}",
+        "public": False,
+        "published_at": now.isoformat(timespec="seconds"),
+        # Kit sends scheduled broadcasts: a few minutes ahead = right away. None = save as a draft.
+        "send_at": None if draft else (now + timedelta(minutes=5)).isoformat(timespec="seconds"),
+    }
+    template = classic_template(key)
+    if template:
+        payload["email_template_id"] = template
+    r = requests.post(f"{API}/broadcasts", json=payload, headers={"X-Kit-Api-Key": key}, timeout=60)
     if r.status_code >= 400:
-        raise RuntimeError(f"Buttondown said {r.status_code}: {r.text[:300]}")
-    return r.json().get("id", "")
+        raise RuntimeError(f"Kit said {r.status_code}: {r.text[:300]}")
+    return str((r.json().get("broadcast") or {}).get("id", ""))
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--preview", action="store_true", help="print the email, send nothing")
-    ap.add_argument("--draft", action="store_true", help="save it as a draft in Buttondown")
+    ap.add_argument("--draft", action="store_true", help="save it as a draft in Kit")
     ap.add_argument("--force", action="store_true", help="send even if one went out recently")
     a = ap.parse_args(argv)
 
@@ -130,19 +154,21 @@ def main(argv=None) -> int:
         print("[EMAIL] no new positions this week - nothing sent.")
         return 0
     subject, body = build(sections, today)
+    first = next((p[0].get("title", "") for _, p in sections if p), "")
+    preview = f"Closing soon: {first}"[:140] if first else subject
     if a.preview:
         print(subject + "\n\n" + body)
         return 0
-    key = os.environ.get("BUTTONDOWN_API_KEY", "").strip()
+    key = os.environ.get("KIT_API_KEY", "").strip()
     if not key:
-        print("[EMAIL] BUTTONDOWN_API_KEY is not set - nothing sent.")
+        print("[EMAIL] KIT_API_KEY is not set - nothing sent.")
         return 1
-    email_id = send(subject, body, key, draft=a.draft)
+    email_id = send(subject, body, key, draft=a.draft, preview=preview)
     status = "draft" if a.draft else "sent"
     record["sent"] = ([{"date": today.isoformat(), "status": status, "id": email_id, "positions": total}]
                       + record["sent"])[:100]
     RECORD.write_text(json.dumps(record, indent=1), encoding="utf-8")
-    print(f"[EMAIL] {status}: {subject} (Buttondown id {email_id})")
+    print(f"[EMAIL] {status}: {subject} (Kit broadcast id {email_id})")
     return 0
 
 
