@@ -1,14 +1,14 @@
 name: Weekly email
 
-# Every Friday morning: one email with the past week's new positions from both trackers, sent through Buttondown.
-# Uses no Gemini or Tavily. Needs the BUTTONDOWN_API_KEY secret.
+# Every Friday morning: one email with the past week's new positions from both trackers, sent through Kit (kit.com).
+# Uses no Gemini or Tavily. Needs the KIT_API_KEY secret.
 on:
   schedule:
     - cron: "7 13 * * 5"     # Fridays 13:07 UTC = about 8:07 am US Eastern in winter (9:07 am in summer)
   workflow_dispatch:
     inputs:
       mode:
-        description: "draft = save in Buttondown to look at first; send = send to subscribers now"
+        description: "draft = save in Kit to look at first; send = send to subscribers now"
         type: choice
         options: [draft, send]
         default: draft
@@ -33,7 +33,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Make and send the weekly email
         env:
-          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
         run: |
           if [ "${{ github.event.inputs.mode }}" = "draft" ]; then
             python -m pipeline.newsletter --draft
