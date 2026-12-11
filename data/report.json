@@ -1,23 +1,23 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 358,
- "minutes": 5.0,
+ "listings": 359,
+ "minutes": 5.7,
  "stats": {
-  "opened": 65,
-  "unchanged": 0,
-  "ai_checks": 39,
+  "opened": 88,
+  "unchanged": 5,
+  "ai_checks": 45,
   "rule_checks": 0,
-  "published_pages": 15,
-  "rejected_pages": 24,
-  "fetch_errors": 26,
+  "published_pages": 18,
+  "rejected_pages": 27,
+  "fetch_errors": 38,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 133
+   "candidates": 137
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -126,14 +126,15 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 105,
+   "candidates": 104,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: Full time, funded MSc position at University of Toronto: com",
-  "low confidence (0.30): Master's thesis position in Distributed and Federated AI for",
-  "low confidence (0.40): ILRI MSc. Graduate Fellowship: Restoration of Livestock Serv"
+  "low confidence (0.20): PhD Position in Urban Trees and Solar",
+  "off-topic: Fully Funded PhD Opportunity in Edge Intelligence",
+  "low confidence (0.20): PhD Stipend in Satellite Monitoring of Forest Drought Stress",
+  "off-topic: Graduate Studies in Chemistry and Biochemistry"
  ]
 }

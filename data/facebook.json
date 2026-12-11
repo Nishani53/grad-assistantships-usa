@@ -22,7 +22,6 @@
   "https://eeb.uconn.edu/2026/12/04/ms-student-position-in-the-ecology-and-evolution-of-thermal-seasonal-physiology/",
   "https://ffgs.ifas.ufl.edu/jobs/Assistantship-Student",
   "https://findajob.agu.org/jobs/earth-and-space-science-informatics",
-  "https://findajob.agu.org/jobs/global-environmental-change",
   "https://findajob.agu.org/jobs/student-graduate",
   "https://findajob.agu.org/jobs/student-graduate/north-america",
   "https://fireecology.org/jobs-posts/category/Utah",
@@ -73,7 +72,6 @@
   "https://nrsm.umn.edu/",
   "https://oceanpolicy.stanford.edu/team",
   "https://olathe.k-state.edu/research/urban-food/employment/",
-  "https://ornithologyexchange.org/jobs/board/graduate-positions/msc-student-to-help-conduct-research-projects-in-avian-conservation-and-ecology-r23092",
   "https://pathabroad.africa/agriculture-opportunities",
   "https://phdfinder.com/2026/11/06/canada-msc-position-in-tectonic-geology-at-brock-university",
   "https://phdfinder.com/2026/11/14/canada-msc-phd-position-in-environmental-chemistry-at-trent-university",
@@ -107,10 +105,10 @@
   "https://www.applykite.com/search/positions/master/united-states/freshwater-ecology",
   "https://www.applykite.com/search/positions/master/united-states/geology",
   "https://www.applykite.com/search/positions/master/united-states/medical-science",
+  "https://www.applykite.com/search/positions/master/united-states/spatial-analysis",
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
   "https://www.applykite.com/search/positions/phd/canada/chemistry",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
-  "https://www.applykite.com/search/positions/phd/canada/environmental-science",
   "https://www.applykite.com/search/positions/phd/canada/freshwater-ecology",
   "https://www.applykite.com/search/positions/phd/canada/hydrology",
   "https://www.applykite.com/search/positions/phd/canada/medical-science",
@@ -174,6 +172,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-10",
+   "positions": 4,
+   "post_id": "749483168464013_1683081600278535"
+  },
   {
    "date": "2026-12-09",
    "positions": 8,
@@ -261,6 +264,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-10",
+   "url": "https://www.applykite.com/search/positions/master/united-states/spatial-analysis",
+   "id": "591ef5976e47",
+   "university": "south dakota state university",
+   "field": "Agricultural & Resource Economics, Policy",
+   "scheduled_for": "2026-12-14T14:15:00+00:00",
+   "post_id": "1683081646945197"
+  },
+  {
+   "date": "2026-12-10",
+   "url": "https://www.applykite.com/search/positions/master/united-states/spatial-analysis",
+   "id": "6c2848cf3af1",
+   "university": "the university of iowa",
+   "field": "Remote Sensing, GIS & Data Science",
+   "scheduled_for": "2026-12-15T01:00:00+00:00",
+   "post_id": "1683081690278526"
+  },
   {
    "date": "2026-12-09",
    "url": "https://www.successtonicsblog.com/2026/11/apply-now-kansas-state-university-scholarship-2027",
@@ -479,6 +500,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-10",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1690325452465626",
+   "positions": [
+    "591ef5976e47",
+    "6c2848cf3af1",
+    "3d1cff76fe1f"
+   ]
+  },
   {
    "date": "2026-12-10",
    "slot": "evening",
