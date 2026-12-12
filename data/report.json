@@ -1,27 +1,27 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 359,
- "minutes": 5.7,
+ "listings": 372,
+ "minutes": 8.7,
  "stats": {
-  "opened": 88,
+  "opened": 128,
   "unchanged": 5,
-  "ai_checks": 45,
+  "ai_checks": 91,
   "rule_checks": 0,
-  "published_pages": 18,
-  "rejected_pages": 27,
-  "fetch_errors": 38,
+  "published_pages": 23,
+  "rejected_pages": 68,
+  "fetch_errors": 32,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 137
+   "candidates": 114
   },
   "UGA Warnell Job Board": {
    "ok": true,
-   "candidates": 12
+   "candidates": 11
   },
   "Raven's Roles (Graduate)": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "Purdue FNR Job Board": {
    "ok": true,
-   "candidates": 8
+   "candidates": 5
   },
   "APS Plant Pathology Jobs": {
    "ok": true,
@@ -126,15 +126,23 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 104,
+   "candidates": 106,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): PhD Position in Urban Trees and Solar",
-  "off-topic: Fully Funded PhD Opportunity in Edge Intelligence",
-  "low confidence (0.20): PhD Stipend in Satellite Monitoring of Forest Drought Stress",
-  "off-topic: Graduate Studies in Chemistry and Biochemistry"
+  "low confidence (0.00): PhD position in Bird Migration and Breeding Ecology",
+  "off-topic: Shooting Sports Education Center Graduate Assistant",
+  "off-topic: PhD Students in Resilient and Intelligent Manufacturing",
+  "off-topic: Master's Opportunities in Chemistry, Biochemistry, and Integ",
+  "off-topic: Graduate Student Opportunities at The Nexus Lab",
+  "off-topic: MSc or PhD in CRISPR-based Therapeutic Genome-Editing Strate",
+  "off-topic: Fully Funded MSc and PhD in Functional Genomics and Precisio",
+  "off-topic: Master’s and PhD Positions in Stem Cell Biology and Neurosci",
+  "low confidence (0.00): Plant Pathology PhD | Fungicide Resistance in Grassland Fung",
+  "off-topic: PhD student in musculoskeletal biomechanics",
+  "off-topic: Graduate positions in mucosal immunity and microbiome",
+  "low confidence (0.20): PhD Studentship: How do Invasive Non-native Species Transfor"
  ]
 }
