@@ -1,23 +1,23 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 376,
- "minutes": 4.8,
+ "listings": 377,
+ "minutes": 9.6,
  "stats": {
-  "opened": 85,
-  "unchanged": 2,
-  "ai_checks": 41,
+  "opened": 150,
+  "unchanged": 47,
+  "ai_checks": 80,
   "rule_checks": 0,
-  "published_pages": 10,
+  "published_pages": 49,
   "rejected_pages": 31,
-  "fetch_errors": 42,
+  "fetch_errors": 23,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 114
+   "candidates": 117
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -126,12 +126,18 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 115,
+   "candidates": 107,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): PhD position in operando characterization of electrochemical"
+  "off-topic: PhD Research Assistantship in Emerging Technologies",
+  "low confidence (0.50): PhD studentship in Applied Forest Management",
+  "low confidence (0.00): Graduate Assistantship in Wildlife Ecology and Conservation",
+  "off-topic: Fully Funded PhD Opportunity in Cancer Metastasis (Fall 2027",
+  "off-topic: PhD student and postdoc positions in aging and age-related d",
+  "off-topic: Funded PhDs in multi-agent AI safety, security, and privacy",
+  "low confidence (0.50): Research assistant (MSc or PhD) - Plant virus epidemiology"
  ]
 }
