@@ -34,7 +34,21 @@ jobs:
       - name: Install
         run: |
           pip install -r requirements.txt
-          which ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          # ffmpeg builds the video. Try Ubuntu's copy up to 3 times (its download server sometimes fails),
+          # then fall back to the copy that comes with the Python package imageio-ffmpeg.
+          if ! which ffmpeg >/dev/null 2>&1; then
+            for i in 1 2 3; do
+              sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break
+              echo "ffmpeg download failed (try $i), retrying in 20 seconds"; sleep 20
+            done
+          fi
+          if ! which ffmpeg >/dev/null 2>&1; then
+            echo "Using the backup ffmpeg from pip"
+            pip install imageio-ffmpeg
+            mkdir -p "$HOME/bin"
+            ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$HOME/bin/ffmpeg"
+            echo "$HOME/bin" >> "$GITHUB_PATH"
+          fi
 
       - name: Run tests
         run: python -m unittest discover -s tests -t .
