@@ -1,23 +1,23 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 362,
- "minutes": 9.2,
+ "listings": 349,
+ "minutes": 6.1,
  "stats": {
-  "opened": 113,
-  "unchanged": 1,
-  "ai_checks": 70,
+  "opened": 83,
+  "unchanged": 9,
+  "ai_checks": 48,
   "rule_checks": 0,
   "published_pages": 19,
-  "rejected_pages": 51,
-  "fetch_errors": 42,
+  "rejected_pages": 29,
+  "fetch_errors": 26,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 127
+   "candidates": 128
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -45,11 +45,11 @@
   },
   "APS Plant Pathology Jobs": {
    "ok": true,
-   "candidates": 2
+   "candidates": 1
   },
   "APS Graduate Research Jobs": {
    "ok": true,
-   "candidates": 1
+   "candidates": 0
   },
   "ECOLOG-L (Ecological Society of America list)": {
    "ok": true,
@@ -109,7 +109,7 @@
   },
   "Canadian Society of Soil Science Opportunities": {
    "ok": true,
-   "candidates": 1
+   "candidates": 2
   },
   "Entomological Society of Canada Opportunities": {
    "ok": true,
@@ -126,20 +126,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 114,
+   "candidates": 108,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.00): PhD: Understanding how soil microbial composition shapes car",
-  "off-topic: PhD Opportunity in Earthquake Engineering",
-  "low confidence (0.50): PhD: viral manipulation of caterpillar behaviour in a multid",
-  "low confidence (0.20): PhD position in modelling climate resilience and land-use ch",
-  "low confidence (0.40): Water use strategies of global tree-grass savannas during dr",
-  "low confidence (0.40): The Tropical Carbon Sink Under Rising CO2: What Climate Mode",
-  "low confidence (0.40): From flux towers to prototypes: an interpretable mixture-of-",
-  "low confidence (0.20): PhD in Forest Restoration Ecology",
-  "low confidence (0.50): MS / PhD in Ecohydrology"
+  "low confidence (0.50): Forest Remote Sensing PhD | Monitoring Selective Logging in ",
+  "off-topic: Graduate Research Assistantship",
+  "low confidence (0.50): MSc Student - Nitrogen budgeting in perennial cropping syste"
  ]
 }

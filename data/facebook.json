@@ -2,12 +2,14 @@
  "posted": [
   "https://08419069709940623050.googlegroups.com/attach/4f43cb538f62/MS_Assistantship_Forestry_Professional_Readiness_Regmi.pdf?part=0.1&vt=AF4Y-qXpFkTwncY5498h3CIFGP2hBLEeuSckg9MLFNsCdDLaYSPaFNT-gDDDqf2cbMob-V72AZeTPPUJUEFssM1KWradRF4_8VU8t-8GyBu23ZJKEt4O_EY",
   "https://academicradar.org/opportunity/1101196",
+  "https://academicradar.org/opportunity/540935",
   "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/grad-teaching-fellowship.html",
   "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/graduate-student-opportunities.html",
   "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/masters-position.html",
   "https://ag.purdue.edu/department/fnr/undergraduate/careers/job-board-list/phd-position.html",
   "https://agriopportunities.com/fully-funded-phd-graduate-research-assistantship-agriculture",
   "https://agsci.oregonstate.edu/dadmox-lab/open-positions",
+  "https://apex.wooster.edu/jobs/university-of-alaska-careers-2027-ianre-phd-student-in-plant-breeding-genetics",
   "https://applynow.co.zw/2026/11/02/ubc-funded-msc-and-phd-opportunities-2027",
   "https://artsci.tamu.edu/atmos-science/academics/prospective-students/graduate-student-opportunities-2027.html",
   "https://biology.wwu.edu/prospective-graduate-student-information",
@@ -23,12 +25,10 @@
   "https://ffgs.ifas.ufl.edu/jobs/Assistantship-Student",
   "https://findajob.agu.org/jobs/student-graduate/north-america",
   "https://fireecology.org/jobs-posts/category/Utah",
-  "https://foodsciencedaily.com/jobs/explore/jobs-for-phd-food-technology",
   "https://forest.umaine.edu/graduate-programs/available-assistantships/",
-  "https://forestry.ubc.ca/career-opportunities/2026w2-teaching-assistant-ufor-523/",
   "https://iafss.org/2026/11/phd-position-experiments-for-data-driven-fire-simulation-nyu-ignyte-lab",
-  "https://interninsider.me/internships/agriculture-and-agri-food-canada-agriculture-et-agroalimentaire-canada/msc-student-nitrogen-budgeting-in-perennial-cropping-systems-a57d76b3-73c1-4624-b3d2-8f549be33db0",
   "https://interninsider.me/internships/the-university-of-georgia/graduate-research-assistant-huang-7df7e3b5-596a-4d7d-9ab9-209606c82eab",
+  "https://jenniferraynor.com/recruitment/",
   "https://jingzhang.wordpress.ncsu.edu/opportunities/",
   "https://jobrxiv.org/job-category/phd",
   "https://jobrxiv.org/job/doctoral-student-in-biology-5",
@@ -51,7 +51,6 @@
   "https://jobs.rwfm.tamu.edu/view-job/?id=120469",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120471",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120479",
-  "https://jobs.rwfm.tamu.edu/view-job/?id=120514",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120543",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120631",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120633",
@@ -118,6 +117,7 @@
   "https://www.applykite.com/search/positions/master/canada/molecular-biology",
   "https://www.applykite.com/search/positions/master/canada/remote-sensing",
   "https://www.applykite.com/search/positions/master/canada/statistics",
+  "https://www.applykite.com/search/positions/master/united-states/biology",
   "https://www.applykite.com/search/positions/master/united-states/computer-vision",
   "https://www.applykite.com/search/positions/master/united-states/ecology",
   "https://www.applykite.com/search/positions/master/united-states/geology",
@@ -137,7 +137,6 @@
   "https://www.applykite.com/search/positions/phd/united-states/deep-learning",
   "https://www.applykite.com/search/positions/phd/united-states/epigenetics",
   "https://www.applykite.com/search/positions/phd/united-states/food-science",
-  "https://www.applykite.com/search/positions/phd/united-states/medical-science",
   "https://www.applykite.com/search/positions/phd/united-states/plant-biology",
   "https://www.clemson.edu/cafls/plant-environmental-sciences/students/assistantships.html",
   "https://www.conservation-careers.com/es/job/ph-d-graduate-research-assistantship-rangeland-ecology-cows-and-creeks-2",
@@ -156,6 +155,7 @@
   "https://www.egu.eu/jobs/8845/phd-position-in-atmospheric-chemistry-and-air-quality-measurements-university-at-albany-suny-usa",
   "https://www.egu.eu/jobs/8846/postdoctoral-research-associate-and-phd-assistantship-cluster-hiring",
   "https://www.egu.eu/jobs/8881/fully-funded-msphd-research-assistantships-in-ai-and-remote-sensing-for-water-resources",
+  "https://www.gjobs.ca/jobs/2469861",
   "https://www.gjobs.ca/jobs/2480181",
   "https://www.globalsouthopportunities.com/2026/11/01/vegetation",
   "https://www.gvsu.edu/wri",
@@ -183,6 +183,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-15",
+   "positions": 7,
+   "post_id": "749483168464013_1688668189719876"
+  },
   {
    "date": "2026-12-15",
    "positions": 12,
@@ -295,6 +300,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-15",
+   "url": "https://jenniferraynor.com/recruitment/",
+   "id": "2c1087b6b057",
+   "university": "university of wisconsin-madison",
+   "field": "Agricultural & Resource Economics, Policy",
+   "scheduled_for": "2026-12-19T14:15:00+00:00",
+   "post_id": "1688668246386537"
+  },
+  {
+   "date": "2026-12-15",
+   "url": "https://www.applykite.com/search/positions/master/united-states/biology",
+   "id": "3e9f224ec865",
+   "university": "the university of tennessee knoxville",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "scheduled_for": "2026-12-20T01:00:00+00:00",
+   "post_id": "1688668313053197"
+  },
   {
    "date": "2026-12-15",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120890",
