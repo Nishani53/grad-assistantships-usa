@@ -1,23 +1,23 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 349,
- "minutes": 6.1,
+ "listings": 354,
+ "minutes": 19.3,
  "stats": {
-  "opened": 83,
-  "unchanged": 9,
-  "ai_checks": 48,
+  "opened": 151,
+  "unchanged": 4,
+  "ai_checks": 119,
   "rule_checks": 0,
   "published_pages": 19,
-  "rejected_pages": 29,
-  "fetch_errors": 26,
+  "rejected_pages": 100,
+  "fetch_errors": 25,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 128
+   "candidates": 133
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -105,11 +105,11 @@
   },
   "Canadian Society of Zoologists Job Postings": {
    "ok": true,
-   "candidates": 12
+   "candidates": 11
   },
   "Canadian Society of Soil Science Opportunities": {
    "ok": true,
-   "candidates": 2
+   "candidates": 1
   },
   "Entomological Society of Canada Opportunities": {
    "ok": true,
@@ -126,14 +126,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 108,
+   "candidates": 97,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): Forest Remote Sensing PhD | Monitoring Selective Logging in ",
-  "off-topic: Graduate Research Assistantship",
-  "low confidence (0.50): MSc Student - Nitrogen budgeting in perennial cropping syste"
+  "low confidence (0.30): MS Positions: Ecological and environmental remote sensing, e",
+  "low confidence (0.20): PhD: Worldwide Forest Carbon Uptake Under Climate Change and",
+  "low confidence (0.20): PhD Candidate in geography with a focus on carbon storage in"
  ]
 }
