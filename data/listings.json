@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-17 11:58 EST",
- "count": 286,
- "possibly_related": 13,
- "new_this_week": 158,
+ "last_updated": "2026-12-18 11:27 EST",
+ "count": 280,
+ "possibly_related": 12,
+ "new_this_week": 151,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,442 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "d1d24f0e51a7",
+   "title": "Ph.D. Student in Autonomous Agricultural Vehicle Safety",
+   "university": "University of California, Davis",
+   "department": "",
+   "advisor": "Farzaneh Khorsandi",
+   "city": "",
+   "state": "California",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "agricultural robotics",
+    "autonomous vehicles",
+    "safety"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Farzaneh Khorsandi’s laboratory at the University of California, Davis is recruiting a Ph.D. student for research on autonomous agricultural vehicle safety. The student will investigate safety challenges associated with autonomous vehicles operating in agricultural environments.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "2d41e2e85229",
+   "title": "Presidential Fellowship PhD Student in Nitrogen Management",
+   "university": "University of Maryland Center for Environmental Science",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Maryland",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [
+    "nitrogen management",
+    "environmental sustainability"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Maryland Center for Environmental Science is offering Presidential Fellowships for motivated PhD students beginning in Fall 2027 through its Global Horizons, Local Impact initiative. The opportunity is connected with the Global Nitrogen Innovation Center for Clean Energy and the Environment, focusing on nitrogen management and environmental sustainability.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "c9bed8b07f6d",
+   "title": "PhD Student in Landscape Ecology",
+   "university": "University of Texas at El Paso",
+   "department": "Ecology and Evolutionary Biology (EEB) Program",
+   "advisor": "",
+   "city": "",
+   "state": "Texas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Ecology & Conservation",
+   "topics": [
+    "landscape ecology",
+    "remote sensing",
+    "soil ecology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Texas at El Paso Landscape Ecology Lab is considering applications for a Fall 2027 PhD student in the Ecology and Evolutionary Biology Program. The doctoral researcher will study the remote sensing of forest vegetation structure, roots, soil ecology, and ecosystem function.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "7c72aa274c07",
+   "title": "Graduate Student in Plant Virology",
+   "university": "University of Hawaiʻi",
+   "department": "",
+   "advisor": "Jing Zhou",
+   "city": "",
+   "state": "Hawaii",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "topics": [
+    "plant virology",
+    "plant pathology",
+    "plant disease"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The plant virology program at the University of Hawaiʻi is recruiting graduate students for both M.S. and Ph.D. study. The opportunity is suited to students interested in plant viruses, plant disease research, and related areas of plant biology and pathology.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "fdd248cee8f5",
+   "title": "PhD Student in AI and IoT for Agricultural Decision Support",
+   "university": "University of Florida",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Florida",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "artificial intelligence",
+    "IoT",
+    "agricultural decision support"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The Watershed Hydrology and AI Modeling Lab at the University of Florida is seeking a PhD student to work on artificial intelligence and IoT for agricultural decision support. The research integrates machine learning, remote sensing, and field monitoring with a particular emphasis on grazing lands and environmental management.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "442733d39662",
+   "title": "Fully Funded PhD Research Position in Soil and Plant Microbiomes",
+   "university": "Texas A&M University",
+   "department": "Department of Soil and Crop Sciences",
+   "advisor": "",
+   "city": "",
+   "state": "Texas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Soil Science",
+   "topics": [
+    "soil microbiome",
+    "plant microbiome",
+    "soil health"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Summer or Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Texas A&M University’s Wang Lab is inviting applications for fully funded PhD research positions beginning in Summer or Fall 2027. Students will investigate how soil and plant microbial communities can help mitigate environmental change, improve ecosystem resilience, and support global sustainability.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "9b2e5dee3bed",
+   "title": "PhD Graduate Assistantship in Agricultural Hydrology and Water Quality",
+   "university": "Michigan State University",
+   "department": "Biosystems and Agricultural Engineering",
+   "advisor": "Dr. Subhasis Giri",
+   "city": "East Lansing",
+   "state": "Michigan",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "agricultural hydrology",
+    "soil health",
+    "water quality",
+    "artificial intelligence",
+    "environmental modeling"
+   ],
+   "funding_status": "Funded",
+   "funding": "Graduate research assistantship with a $2,500 monthly stipend, full tuition support, health insurance, and funding throughout the Ph.D. program.",
+   "stipend": "$2,500 per month",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Review begins immediately and continues until filled",
+   "start_term": "August 2027",
+   "international": "Not stated",
+   "how_to_apply": "Interested candidates should email a cover letter, CV, transcripts, references, optional publications, and a research statement to Dr. Subhasis Giri.",
+   "summary": "The Hydro-Water Quality Lab at Michigan State University seeks a Ph.D. student to study the intersection of agricultural hydrology, soil health, and water quality using field data, machine learning, and environmental modeling. The student will utilize edge-of-field monitoring systems at the Kellogg Biological Station to investigate nutrient transport and management practices.",
+   "url": "https://www.cuahsi.org/job-board/phd-graduate-assistantship",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/agriculture"
+   ]
+  },
+  {
+   "id": "9fbcac2124c2",
+   "title": "PhD Student in Migratory Landbird Ecology",
+   "university": "Boreal Avian Modelling Centre",
+   "department": "",
+   "advisor": "",
+   "city": "Edmonton",
+   "state": "Alberta",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Avian Ecology",
+    "Migration",
+    "Boreal Forest",
+    "Population Trends"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This project investigates seasonal drivers of migratory landbird declines using high-resolution population density and trend products. The student will quantify changes in bird numbers across Canada's boreal forest and connect those patterns with migratory connectivity.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "d438f20ba0a3",
+   "title": "PhD Student in Tropical Community Ecology and Remote Sensing",
+   "university": "University of Guelph",
+   "department": "Department of Geography, Environment & Geomatics",
+   "advisor": "",
+   "city": "",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "Remote Sensing",
+    "Tropical Ecology",
+    "Biodiversity Conservation",
+    "Lemurs"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This interdisciplinary project investigates how macro-scale environmental variation shapes lemur species richness, occurrence, and interactions in the dry forests of Madagascar. The research combines remote sensing, tropical community ecology, and biodiversity conservation.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "bdc5c794c63e",
+   "title": "PhD Opportunity in Fire Ecology and Forest-Savanna Mosaics",
+   "university": "University of British Columbia",
+   "department": "Department of Geography",
+   "advisor": "Naomi Schwartz",
+   "city": "",
+   "state": "British Columbia",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "Fire Ecology",
+    "Forest-Savanna Mosaics",
+    "Geospatial Analysis",
+    "Southeast Asia"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This project focuses on fire ecology and forest-savanna mosaic landscapes with a regional focus on Southeast Asia. The research involves ecological processes, landscape change, geospatial analysis, and fire-related environmental research.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.95
+  },
+  {
+   "id": "bdc34091fcbf",
+   "title": "PhD Graduate Assistantship in Biological and Agricultural Engineering",
+   "university": "University of Arkansas",
+   "department": "Biological and Agricultural Engineering",
+   "advisor": "",
+   "city": "",
+   "state": "Arkansas",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [],
+   "funding_status": "Partially funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Arkansas is offering a PhD graduate assistantship in the Department of Biological and Agricultural Engineering. The exact research focus, specific project details, and funding amounts are not provided in the posting.",
+   "url": "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 0.85
+  },
+  {
+   "id": "3a5ed952f0c8",
+   "title": "Graduate Assistantship",
+   "university": "Coastal Carolina University",
+   "department": "",
+   "advisor": "Dr. Matt Grisnik",
+   "city": "Conway",
+   "state": "South Carolina",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "spotted turtles",
+    "radiotelemetry",
+    "habitat modeling",
+    "wetland ecology"
+   ],
+   "funding_status": "Funded",
+   "funding": "$1,625 per month",
+   "stipend": "$1,625 per month",
+   "tuition": "Not stated",
+   "deadline": "2027-01-09",
+   "deadline_note": "Application Deadline: 01/09/2027",
+   "start_term": "Spring 2027",
+   "international": "Not stated",
+   "how_to_apply": "Submit an application packet as a single PDF containing a letter of interest, CV, unofficial transcripts, and reference contact information to mgrisnik@coastal.edu.",
+   "summary": "The Grisnik and Parker Lab at Coastal Carolina University is seeking an M.S. student to investigate spotted turtle movement and habitat selection in the coastal plain using radiotelemetry and hydrological data. The successful candidate will develop a habitat suitability model, lead field crews, and conduct data analysis to support regional conservation planning.",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120789",
+   "sources": [
+    "Texas A&M Natural Resources Job Board"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
   {
    "id": "eb1c9d7c4558",
    "title": "PhD Students in Climate-Resilient Infrastructure Systems",
@@ -965,12 +1401,16 @@
    "summary": "The University of Wisconsin-Madison is seeking a PhD student to investigate the economics of forest conservation using remote sensing and econometric tools. The funded position provides four to five years of support including a stipend, tuition remission, and health insurance.",
    "url": "https://jenniferraynor.com/recruitment/",
    "sources": [
-    "Submitted by a visitor"
+    "Submitted by a visitor",
+    "Web search"
    ],
    "first_seen": "2026-12-16",
    "last_checked": "2026-12-16",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/agriculture"
+   ]
   },
   {
    "id": "93096a0b4949",
@@ -2533,7 +2973,10 @@
    "first_seen": "2026-12-14",
    "last_checked": "2026-12-14",
    "checked_by": "AI",
-   "confidence": 0.9
+   "confidence": 0.9,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/agriculture"
+   ]
   },
   {
    "id": "1defb8e93bb7",
@@ -4870,7 +5313,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -4907,7 +5350,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
    "confidence": 0.85
   },
@@ -4944,7 +5387,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
    "confidence": 0.9
   },
@@ -4981,303 +5424,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "21c28b6ab638",
-   "title": "PhD Student in Nanoplastic-Microbe-Plant Interactions",
-   "university": "Utah State University",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Utah",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Plant Pathology, Entomology & Weed Science",
-   "topics": [
-    "nanoplastics",
-    "microbiology",
-    "plant biology",
-    "agriculture"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Utah State University is recruiting a PhD student for a four-year funded research position beginning in Fall 2027. The project investigates nanoplastic-microbe-plant interactions and their environmental impacts in agricultural systems.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/plant-biology"
-   ]
-  },
-  {
-   "id": "875b2dcf4ac6",
-   "title": "Fully Funded PhD Position in Soil Nitrogen Cycling and Forage Production",
-   "university": "University of Tennessee Institute of Agriculture",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Tennessee",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Soil Science",
-   "topics": [
-    "soil nitrogen",
-    "forage production",
-    "soil water dynamics",
-    "grass systems"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This doctoral project investigates how agricultural management practices influence soil nitrogen cycling, biological nitrogen fixation, and soil water dynamics under organic native grasses used for forage. Field experiments will be conducted in Tennessee and Arkansas.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "da0aa594b518",
-   "title": "PhD Student in Plant Nematology",
-   "university": "Purdue University",
-   "department": "Department of Botany and Plant Pathology",
-   "advisor": "Dr. Lei Zhang",
-   "city": "",
-   "state": "Indiana",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Plant Pathology, Entomology & Weed Science",
-   "topics": [
-    "plant nematology",
-    "biological control",
-    "suppressive soils"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The Plant Nematology Lab at Purdue University is recruiting a PhD student to study plant nematology, nematode-suppressive soils, and biological control strategies. The research connects fundamental biology with agricultural pest management approaches.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "e78c4f564a64",
-   "title": "PhD Student in Land Use Planning, Management, and Design",
-   "university": "Texas Tech University",
-   "department": "Department of Landscape Architecture",
-   "advisor": "Muntazar Monsur",
-   "city": "",
-   "state": "Texas",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Agricultural & Resource Economics, Policy",
-   "topics": [
-    "extended reality",
-    "land use planning",
-    "ecological education"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The Extended Reality (XR) Lab at Texas Tech University seeks a PhD student for multidisciplinary research developing technology-enhanced learning environments. The work supports nature-based, ecological, and agricultural education using immersive technologies.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "f37b8a3c18cd",
-   "title": "PhD Student in Small Grains Breeding and Genetics",
-   "university": "North Carolina State University",
-   "department": "",
-   "advisor": "Nonoy Bandillo",
-   "city": "",
-   "state": "North Carolina",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Plant Science, Breeding & Genetics",
-   "topics": [
-    "wheat breeding",
-    "quantitative genetics",
-    "crop improvement"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Summer or Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The Small Grains Breeding and Genetics Program is recruiting a PhD student to focus on wheat breeding and quantitative genetics. The research integrates computational approaches with applied methods to advance the genetic improvement of wheat.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/statistics"
-   ]
-  },
-  {
-   "id": "9ed6e2a63b86",
-   "title": "PhD Student in Hydrology and Floodplain Hydrodynamics",
-   "university": "University of Nevada",
-   "department": "Department of Geoscience",
-   "advisor": "Haiqing Xu",
-   "city": "",
-   "state": "Nevada",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [
-    "hydrology",
-    "floodplain hydrodynamics",
-    "snowmelt flooding"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The Department of Geoscience at the University of Nevada, Las Vegas is offering a fully funded PhD opportunity to investigate snowmelt-driven flooding, floodplain processes, and sustainability in semi-arid environments. The research utilizes quantitative methods to understand water movement and floodplain interactions.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "4e1c1e928ca0",
-   "title": "PhD Student in Soil Microbial Ecology and Wetland Carbon Sequestration",
-   "university": "Saint Louis University",
-   "department": "Soil Microbial Ecology Laboratory",
-   "advisor": "",
-   "city": "",
-   "state": "Missouri",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Soil Science",
-   "topics": [
-    "soil microbial ecology",
-    "wetland carbon",
-    "geospatial modelling"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Saint Louis University's Soil Microbial Ecology Laboratory is seeking a PhD student for an interdisciplinary project on wetland carbon sequestration. The research examines microbial controls on wetland carbon cycling using a combination of microbial ecology, soil science, and geospatial modeling.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "a3aedc4776d9",
-   "title": "Fully Funded PhD Position in Plant-Soil-Microbe Interactions for Cannabis Production",
-   "university": "University of Wisconsin-Madison",
-   "department": "Department of Soil and Environmental Sciences",
-   "advisor": "Dr. Zac Freedman",
-   "city": "",
-   "state": "Wisconsin",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Soil Science",
-   "topics": [
-    "plant-soil-microbe interactions",
-    "sustainable agriculture",
-    "cannabis production"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This fully funded PhD position in Dr. Zac Freedman's Lab focuses on plant-soil-microbe interactions for sustainable cannabis production. Applicants should have a background in soil science, ecology, biogeochemistry, or a related field.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -5527,73 +5674,6 @@
    "last_checked": "2026-12-11",
    "checked_by": "AI",
    "confidence": 0.9
-  },
-  {
-   "id": "f3aa6aa776f4",
-   "title": "Funded PhD Opportunity in Fire Ecology and Forest-Savanna Mosaic Landscapes",
-   "university": "University of British Columbia",
-   "department": "Department of Geography",
-   "advisor": "Naomi Schwartz",
-   "city": "",
-   "state": "British Columbia",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Forestry & Forest Ecology",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This funded PhD opportunity focuses on fire ecology and forest-savanna mosaic landscapes in Southeast Asia. The position is linked to the Geospatial Ecology Lab Group and involves ecological processes and geospatial analysis.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "9999250baef0",
-   "title": "MASc or PhD Student in Sustainable Civil and Environmental Engineering",
-   "university": "Carleton University",
-   "department": "",
-   "advisor": "Jennifer Drake",
-   "city": "",
-   "state": "Ontario",
-   "country": "Canada",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Agricultural & Biological Engineering",
-   "topics": [],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Research will investigate Canada's first permeable pavement roadway shoulder as a sustainable civil and environmental engineering application. The project offers an opportunity to study innovative infrastructure design and performance.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.9,
-   "also_at": [
-    "https://www.applykite.com/search/positions/master/canada/mining-engineering"
-   ]
   },
   {
    "id": "d7678af1934b",
@@ -5923,27 +6003,27 @@
    "topics": [
     "Spatial Hydrology",
     "Riverscape Health",
-    "GIS",
-    "Watershed Modeling"
+    "Watershed Modeling",
+    "GIS"
    ],
    "funding_status": "Funded",
    "funding": "Ph.D. stipends are $31,615.65 per academic year (nine months); master's stipends are $15,676.47 per academic year. Ph.D. students receive a three-year tuition scholarship.",
-   "stipend": "$31,615.65 per academic year for PhD; $15,676.47 per academic year for MS",
-   "tuition": "Covered",
+   "stipend": "$31,615.65 per academic year for PhD, $15,676.47 per academic year for MS",
+   "tuition": "Partly covered",
    "deadline": "2026-12-01",
-   "deadline_note": "Deadline: December 1, 2026",
+   "deadline_note": "December 1, 2026",
    "start_term": "Fall 2027",
    "international": "Not stated",
-   "how_to_apply": "Email Konrad Hafen with a single PDF containing a cover letter, CV, and unofficial transcripts before submitting a graduate application.",
-   "summary": "The student will pursue graduate research in spatial hydrology, riverscape assessment, or watershed dynamics with opportunities to develop independent thesis topics. Research themes include riverscape mapping, spatial hydrologic modeling, and catchment characterization related to river restoration and climate impacts.",
+   "how_to_apply": "Email Konrad Hafen with a single PDF containing a cover letter, CV or resume, and unofficial transcripts before applying to graduate school.",
+   "summary": "The student will conduct graduate research in spatial hydrology, riverscape assessment, or watershed dynamics starting in Fall 2027. Research themes include high-resolution riverscape mapping, spatial hydrologic modeling, and catchment characterization related to river restoration or climate change.",
    "url": "https://www.conservation-careers.com/job/phd-ms-assistantship-in-spatial-hydrology-or-riverscape-health",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 0.95
   },
   {
    "id": "cd44bbbf2d38",
@@ -6079,7 +6159,10 @@
    "first_seen": "2026-12-10",
    "last_checked": "2026-12-10",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/political-science"
+   ]
   },
   {
    "id": "4ec77021a271",
@@ -6393,256 +6476,6 @@
    "last_checked": "2026-12-16",
    "checked_by": "AI",
    "confidence": 0.95
-  },
-  {
-   "id": "70128f04530b",
-   "title": "Pre-Harvest Food Safety Research Fellowship",
-   "university": "U.S. Department of Agriculture",
-   "department": "Agricultural Research Service",
-   "advisor": "Indira Kudva",
-   "city": "Ames",
-   "state": "Iowa",
-   "country": "United States",
-   "category": "main",
-   "degree": "Graduate (unspecified)",
-   "field": "Food Science & Nutrition",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Check the USDA-ARS program website for application instructions.",
-   "summary": "This full-time fellowship at the National Animal Disease Center focuses on identifying methods to reduce Shiga toxin-producing Escherichia coli in food-producing animals. The participant will investigate microbial colonization factors and host responses under mentor Indira Kudva.",
-   "url": "https://www.applykite.com/search/positions/master/united-states/medical-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "90f8184fbc1a",
-   "title": "PhD in Food Science and Engineering",
-   "university": "Oregon State University",
-   "department": "Food Science",
-   "advisor": "",
-   "city": "",
-   "state": "Oregon",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Food Science & Nutrition",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "Funded",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact the DadmoX Lab at Oregon State University for details.",
-   "summary": "Join the DadmoX Lab at Oregon State University to conduct research on health and wellness consumer products. The lab brings together food science, engineering, nutrition, dairy innovation, and precision delivery of bioactives.",
-   "url": "https://www.applykite.com/search/positions/master/united-states/medical-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "aca5359581c1",
-   "title": "Fully Funded PhD in Biology",
-   "university": "Baylor University",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Texas",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Ecology & Conservation",
-   "topics": [
-    "aquatic ecology",
-    "microbiology",
-    "evolutionary biology"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Baylor University offers a fully funded PhD in Biology with research tracks in Ecology, Evolution & Organismal Biology and Cell, Molecular, Health & Disease Biology. Research areas include aquatic ecology, microbiology, and tropical disease biology.",
-   "url": "https://www.applykite.com/search/positions/master/united-states/medical-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "ef117d1fe2e8",
-   "title": "PhD opportunity – From vanishing glaciers to downstream lakes: hydrological and water quality impacts",
-   "university": "École de technologie supérieure (ÉTS)",
-   "department": "",
-   "advisor": "",
-   "city": "Montreal",
-   "state": "Quebec",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [
-    "Hydrology",
-    "Glacier loss",
-    "Water quality",
-    "Remote sensing",
-    "Fieldwork"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Spring 2027",
-   "international": "Not stated",
-   "how_to_apply": "Consult the institution for application procedures and required materials.",
-   "summary": "This PhD project investigates how the loss of small mountain glaciers impacts the hydrology and water quality of downstream lakes in Southwest Yukon using tracers, geophysics, UAV remote sensing, and hydrological monitoring. The student will be based at ÉTS in Montréal and will conduct extensive fieldwork in remote mountainous areas.",
-   "url": "https://www.jobleads.com/ca/job/phd-opportunity-from-vanishing-glaciers-to-downstream-lakes-hydrological-and-water-quality-impacts-in-yukon-canada--montreal--e4d3190e60df21a437eca82edd640e816",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 1.0
-  },
-  {
-   "id": "313c966fcbbb",
-   "title": "PhD Assistantship in Waterfowl Distribution Modeling",
-   "university": "University of Arkansas at Monticello",
-   "department": "College of Forestry, Agriculture and Natural Resources",
-   "advisor": "Douglas Osborne",
-   "city": "Monticello",
-   "state": "Arkansas",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Wildlife & Fisheries",
-   "topics": [
-    "Waterfowl",
-    "Movement Ecology",
-    "Species Distribution Modeling",
-    "Conservation Planning"
-   ],
-   "funding_status": "Funded",
-   "funding": "The project is approved for funding; specific stipend and tuition details are not provided.",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Interested applicants should contact Douglas Osborne.",
-   "summary": "This PhD position investigates waterfowl distribution using species distribution modeling, telemetry, and movement ecology. The research is part of a USGS project addressing climate adaptation and conservation planning in the Lower Mississippi Alluvial Valley.",
-   "url": "https://www.applykite.com/positions/phd-assistantships-and-postdoctoral-research-associate-positions-in-remote-sensing-geoai-wetlands-waterfowl-modeling-and-climate-adaptation-5dhbh00ug1",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 1.0
-  },
-  {
-   "id": "2d5d35c59c0e",
-   "title": "PhD and MS Students in Advanced Separation and Purification",
-   "university": "University of Wyoming",
-   "department": "Department of Chemical and Biomedical Engineering",
-   "advisor": "Assistant Professor Hoon Choi",
-   "city": "",
-   "state": "Wyoming",
-   "country": "United States",
-   "category": "possible",
-   "degree": "MS or PhD",
-   "field": "Agricultural & Biological Engineering",
-   "topics": [
-    "separation technologies",
-    "clean energy",
-    "life sciences",
-    "purification"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The ASeP Laboratory led by Assistant Professor Hoon Choi is seeking graduate students to develop energy-efficient separation technologies. Research aims to tackle clean energy and life sciences challenges while minimizing ecological impacts.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/analytical-chemistry",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "66fd08ef6a92",
-   "title": "Funded Graduate Research: Forests, Wildfire & Indigenous Knowledge",
-   "university": "Portland State University",
-   "department": "",
-   "advisor": "",
-   "city": "Portland",
-   "state": "Oregon",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Forestry & Forest Ecology",
-   "topics": [
-    "Forests",
-    "Wildfire",
-    "Indigenous Knowledge",
-    "LiDAR",
-    "Soil formation"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The student will conduct graduate research focusing on forest ecosystems, wildfire-related subsurface soil dynamics, and the integration of Indigenous ways of knowing. Projects may involve studying how trees fracture bedrock, analyzing LiDAR and topographic signatures, and examining cultural burning.",
-   "url": "https://www.jobleads.com/us/job/funded-graduate-research-forests-wildfire-indigenous-knowledge--portland--e4f70bd60296597c167ed632a4347693e",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 1.0
   },
   {
    "id": "cc0813b7cc0e",
@@ -7032,43 +6865,6 @@
    "last_checked": "2026-12-16",
    "checked_by": "AI",
    "confidence": 0.95
-  },
-  {
-   "id": "ad386b7c0f00",
-   "title": "Master's Opportunities in Chemistry and Biochemistry / Integrative Biology",
-   "university": "Kennesaw State University",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Georgia",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS",
-   "field": "Other related field",
-   "topics": [
-    "analytical chemistry",
-    "biochemistry",
-    "integrative biology",
-    "organic chemistry"
-   ],
-   "funding_status": "Funded",
-   "funding": "Admitted students may receive a teaching or research assistantship",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "2026-10-15",
-   "deadline_note": "Deadline October 15",
-   "start_term": "Spring 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Kennesaw State University is offering fully funded master's opportunities in Chemistry, Biochemistry, and Integrative Biology for Spring 2027 admission. Admitted students may receive teaching or research assistantships.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/analytical-chemistry",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 0.9
   },
   {
    "id": "e167cd034b3a",
@@ -8769,7 +8565,10 @@
    "first_seen": "2026-12-06",
    "last_checked": "2026-12-13",
    "checked_by": "AI",
-   "confidence": 0.95
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/agriculture"
+   ]
   },
   {
    "id": "f17a9770f1bc",
@@ -8807,46 +8606,6 @@
    "last_checked": "2026-12-06",
    "checked_by": "AI",
    "confidence": 1.0
-  },
-  {
-   "id": "210c4a627fde",
-   "title": "PhD Assistantship in Remote Sensing and Geospatial Analysis",
-   "university": "University of Arkansas at Monticello",
-   "department": "College of Forestry, Agriculture and Natural Resources",
-   "advisor": "Hamdi A. Zurqani",
-   "city": "Monticello",
-   "state": "Arkansas",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Remote Sensing, GIS & Data Science",
-   "topics": [
-    "Remote Sensing",
-    "GeoAI",
-    "Wetlands",
-    "Hydrology"
-   ],
-   "funding_status": "Funded",
-   "funding": "The project is approved for funding; specific stipend and tuition details are not provided.",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Interested applicants should contact Hamdi A. Zurqani.",
-   "summary": "This PhD position focuses on using remote sensing, GeoAI, and Google Earth Engine to study how climate extremes impact wetlands and hydrology. The student will work within an interdisciplinary team on a USGS-funded project at the College of Forestry, Agriculture and Natural Resources.",
-   "url": "https://www.applykite.com/positions/phd-assistantships-and-postdoctoral-research-associate-positions-in-remote-sensing-geoai-wetlands-waterfowl-modeling-and-climate-adaptation-5dhbh00ug1",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-05",
-   "last_checked": "2026-12-09",
-   "checked_by": "AI",
-   "confidence": 1.0,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/remote-sensing"
-   ]
   },
   {
    "id": "761e57c350d6",
@@ -9288,7 +9047,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
    "confidence": 0.95,
    "also_at": [
@@ -9367,6 +9126,7 @@
    "checked_by": "AI",
    "confidence": 1.0,
    "also_at": [
+    "https://propakistani.pk/edunation/guides/how-to-study-in-the-us-with-the-graduate-assistantship-in-freshwater-ecology-masters-2027",
     "https://www.applykite.com/search/positions/master/united-states/freshwater-ecology",
     "https://www.ecophys-jobs.org/grad.html"
    ]
@@ -9589,35 +9349,35 @@
    "degree": "MS",
    "field": "Wildlife & Fisheries",
    "topics": [
-    "freshwater turtles",
+    "turtle ecology",
     "harmful algal blooms",
     "ecotoxicology",
     "aquatic ecology"
    ],
    "funding_status": "Funded",
-   "funding": "Salary starting at $33,276 per year",
+   "funding": "Starting at $33,276 per year",
    "stipend": "$33,276 per year",
    "tuition": "Not stated",
    "deadline": "2027-01-31",
    "deadline_note": "Application Deadline: 01/31/2027",
    "start_term": "Fall 2027",
    "international": "Not stated",
-   "how_to_apply": "Email a résumé or CV, unofficial transcripts and a cover letter to Dr. Kevin Erratt with Turtle Ecology M.S. in the subject line.",
-   "summary": "The Erratt Lab at Michigan State University is recruiting an M.S. student to investigate how harmful algal blooms and other environmental pressures impact freshwater turtle hatchling survival and recruitment. The student will combine field surveys in Michigan wetlands with laboratory experiments to evaluate ecotoxicological effects and guide conservation strategies.",
+   "how_to_apply": "Email a résumé or CV, unofficial transcripts, and a cover letter to Dr. Kevin Erratt.",
+   "summary": "The student will investigate how harmful algal blooms impact freshwater turtle hatchling survival and recruitment through field and laboratory experiments. The research combines wetland fieldwork in Michigan with controlled lab toxicity trials to evaluate risks to turtles during their first season.",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120634",
    "sources": [
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
    "confidence": 1.0
   },
   {
    "id": "9251eecf8738",
    "title": "USDA-ARS Dairy-Based Edible Packaging, Films, and 3D Prints",
-   "university": "Oak Ridge Institute for Science and Education",
-   "department": "USDA-ARS Dairy and Functional Foods Research Unit",
+   "university": "U.S. Department of Agriculture (USDA), Agricultural Research Service (ARS)",
+   "department": "Agricultural Research Service",
    "advisor": "Michael McAnulty",
    "city": "Wyndmoor",
    "state": "Pennsylvania",
@@ -9626,27 +9386,27 @@
    "degree": "MS or PhD",
    "field": "Food Science & Nutrition",
    "topics": [
-    "edible packaging",
-    "3D printing",
-    "dairy science",
-    "food science"
+    "Edible Packaging",
+    "3D Printing",
+    "Dairy Science",
+    "Food Science"
    ],
    "funding_status": "Funded",
-   "funding": "Stipend of $6,857.00 Monthly",
+   "funding": "$6,857.00 Monthly stipend",
    "stipend": "$6,857.00 Monthly",
    "tuition": "Not stated",
    "deadline": "2027-01-29",
-   "deadline_note": "Applications are reviewed on a rolling-basis",
-   "start_term": "After 2027-01-31",
+   "deadline_note": "Review begins on rolling basis",
+   "start_term": "Spring 2027",
    "international": "US citizens / permanent residents only",
-   "how_to_apply": "Apply through the Zintellect link provided in the posting details.",
-   "summary": "A research opportunity is available with the USDA Agricultural Research Service in Wyndmoor, Pennsylvania, focusing on dairy-based edible packaging and 3D printing formulations. The selected student will gain experience in formulation development, processing technologies, and material characterization under the direction of a mentor.",
+   "how_to_apply": "Apply through the Zintellect application link provided in the posting details.",
+   "summary": "This research opportunity focuses on advancing technologies for dairy-based edible films, packaging, and 3D-printing formulations. The selected student will work with the Dairy and Functional Foods Research Unit to develop formulations and characterize resulting structures.",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120633",
    "sources": [
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -9654,38 +9414,38 @@
    "id": "fbfe836ee184",
    "title": "USDA-ARS SCINet Fellowship in Predicting Crop Yield Using UAV Data, Physiological Modeling, and Artificial Intelligence",
    "university": "USDA Agricultural Research Service",
-   "department": "USDA-ARS",
+   "department": "Agricultural Research Service",
    "advisor": "Jacob Washburn",
    "city": "Columbia",
    "state": "Missouri",
    "country": "United States",
    "category": "main",
    "degree": "MS or PhD",
-   "field": "Remote Sensing, GIS & Data Science",
+   "field": "Agronomy & Crop Science",
    "topics": [
-    "crop yield prediction",
-    "artificial intelligence",
-    "UAV data",
-    "physiological modeling"
+    "Crop Yield Prediction",
+    "UAV Data",
+    "Artificial Intelligence",
+    "Crop Modeling"
    ],
    "funding_status": "Funded",
-   "funding": "Stipend of $60,000.00 – $85,000.00 Yearly plus additional funds for supplies and travel.",
+   "funding": "Stipend of $60,000.00 – $85,000.00 Yearly with additional funds available for supplies and travel.",
    "stipend": "$60,000.00 – $85,000.00 Yearly",
    "tuition": "Not stated",
    "deadline": "2027-01-29",
    "deadline_note": "",
    "start_term": "After 2027-01-31",
    "international": "US citizens / permanent residents only",
-   "how_to_apply": "Apply through the Zintellect application portal using the provided reference code.",
-   "summary": "The fellow will develop advanced agricultural yield prediction models for use in plant breeding using high-throughput phenotyping data, physiological crop growth modeling, and artificial intelligence. They will utilize UAV-derived data and high-performance computing resources in collaboration with USDA-ARS researchers.",
+   "how_to_apply": "Apply through the Zintellect application portal using reference code USDA-ARS-SCINet-2026-0443.",
+   "summary": "The fellow will develop advanced agricultural yield prediction models using UAV data, physiological crop growth modeling, and artificial intelligence methods. The project leverages high-performance computing resources to solve complex agricultural problems in cooperation with USDA-ARS.",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120631",
    "sources": [
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 0.95
   },
   {
    "id": "e56772a0c981",
@@ -9717,12 +9477,16 @@
    "summary": "An MS student is sought to investigate the ecology and evolution of thermal and seasonal physiology in insects such as Drosophila, Rhagoletis, or bark beetles. The successful candidate will receive training in genomics, transcriptomics, statistical modeling, and ecophysiology.",
    "url": "https://eeb.uconn.edu/2026/12/04/ms-student-position-in-the-ecology-and-evolution-of-thermal-seasonal-physiology/",
    "sources": [
-    "UConn EEB Job Opportunities List"
+    "UConn EEB Job Opportunities List",
+    "Web search"
    ],
    "first_seen": "2026-12-04",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://eeb.uconn.edu/category/opportunities"
+   ]
   },
   {
    "id": "865ec6317a83",
@@ -9764,6 +9528,38 @@
    "also_at": [
     "https://www.inested.com/pub/scholarship"
    ]
+  },
+  {
+   "id": "0629fb509075",
+   "title": "PhD Student in Global Watershed Hydrologic Function",
+   "university": "The University of British Columbia",
+   "department": "",
+   "advisor": "Ali Ameli",
+   "city": "Vancouver",
+   "state": "British Columbia",
+   "country": "Canada",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The student will join a research group at The University of British Columbia to investigate global watershed hydrologic function and how water storage and release vary across diverse landscapes. The project examines patterns across forested, mountainous, wetland, agricultural, and urban watersheds beginning in September 2027.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-03",
+   "last_checked": "2026-12-17",
+   "checked_by": "AI",
+   "confidence": 0.95
   },
   {
    "id": "b0992f015188",
@@ -9838,74 +9634,6 @@
    ],
    "first_seen": "2026-12-03",
    "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "bfc799816f86",
-   "title": "PhD Student in Remote Sensing and Tropical Community Ecology",
-   "university": "University of Guelph",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Ontario",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Remote Sensing, GIS & Data Science",
-   "topics": [],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The LEMR and GEO labs are seeking a PhD student for an interdisciplinary project involving remote sensing, tropical community ecology, and biodiversity conservation. The research investigates how macro-scale environmental variation shapes lemur species richness and interactions in dry forests of Madagascar.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-11",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/master/canada/environmental-science",
-    "https://www.applykite.com/search/positions/phd/canada/geography"
-   ]
-  },
-  {
-   "id": "0629fb509075",
-   "title": "PhD Student in Global Watershed Hydrologic Function",
-   "university": "The University of British Columbia",
-   "department": "",
-   "advisor": "Ali Ameli",
-   "city": "Vancouver",
-   "state": "British Columbia",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The student will join a research group at The University of British Columbia to investigate global watershed hydrologic function and how water storage and release vary across diverse landscapes. The project examines patterns across forested, mountainous, wetland, agricultural, and urban watersheds beginning in September 2027.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/hydrology",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-17",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -10305,7 +10033,7 @@
     "Web search"
    ],
    "first_seen": "2026-11-30",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-18",
    "checked_by": "AI",
    "confidence": 0.9,
    "also_at": [
@@ -10350,7 +10078,8 @@
    "confidence": 0.95,
    "also_at": [
     "https://www.applykite.com/search/positions/master/canada/environmental-science",
-    "https://www.applykite.com/search/positions/master/canada/geology"
+    "https://www.applykite.com/search/positions/master/canada/geology",
+    "https://www.applykite.com/search/positions/phd/canada/ecology"
    ]
   },
   {
@@ -12169,7 +11898,10 @@
    "first_seen": "2026-11-28",
    "last_checked": "2026-12-14",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 1.0,
+   "also_at": [
+    "https://academicradar.org/opportunity/739690"
+   ]
   },
   {
    "id": "a38e6a6e9d68",
@@ -12477,6 +12209,7 @@
    "checked_by": "AI",
    "confidence": 1.0,
    "also_at": [
+    "https://lahorejobs24.com/georgia-masters-phd-assistantship-2026",
     "https://propakistani.pk?p=1111288",
     "https://www.scholarshipregion.com/georgia-graduate-research-assistantship"
    ]

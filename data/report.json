@@ -1,23 +1,23 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 354,
- "minutes": 19.3,
+ "listings": 346,
+ "minutes": 10.8,
  "stats": {
-  "opened": 151,
+  "opened": 67,
   "unchanged": 4,
-  "ai_checks": 119,
+  "ai_checks": 43,
   "rule_checks": 0,
-  "published_pages": 19,
-  "rejected_pages": 100,
-  "fetch_errors": 25,
+  "published_pages": 15,
+  "rejected_pages": 28,
+  "fetch_errors": 17,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 133
+   "candidates": 135
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -126,14 +126,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 97,
+   "candidates": 91,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.30): MS Positions: Ecological and environmental remote sensing, e",
-  "low confidence (0.20): PhD: Worldwide Forest Carbon Uptake Under Climate Change and",
-  "low confidence (0.20): PhD Candidate in geography with a focus on carbon storage in"
+  "deadline long past: Hort Rubio-Ames PhD Grad Student",
+  "low confidence (0.40): PhD – Rapid Adaptation in Insects",
+  "low confidence (0.30): PhD Opportunity in Deep-Sea Ecology and Bioluminescence",
+  "low confidence (0.00): PhD in Agricultural Science",
+  "low confidence (0.00): PhD student “Integrated modelling and participatory design f"
  ]
 }

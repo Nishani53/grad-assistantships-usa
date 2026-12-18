@@ -64,6 +64,7 @@
   "https://jobs.rwfm.tamu.edu/view-job/?id=120745",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120775",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120784",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=120789",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120802",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120813",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120890",
@@ -115,7 +116,7 @@
   "https://www.applykite.com/en-pk/search/positions/phd/united-states/civil-engineering",
   "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
   "https://www.applykite.com/positions/funded-msc-and-phd-opportunities-in-northern-forest-ecology-freshwater-biogeochemistry-and-environmental-change-m88jaredr0",
-  "https://www.applykite.com/positions/phd-assistantships-and-postdoctoral-research-associate-positions-in-remote-sensing-geoai-wetlands-waterfowl-modeling-and-climate-adaptation-5dhbh00ug1",
+  "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
   "https://www.applykite.com/search/positions/master/all/bioinformatics",
   "https://www.applykite.com/search/positions/master/all/ecology",
   "https://www.applykite.com/search/positions/master/canada/architecture",
@@ -131,7 +132,6 @@
   "https://www.applykite.com/search/positions/master/united-states/computer-vision",
   "https://www.applykite.com/search/positions/master/united-states/ecology",
   "https://www.applykite.com/search/positions/master/united-states/geology",
-  "https://www.applykite.com/search/positions/master/united-states/medical-science",
   "https://www.applykite.com/search/positions/master/united-states/robotics",
   "https://www.applykite.com/search/positions/master/united-states/spatial-analysis",
   "https://www.applykite.com/search/positions/phd/all/hydrology",
@@ -161,6 +161,7 @@
   "https://www.csz-scz.ca/job-postings/msc-position-in-fish-physiology",
   "https://www.cuahsi.org/community/news/cuahsi-e-newsletter-november-2026",
   "https://www.cuahsi.org/job-board/ph-d-graduate-research-assistant-pfas-in-agricultural-landscapes",
+  "https://www.cuahsi.org/job-board/phd-graduate-assistantship",
   "https://www.ecophys-jobs.org/grad.html",
   "https://www.egu.eu/jobs/8845/phd-position-in-atmospheric-chemistry-and-air-quality-measurements-university-at-albany-suny-usa",
   "https://www.egu.eu/jobs/8846/postdoctoral-research-associate-and-phd-assistantship-cluster-hiring",
@@ -170,8 +171,6 @@
   "https://www.globalsouthopportunities.com/2026/11/01/vegetation",
   "https://www.gvsu.edu/wri",
   "https://www.inested.com/pub/scholarship",
-  "https://www.jobleads.com/ca/job/phd-opportunity-from-vanishing-glaciers-to-downstream-lakes-hydrological-and-water-quality-impacts-in-yukon-canada--montreal--e4d3190e60df21a437eca82edd640e816",
-  "https://www.jobleads.com/us/job/funded-graduate-research-forests-wildfire-indigenous-knowledge--portland--e4f70bd60296597c167ed632a4347693e",
   "https://www.joshswaterjobs.com/wp-content/uploads/2026/11/UBC_OldenLab_GradRecruitment2027.pdf",
   "https://www.katherinesinacore.com/opportunities",
   "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
@@ -191,6 +190,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-18",
+   "positions": 3,
+   "post_id": "749483168464013_1691290229457672"
+  },
   {
    "date": "2026-12-17",
    "positions": 14,
@@ -313,6 +317,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-18",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120789",
+   "id": "3a5ed952f0c8",
+   "university": "coastal carolina university",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2026-12-21T14:15:00+00:00",
+   "post_id": "1691290282791000"
+  },
+  {
+   "date": "2026-12-18",
+   "url": "https://www.cuahsi.org/job-board/phd-graduate-assistantship",
+   "id": "9b2e5dee3bed",
+   "university": "michigan state university",
+   "field": "Water, Hydrology & Watersheds",
+   "scheduled_for": "2026-12-22T01:00:00+00:00",
+   "post_id": "1691290399457655"
+  },
   {
    "date": "2026-12-17",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120802",
@@ -657,6 +679,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1204909499146117",
+   "positions": [
+    "3a5ed952f0c8",
+    "9b2e5dee3bed",
+    "bdc34091fcbf"
+   ]
+  },
   {
    "date": "2026-12-17",
    "slot": "evening",
