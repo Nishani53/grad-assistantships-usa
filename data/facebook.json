@@ -114,13 +114,13 @@
   "https://www.agronomy.k-state.edu/academics/graduate-programs/future-graduate-students/graduate-assistantships.html",
   "https://www.applykite.com/en-cn/search/positions/phd/united-states/agriculture",
   "https://www.applykite.com/en-pk/search/positions/phd/united-states/civil-engineering",
-  "https://www.applykite.com/positions/fully-funded-phd-and-msc-positions-in-remote-sensing-gis-and-boreal-forest-restoration-dwmu5614d7",
   "https://www.applykite.com/positions/funded-msc-and-phd-opportunities-in-northern-forest-ecology-freshwater-biogeochemistry-and-environmental-change-m88jaredr0",
   "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
   "https://www.applykite.com/search/positions/master/all/bioinformatics",
   "https://www.applykite.com/search/positions/master/all/ecology",
   "https://www.applykite.com/search/positions/master/canada/architecture",
   "https://www.applykite.com/search/positions/master/canada/artificial-intelligence",
+  "https://www.applykite.com/search/positions/master/canada/biology",
   "https://www.applykite.com/search/positions/master/canada/earth-science",
   "https://www.applykite.com/search/positions/master/canada/environmental-science",
   "https://www.applykite.com/search/positions/master/canada/geology",
@@ -131,7 +131,6 @@
   "https://www.applykite.com/search/positions/master/united-states/biology",
   "https://www.applykite.com/search/positions/master/united-states/computer-vision",
   "https://www.applykite.com/search/positions/master/united-states/ecology",
-  "https://www.applykite.com/search/positions/master/united-states/geology",
   "https://www.applykite.com/search/positions/master/united-states/robotics",
   "https://www.applykite.com/search/positions/master/united-states/spatial-analysis",
   "https://www.applykite.com/search/positions/phd/all/hydrology",
@@ -147,10 +146,10 @@
   "https://www.applykite.com/search/positions/phd/united-states/deep-learning",
   "https://www.applykite.com/search/positions/phd/united-states/epigenetics",
   "https://www.applykite.com/search/positions/phd/united-states/food-science",
+  "https://www.applykite.com/search/positions/phd/united-states/neuroscience",
   "https://www.applykite.com/search/positions/phd/united-states/plant-biology",
   "https://www.clemson.edu/cafls/plant-environmental-sciences/students/assistantships.html",
   "https://www.conservation-careers.com/es/job/ph-d-graduate-research-assistantship-rangeland-ecology-cows-and-creeks-2",
-  "https://www.conservation-careers.com/job/graduate-assistantships-in-aquatic-ecology-and-fisheries-management-and-conservation",
   "https://www.conservation-careers.com/job/graduate-research-assistantship-in-aquatic-ecology-and-harmful-algal-blooms-phd",
   "https://www.conservation-careers.com/job/graduate-research-assistantship-in-rangeland-ecology-m-s",
   "https://www.conservation-careers.com/job/graduate-research-assistantship-leading-to-a-ph-d-in-wildlife-ecology-waterfowl-and-wetlands-conservation",
@@ -190,6 +189,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-19",
+   "positions": 4,
+   "post_id": "749483168464013_1692293926023969"
+  },
   {
    "date": "2026-12-18",
    "positions": 3,
@@ -317,6 +321,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-19",
+   "url": "https://www.applykite.com/search/positions/master/canada/biology",
+   "id": "9d8d184a355c",
+   "university": "university of alberta",
+   "field": "Plant Science, Breeding & Genetics",
+   "scheduled_for": "2026-12-22T14:15:00+00:00",
+   "post_id": "1692293966023965"
+  },
+  {
+   "date": "2026-12-19",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/neuroscience",
+   "id": "32f6f47337f8",
+   "university": "mississippi state university",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "scheduled_for": "2026-12-23T01:00:00+00:00",
+   "post_id": "1692294026023959"
+  },
   {
    "date": "2026-12-18",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120789",
@@ -679,6 +701,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-19",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1190866446795732",
+   "positions": [
+    "9d8d184a355c",
+    "32f6f47337f8",
+    "fc13ae7d4b32"
+   ]
+  },
   {
    "date": "2026-12-18",
    "slot": "evening",
