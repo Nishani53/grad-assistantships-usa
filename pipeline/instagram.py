@@ -27,7 +27,7 @@ from .fbspotlight import _usable, score
 
 ROOT = Path(__file__).resolve().parent.parent
 RECORD = ROOT / "data" / "instagram.json"
-FB_RECORD = ROOT / "data" / "facebook.json"
+FB_RECORD = ROOT / "data" / "reels.json"      # where the Facebook reel robot keeps its record
 GRAPH = "https://graph.facebook.com/" + os.environ.get("FB_GRAPH_VERSION", "v26.0")
 
 SITES = {
