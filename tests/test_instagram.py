@@ -33,14 +33,13 @@ class InstagramTests(unittest.TestCase):
     def test_feed_takes_turns_ag_then_eng(self):
         rec = {}
         with mock.patch.object(ig, "load_listings", side_effect=lambda k: [pos(k + "1")]), \
-                mock.patch.object(ig, "online", return_value=True), \
+                mock.patch.object(ig, "hosted_png", side_effect=lambda p, t, png: "https://cdn/" + str(len(png))), \
                 mock.patch.object(ig, "publish", side_effect=["m1", "m2"]) as pub:
             self.assertTrue(ig.feed(rec, TODAY, "IG", "T", False))
             self.assertTrue(ig.feed(rec, TODAY, "IG", "T", False))
             self.assertFalse(ig.feed(rec, TODAY, "IG", "T", False))
         self.assertEqual(rec["days"]["2026-12-19"], {"ag": "m1", "eng": "m2"})
-        self.assertIn("grad-assistantships-usa/p/ag1/share.png", pub.call_args_list[0][0][2]["image_url"])
-        self.assertIn("engineering-assistantships-usa/p/eng1/share.png", pub.call_args_list[1][0][2]["image_url"])
+        self.assertTrue(pub.call_args_list[0][0][2]["image_url"].startswith("https://cdn/"))
 
 
 if __name__ == "__main__":

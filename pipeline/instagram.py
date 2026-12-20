@@ -2,7 +2,7 @@
 
 Each run (.github/workflows/instagram.yml, a few times a day) does whatever is still missing today:
   * feed posts: one 🌲 ag/forestry position and one ⚙️ engineering position a day, one per run, taking turns
-    (the position's share picture, p/<id>/share.png, which is already online on the website)
+    (a tall 4:5 picture drawn for the position, pipeline/igcard.py)
   * one story a day: the same "new today / closing soon" picture as the Facebook story
   * reels: every reel the Facebook robot posted is shared to Instagram too
 US-citizen-only positions are left out (same rule as Facebook). Instagram captions can't hold clickable links,
@@ -156,20 +156,21 @@ def hosted_png(page_id: str, token: str, png: bytes) -> str:
 
 
 # --------------------------------------------------------------------------- the three parts
-def feed(record: dict, today: date, ig: str, token: str, preview: bool) -> bool:
+def feed(record: dict, today: date, ig: str, token: str, preview: bool, page_id: str = "") -> bool:
     day = record.setdefault("days", {}).setdefault(today.isoformat(), {})
     for kind in ORDER:
         if day.get(kind):
             continue
         listings = load_listings(kind)
-        for x in candidates(listings, record, today)[:6]:
-            url = picture_url(kind, x)
-            if not online(url):
-                continue
+        for x in candidates(listings, record, today)[:1]:
+            from .igcard import make_card
+            png = make_card(kind, x, today)
             text = caption(kind, x, today)
             if preview:
-                print(f"[IG preview] {kind} feed post, picture {url}\n{text}\n")
+                (ROOT / f"ig-{kind}.png").write_bytes(png)
+                print(f"[IG preview] {kind} feed post, picture saved to ig-{kind}.png\n{text}\n")
                 return False
+            url = hosted_png(page_id, token, png)
             mid = publish(ig, token, {"image_url": url, "caption": text})
             day[kind] = mid
             record.setdefault("posted", []).insert(0, x["id"])
@@ -244,7 +245,7 @@ def main(argv=None) -> int:
         record = {}
     today = today_et()
     errors = 0
-    for name, part in (("feed post", lambda: feed(record, today, ig, token, preview)),
+    for name, part in (("feed post", lambda: feed(record, today, ig, token, preview, page_id)),
                        ("story", lambda: story(record, today, ig, token, page_id, preview)),
                        ("reel", lambda: reels(record, today, ig, token, preview))):
         try:
