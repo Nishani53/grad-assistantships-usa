@@ -122,19 +122,19 @@
   "https://www.applykite.com/search/positions/master/canada/artificial-intelligence",
   "https://www.applykite.com/search/positions/master/canada/biology",
   "https://www.applykite.com/search/positions/master/canada/earth-science",
+  "https://www.applykite.com/search/positions/master/canada/ecology",
   "https://www.applykite.com/search/positions/master/canada/environmental-science",
   "https://www.applykite.com/search/positions/master/canada/geology",
   "https://www.applykite.com/search/positions/master/canada/mining-engineering",
   "https://www.applykite.com/search/positions/master/canada/molecular-biology",
-  "https://www.applykite.com/search/positions/master/canada/remote-sensing",
   "https://www.applykite.com/search/positions/master/canada/statistics",
   "https://www.applykite.com/search/positions/master/united-states/biology",
   "https://www.applykite.com/search/positions/master/united-states/computer-vision",
   "https://www.applykite.com/search/positions/master/united-states/ecology",
   "https://www.applykite.com/search/positions/master/united-states/robotics",
-  "https://www.applykite.com/search/positions/master/united-states/spatial-analysis",
   "https://www.applykite.com/search/positions/phd/all/hydrology",
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
+  "https://www.applykite.com/search/positions/phd/canada/earth-science",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
   "https://www.applykite.com/search/positions/phd/canada/freshwater-ecology",
   "https://www.applykite.com/search/positions/phd/canada/geography",
@@ -144,6 +144,7 @@
   "https://www.applykite.com/search/positions/phd/united-states/biotechnology",
   "https://www.applykite.com/search/positions/phd/united-states/climate-science",
   "https://www.applykite.com/search/positions/phd/united-states/deep-learning",
+  "https://www.applykite.com/search/positions/phd/united-states/electrical-engineering",
   "https://www.applykite.com/search/positions/phd/united-states/epigenetics",
   "https://www.applykite.com/search/positions/phd/united-states/food-science",
   "https://www.applykite.com/search/positions/phd/united-states/neuroscience",
@@ -175,11 +176,11 @@
   "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01456.html",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
+  "https://www.owlindex.com/academic-research-opportunities/fully-funded-ms-assistantship-rangeland-ecology-pasture-mealybug/24aa9cbc-ada3-4ffc-805b-ee56008153fd",
   "https://www.owlindex.com/service-explorer/master-explorer/details/2d609627-15b2-4d5e-8514-57cd121cb854?category-drop=62e11b03-b7cf-4b9c-98a8-bb3c88f07e5d",
   "https://www.owlindex.com/service-explorer/master-explorer/details/f206daea-9d9a-4add-8dbf-d358fadc7442?category-drop=ab8d09ba-d964-45ad-97ce-1d3e38afdc10",
   "https://www.owlindex.com/service-explorer/phd-explorer/details/6ca103da-7004-49e0-8f50-871fac3dea50",
   "https://www.pedersenfisherieslab.com/join",
-  "https://www.phdfind.com/en/projects/3545",
   "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
   "https://www.scholarshipregion.com/texas-am-university-scholarships",
   "https://www.successtonicsblog.com/2026/11/apply-now-towson-university-masters-scholarship",
@@ -189,6 +190,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-20",
+   "positions": 7,
+   "post_id": "749483168464013_1693324185920943"
+  },
   {
    "date": "2026-12-19",
    "positions": 4,
@@ -321,6 +327,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-20",
+   "url": "https://www.owlindex.com/academic-research-opportunities/fully-funded-ms-assistantship-rangeland-ecology-pasture-mealybug/24aa9cbc-ada3-4ffc-805b-ee56008153fd",
+   "id": "301c523715ad",
+   "university": "texas a&m university",
+   "field": "Rangeland & Grassland Science",
+   "scheduled_for": "2026-12-23T14:15:00+00:00",
+   "post_id": "1693324225920939"
+  },
+  {
+   "date": "2026-12-20",
+   "url": "https://www.applykite.com/search/positions/phd/canada/earth-science",
+   "id": "a928b396971b",
+   "university": "simon fraser university",
+   "field": "Remote Sensing, GIS & Data Science",
+   "scheduled_for": "2026-12-24T01:00:00+00:00",
+   "post_id": "1693324279254267"
+  },
   {
    "date": "2026-12-19",
    "url": "https://www.applykite.com/search/positions/master/canada/biology",
@@ -701,6 +725,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-20",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1671482237782442",
+   "positions": [
+    "301c523715ad",
+    "a928b396971b",
+    "a736a2547ff2"
+   ]
+  },
   {
    "date": "2026-12-19",
    "slot": "evening",

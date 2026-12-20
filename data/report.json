@@ -1,23 +1,23 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 346,
- "minutes": 5.4,
+ "listings": 343,
+ "minutes": 4.0,
  "stats": {
-  "opened": 68,
-  "unchanged": 8,
-  "ai_checks": 39,
+  "opened": 59,
+  "unchanged": 3,
+  "ai_checks": 35,
   "rule_checks": 0,
-  "published_pages": 10,
-  "rejected_pages": 29,
+  "published_pages": 9,
+  "rejected_pages": 26,
   "fetch_errors": 21,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 133
+   "candidates": 134
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -60,12 +60,14 @@
    "candidates": 34
   },
   "University of Maine Forest Resources": {
-   "ok": true,
-   "candidates": 2
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTP 503"
   },
   "University of Maine Cooperative Fish & Wildlife Unit": {
-   "ok": true,
-   "candidates": 1
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTP 503"
   },
   "Clemson Plant & Environmental Sciences": {
    "ok": true,
@@ -121,25 +123,19 @@
    "error": "HTTPSConnectionPool(host='gradpositions.ales.ualberta.ca', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='gra"
   },
   "UBC Forestry Career Opportunities": {
-   "ok": false,
-   "candidates": 0,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "candidates": 1
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 103,
+   "candidates": 86,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.30): PhD - Flooding, Habitat Change & Biological Invasions",
-  "low confidence (0.20): Developing Indicators of Vitality and Moult Stage for Southe",
-  "off-topic: MSc or PhD position in Genome Editing",
-  "off-topic: PhD/Master's positions in Translational Oncology",
-  "off-topic: Graduate Research Assistant",
-  "off-topic: Direct-admission PhD graduate students in biochemistry and m",
-  "off-topic: PhD student in neural engineering and advanced materials",
-  "low confidence (0.20): Funded PhD Opportunity in Hydrologic and Water-Quality Model"
+  "off-topic: PhD in Human Nutrition and Food-as-Medicine",
+  "off-topic: Funded PhD in 3D-Printed Acoustic Metamaterials",
+  "low confidence (0.40): Geography PhD | High-Latitude Salt-Marsh Carbon Storage and "
  ]
 }
