@@ -1,23 +1,23 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 343,
- "minutes": 4.0,
+ "listings": 334,
+ "minutes": 16.8,
  "stats": {
-  "opened": 59,
-  "unchanged": 3,
-  "ai_checks": 35,
+  "opened": 191,
+  "unchanged": 47,
+  "ai_checks": 121,
   "rule_checks": 0,
-  "published_pages": 9,
-  "rejected_pages": 26,
-  "fetch_errors": 21,
+  "published_pages": 42,
+  "rejected_pages": 79,
+  "fetch_errors": 22,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 134
+   "candidates": 131
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -106,8 +106,9 @@
    "candidates": 0
   },
   "Canadian Society of Zoologists Job Postings": {
-   "ok": true,
-   "candidates": 11
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTP 503"
   },
   "Canadian Society of Soil Science Opportunities": {
    "ok": true,
@@ -128,14 +129,17 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 86,
+   "candidates": 93,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: PhD in Human Nutrition and Food-as-Medicine",
-  "off-topic: Funded PhD in 3D-Printed Acoustic Metamaterials",
-  "low confidence (0.40): Geography PhD | High-Latitude Salt-Marsh Carbon Storage and "
+  "off-topic: Master's and PhD Opportunities in Railway Track Performance",
+  "off-topic: PhD Opportunity in Earthquake Engineering",
+  "off-topic: MASc and PhD Positions in Biomedical Engineering",
+  "off-topic: Graduate Student (PhD)",
+  "off-topic: Fully Funded PhD Opportunity in Cancer Metastasis",
+  "off-topic: PhD student and postdoc positions in aging and age-related d"
  ]
 }
