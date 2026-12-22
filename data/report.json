@@ -1,23 +1,23 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 334,
- "minutes": 16.8,
+ "listings": 336,
+ "minutes": 8.3,
  "stats": {
-  "opened": 191,
-  "unchanged": 47,
-  "ai_checks": 121,
+  "opened": 69,
+  "unchanged": 4,
+  "ai_checks": 48,
   "rule_checks": 0,
-  "published_pages": 42,
-  "rejected_pages": 79,
-  "fetch_errors": 22,
+  "published_pages": 15,
+  "rejected_pages": 33,
+  "fetch_errors": 17,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 131
+   "candidates": 124
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -106,9 +106,8 @@
    "candidates": 0
   },
   "Canadian Society of Zoologists Job Postings": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "candidates": 11
   },
   "Canadian Society of Soil Science Opportunities": {
    "ok": true,
@@ -129,17 +128,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 93,
+   "candidates": 87,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: Master's and PhD Opportunities in Railway Track Performance",
-  "off-topic: PhD Opportunity in Earthquake Engineering",
-  "off-topic: MASc and PhD Positions in Biomedical Engineering",
-  "off-topic: Graduate Student (PhD)",
-  "off-topic: Fully Funded PhD Opportunity in Cancer Metastasis",
-  "off-topic: PhD student and postdoc positions in aging and age-related d"
+  "low confidence (0.20): M.S. Student in Coastal/Urban Wetland Ecology",
+  "low confidence (0.20): Ph.D. Student in Coastal/Urban Wetland Ecology",
+  "off-topic: Master's and PhD opportunities in railway track performance",
+  "low confidence (0.50): PhD: Understanding How Soil Microbial Composition Shapes Car",
+  "low confidence (0.50): PhD in Forest Ecology and Management"
  ]
 }

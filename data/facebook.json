@@ -71,9 +71,13 @@
   "https://jobs.rwfm.tamu.edu/view-job/?id=121067",
   "https://jobs.rwfm.tamu.edu/view-job/?id=121071",
   "https://jobs.rwfm.tamu.edu/view-job/?id=121075",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=121105",
   "https://jobs.rwfm.tamu.edu/view-job/?id=121190",
   "https://jobs.rwfm.tamu.edu/view-job/?id=121209",
   "https://jobs.rwfm.tamu.edu/view-job/?id=121218",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=121243",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=121265",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=121278",
   "https://jobs.rwfm.tamu.edu/view-job?id=120469",
   "https://kaiyuguan.nres.illinois.edu",
   "https://lnkd.in/p/g6ZMMVWs",
@@ -100,7 +104,6 @@
   "https://researchersjob.com/p-3",
   "https://sbio.vt.edu/graduate/department-graduate-opportunities.html",
   "https://scasscsa.mcjobboard.net",
-  "https://severudlab.weebly.com/lab-news.html",
   "https://sgsup.asu.edu/PGA",
   "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology",
   "https://warnell.uga.edu/job-type/assistantship",
@@ -112,8 +115,6 @@
   "https://www.applykite.com/en-cn/search/positions/phd/united-states/agriculture",
   "https://www.applykite.com/positions/funded-msc-and-phd-opportunities-in-northern-forest-ecology-freshwater-biogeochemistry-and-environmental-change-m88jaredr0",
   "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
-  "https://www.applykite.com/search/positions/master/all/ecology",
-  "https://www.applykite.com/search/positions/master/canada/architecture",
   "https://www.applykite.com/search/positions/master/canada/artificial-intelligence",
   "https://www.applykite.com/search/positions/master/canada/biology",
   "https://www.applykite.com/search/positions/master/canada/earth-science",
@@ -130,6 +131,7 @@
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
   "https://www.applykite.com/search/positions/phd/canada/earth-science",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
+  "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
   "https://www.applykite.com/search/positions/phd/canada/freshwater-ecology",
   "https://www.applykite.com/search/positions/phd/canada/geography",
   "https://www.applykite.com/search/positions/phd/canada/hydrology",
@@ -169,9 +171,9 @@
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
   "https://www.owlindex.com/academic-research-opportunities/fully-funded-ms-assistantship-rangeland-ecology-pasture-mealybug/24aa9cbc-ada3-4ffc-805b-ee56008153fd",
   "https://www.owlindex.com/service-explorer/master-explorer/details/2d609627-15b2-4d5e-8514-57cd121cb854?category-drop=62e11b03-b7cf-4b9c-98a8-bb3c88f07e5d",
+  "https://www.owlindex.com/service-explorer/master-explorer/details/a9f662a4-911a-4008-b0f0-ffed3ba6b713?category-drop=100c5cdd-2b04-48cb-a9bc-c069f8604c79",
   "https://www.owlindex.com/service-explorer/master-explorer/details/f206daea-9d9a-4add-8dbf-d358fadc7442?category-drop=ab8d09ba-d964-45ad-97ce-1d3e38afdc10",
   "https://www.owlindex.com/service-explorer/phd-explorer/details/197bcd1c-a0d3-4def-a586-d1dcf0700bc5?service_page=2&category-drop=179003e1-4fcb-4083-a5c0-3d064eb85292",
-  "https://www.owlindex.com/service-explorer/phd-explorer/details/6ca103da-7004-49e0-8f50-871fac3dea50",
   "https://www.pedersenfisherieslab.com/join",
   "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
   "https://www.scholarshipregion.com/texas-am-university-scholarships",
@@ -183,6 +185,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-22",
+   "positions": 9,
+   "post_id": "749483168464013_1695559849030710"
+  },
   {
    "date": "2026-12-21",
    "positions": 18,
@@ -325,6 +332,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-22",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121105",
+   "id": "7a55d50a8d0c",
+   "university": "south dakota state university",
+   "field": "Rangeland & Grassland Science",
+   "scheduled_for": "2026-12-25T14:15:00+00:00",
+   "post_id": "1695559905697371"
+  },
+  {
+   "date": "2026-12-22",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121265",
+   "id": "2fc95acc5834",
+   "university": "university of new hampshire",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2026-12-26T01:00:00+00:00",
+   "post_id": "1695559952364033"
+  },
   {
    "date": "2026-12-21",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121209",
@@ -741,6 +766,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-22",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1711861807252548",
+   "positions": [
+    "7a55d50a8d0c",
+    "2fc95acc5834",
+    "b914e1114303"
+   ]
+  },
   {
    "date": "2026-12-21",
    "slot": "evening",
