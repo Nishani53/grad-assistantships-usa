@@ -1,23 +1,23 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 336,
- "minutes": 8.3,
+ "listings": 343,
+ "minutes": 10.5,
  "stats": {
-  "opened": 69,
-  "unchanged": 4,
-  "ai_checks": 48,
+  "opened": 79,
+  "unchanged": 8,
+  "ai_checks": 50,
   "rule_checks": 0,
-  "published_pages": 15,
-  "rejected_pages": 33,
-  "fetch_errors": 17,
+  "published_pages": 18,
+  "rejected_pages": 32,
+  "fetch_errors": 20,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 124
+   "candidates": 120
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -124,20 +124,23 @@
   },
   "UBC Forestry Career Opportunities": {
    "ok": true,
-   "candidates": 1
+   "candidates": 3
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 87,
+   "candidates": 95,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): M.S. Student in Coastal/Urban Wetland Ecology",
-  "low confidence (0.20): Ph.D. Student in Coastal/Urban Wetland Ecology",
-  "off-topic: Master's and PhD opportunities in railway track performance",
-  "low confidence (0.50): PhD: Understanding How Soil Microbial Composition Shapes Car",
-  "low confidence (0.50): PhD in Forest Ecology and Management"
+  "off-topic: CDC Fellowship in Prion Disease Epidemiology",
+  "off-topic: PhD Student in Immune Engineering",
+  "off-topic: PhD Student in Molecular Biology and Experimental Therapeuti",
+  "off-topic: Fully Funded PhD Positions in Bioengineering and Structural ",
+  "low confidence (0.40): Doctoral student in Biology with focus on Green Infrastructu",
+  "low confidence (0.40): Fully Funded PhD Position in Salmonella Effector Biology, Ba",
+  "low confidence (0.50): Research Assistant - Potato virus biology",
+  "low confidence (0.30): Graduate Student Research Assistant in Soil Chemistry"
  ]
 }
