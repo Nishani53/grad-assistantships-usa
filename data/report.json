@@ -1,17 +1,17 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 343,
- "minutes": 10.5,
+ "listings": 340,
+ "minutes": 4.5,
  "stats": {
-  "opened": 79,
-  "unchanged": 8,
-  "ai_checks": 50,
+  "opened": 53,
+  "unchanged": 10,
+  "ai_checks": 30,
   "rule_checks": 0,
-  "published_pages": 18,
-  "rejected_pages": 32,
-  "fetch_errors": 20,
+  "published_pages": 15,
+  "rejected_pages": 15,
+  "fetch_errors": 13,
   "carried_over": 0
  },
  "sources": {
@@ -62,7 +62,7 @@
   "University of Maine Forest Resources": {
    "ok": false,
    "candidates": 0,
-   "error": "HTTP 503"
+   "error": "HTTP 404"
   },
   "University of Maine Cooperative Fish & Wildlife Unit": {
    "ok": false,
@@ -124,23 +124,17 @@
   },
   "UBC Forestry Career Opportunities": {
    "ok": true,
-   "candidates": 3
+   "candidates": 1
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 95,
+   "candidates": 104,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: CDC Fellowship in Prion Disease Epidemiology",
-  "off-topic: PhD Student in Immune Engineering",
-  "off-topic: PhD Student in Molecular Biology and Experimental Therapeuti",
-  "off-topic: Fully Funded PhD Positions in Bioengineering and Structural ",
-  "low confidence (0.40): Doctoral student in Biology with focus on Green Infrastructu",
-  "low confidence (0.40): Fully Funded PhD Position in Salmonella Effector Biology, Ba",
-  "low confidence (0.50): Research Assistant - Potato virus biology",
-  "low confidence (0.30): Graduate Student Research Assistant in Soil Chemistry"
+  "low confidence (0.20): PhD Scholarship in Human Health Nutritional Impact Modelling",
+  "low confidence (0.20): PhD Scholarship in Data Science for Healthy and Sustainable "
  ]
 }
