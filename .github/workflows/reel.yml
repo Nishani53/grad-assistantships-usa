@@ -3,13 +3,18 @@ name: Facebook reel (3 a week)
 on:
   schedule:
     - cron: "0 23 * * 0,2,4" # Sunday, Tuesday and Thursday at 23:00 UTC (6 pm US Eastern in winter, 7 pm in summer)
-                              # Sunday: "new this week". Tuesday and Thursday: "closing soon", with different positions.
+                              # Sunday: "new this week" (ag/forestry). Tuesday: engineering. Thursday: "closing soon" (ag/forestry).
   workflow_dispatch:          # lets you press "Run workflow" by hand
     inputs:
       preview:
         description: "Preview only: make the video and let me download it, do not post"
         type: boolean
         default: true
+      site:
+        description: "Which positions (auto = Tuesday engineering, other days ag/forestry)"
+        type: choice
+        options: [auto, ag, eng]
+        default: auto
 
 permissions:
   contents: write   # to remember which reel went out
@@ -59,9 +64,9 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.preview }}" = "true" ]; then
-            python -m pipeline.fbreel --preview --out reel-preview.mp4
+            python -m pipeline.fbreel --preview --out reel-preview.mp4 --site "${{ inputs.site }}"
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            python -m pipeline.fbreel --force
+            python -m pipeline.fbreel --force --site "${{ inputs.site }}"
           else
             python -m pipeline.fbreel
           fi
