@@ -20,6 +20,20 @@
   <link rel="preload" href="assets/fonts/YoungSerif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="data/listings.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="assets/style.css?v=6">
+<style>
+.beyond { padding: 60px 0 64px; border-top: 1px solid var(--rule); }
+.beyond h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 3.4vw, 2.4rem); margin: 0 0 10px; }
+.beyond .intro { margin: 0 0 26px; max-width: 46em; color: var(--ink-soft); font-size: 1.05rem; line-height: 1.6; }
+.beyond ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(3, 1fr); }
+.beyond li a { display: block; height: 100%; box-sizing: border-box; background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px 20px; text-decoration: none; color: var(--ink-soft); line-height: 1.5; transition: border-color .2s; }
+.beyond li a:hover, .beyond li a:focus-visible { border-color: var(--spruce); }
+.beyond li b { display: block; color: var(--spruce-deep); font-size: 1.05rem; margin-bottom: 4px; }
+.beyond .tip { margin: 24px 0 0; max-width: 46em; line-height: 1.6; color: var(--ink-soft); }
+.beyond .tip a, .beyond-hint a { color: var(--spruce); font-weight: 600; }
+.beyond-hint { margin: 4px 0 16px; color: var(--ink-soft); font-size: .95rem; }
+@media (max-width: 900px) { .beyond ul { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .beyond ul { grid-template-columns: 1fr; } .beyond { padding: 44px 0 48px; } }
+</style>
 </head>
 <body>
   <a class="skip" href="#list-top">Skip to positions</a>
@@ -138,6 +152,7 @@
     <h2 id="count" class="count"></h2>
     <p id="count-sub" class="count-sub" hidden></p>
 
+    <p class="beyond-hint">We can't catch every opening. <a href="#more-places">See other places to search</a></p>
     <p id="notice" class="notice" hidden></p>
     <ol id="list" class="list"></ol>
     <div class="more-wrap"><button id="more" type="button" class="btn" hidden>Show more</button></div>
@@ -145,6 +160,22 @@
     </div>
     </div>
   </main>
+
+  <section class="beyond" id="more-places" aria-labelledby="beyond-h">
+    <div class="wrap">
+      <h2 id="beyond-h">Don't stop at this list</h2>
+      <p class="intro">Hey aspirants, please don't limit yourself to these assistantships. There may be many more that this website couldn't track. Search these places too:</p>
+      <ul>
+        <li><a href="https://jobs.rwfm.tamu.edu/" target="_blank" rel="noopener"><b>Texas A&amp;M Natural Resources Job Board</b>Wildlife, fisheries, ecology and conservation. Search for “assistantship”.</a></li>
+        <li><a href="https://careercenter.eforester.org/" target="_blank" rel="noopener"><b>Society of American Foresters</b>Forestry jobs and graduate positions.</a></li>
+        <li><a href="https://careers.wildlife.org/" target="_blank" rel="noopener"><b>The Wildlife Society</b>Wildlife jobs and graduate positions.</a></li>
+        <li><a href="https://jobs.fisheries.org/" target="_blank" rel="noopener"><b>American Fisheries Society</b>Fisheries and aquatic science jobs and graduate positions.</a></li>
+        <li><a href="https://esa.org/career-development/job-sites/" target="_blank" rel="noopener"><b>Ecological Society of America</b>A long list of other job boards in ecology and the environment.</a></li>
+        <li><a href="https://www.findaphd.com/phds/phd.aspx?CID=US" target="_blank" rel="noopener"><b>FindAPhD</b>PhD projects and programs from many universities. Check the funding on each one.</a></li>
+      </ul>
+      <p class="tip"><b>Some positions are never advertised.</b> Look at the department pages of universities you like, and email professors whose work interests you. You can also use <a href="https://www.nsf.gov/funding/award-search" target="_blank" rel="noopener">NSF Award Search</a> to see which professors have research grants in your topic.</p>
+    </div>
+  </section>
 
   <section class="how" id="how" aria-labelledby="how-h">
     <div class="wrap">
