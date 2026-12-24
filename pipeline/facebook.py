@@ -40,9 +40,12 @@ def load(path: Path, default):
 
 def pick_new(listings: list[dict], posted: set[str], today: date) -> list[dict]:
     """Open, main-category positions found recently that were never posted."""
+    from .fbspotlight import has_place
     since = (today - timedelta(days=NEW_WITHIN_DAYS)).isoformat()
     out = []
     for x in listings:
+        if not has_place(x):
+            continue
         if x.get("category", "main") != "main":
             continue
         if x.get("deadline") and x["deadline"] < today.isoformat():

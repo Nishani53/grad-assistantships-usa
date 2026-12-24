@@ -17,6 +17,8 @@ import json
 import math
 import random
 import re
+import sys
+from contextlib import contextmanager
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -34,8 +36,65 @@ SITE_TEXT = "nareshkhanal.com.np/grad-assistantships-usa"
 # sunrise meadow palette (same as the website)
 INK, INK_SOFT, FOREST, TERRA = "#2a2118", "#6c5d4f", "#2f6b46", "#e0703c"
 CREAM, SAND, SAGE, PEACH = "#fffaf3", "#f3e7d6", "#dcebd2", "#ffe7d2"
+STOPS = [(0, (255, 231, 210)), (0.45, (253, 242, 226)), (1, (227, 240, 220))]      # background, top to bottom
+RINGS = ("#f6d9bf", "#d3e5c9")
+MAP_ON, MAP_OFF = "#cfe3c6", "#f1e8db"                                              # places with / without positions
+ON_DARK, DOT_OFF = "#d9ead2", "#e3d3bd"
+HEADER = "GRAD ASSISTANTSHIPS USA"
+CTA = "Links in today's posts  ·  tap our page name"
+
+# The same pictures for the engineering site, in its blue colours. themed("eng") switches to these while drawing.
+ENG_THEME = {
+    "INK": "#1b2433", "INK_SOFT": "#556173", "FOREST": "#1f4e8c", "TERRA": "#d9651f", "SAND": "#e1e8f2", "SAGE": "#dbe7f6",
+    "STOPS": [(0, (205, 224, 247)), (0.45, (240, 246, 253)), (1, (220, 233, 248))], "RINGS": ("#b9d1ee", "#c3d8f0"),
+    "MAP_ON": "#bfd5ef", "MAP_OFF": "#e9eff7", "ON_DARK": "#dbe7f6", "DOT_OFF": "#c5d3e6",
+    "HEADER": "ENGINEERING ASSISTANTSHIPS", "SITE_TEXT": "nareshkhanal.com.np/engineering-assistantships-usa",
+}
+ENG_COLORS = {
+    "Civil & Structural Engineering": "#1f4e8c",
+    "Geotechnical Engineering": "#8a5a3a",
+    "Transportation Engineering": "#4f5596",
+    "Construction Engineering & Management": "#b06a12",
+    "Environmental Engineering": "#2f7d4f",
+    "Water Resources & Coastal Engineering": "#1f7a8c",
+    "Mechanical Engineering": "#b4521f",
+    "Aerospace Engineering": "#2f6db0",
+    "Electrical & Electronics Engineering": "#9a7400",
+    "Computer Engineering & Robotics": "#6b3fa0",
+    "Chemical & Biomolecular Engineering": "#a6366b",
+    "Materials Science & Engineering": "#4f6470",
+    "Biomedical Engineering": "#c0392b",
+    "Industrial & Systems Engineering": "#3d7a6a",
+    "Energy & Nuclear Engineering": "#c25e00",
+    "Agricultural & Biological Engineering": "#5f7f22",
+    "Other engineering field": "#647468",
+}
+
+
+@contextmanager
+def themed(site: str, *modules):
+    """Draw with the engineering look: with themed("eng", fbstory): ...  ("ag" changes nothing)."""
+    if site != "eng":
+        yield
+        return
+    mods = [sys.modules[__name__], *modules]
+    saved = [{k: getattr(m, k) for k in ENG_THEME if hasattr(m, k)} for m in mods]
+    styles = dict(present.FIELD_STYLE)
+    try:
+        for m, old in zip(mods, saved):
+            for k in old:
+                setattr(m, k, ENG_THEME[k])
+        present.FIELD_STYLE.update({f: {"color": c} for f, c in ENG_COLORS.items()})
+        yield
+    finally:
+        for m, old in zip(mods, saved):
+            for k, v in old.items():
+                setattr(m, k, v)
+        present.FIELD_STYLE.clear()
+        present.FIELD_STYLE.update(styles)
 
 STORY_MIN_NEW = 3            # fewer new positions than this: show "closing soon" instead
+EVENING_REPEAT_DAYS = 7      # evening story: no position shown in a story during the last week
 SOON_DAYS = (7, 45)          # "closing soon" = deadline between 1 and ~6 weeks away
 
 # Facebook draws its own bar at the top and a reply box at the bottom of a story: keep text clear of both.
@@ -64,7 +123,8 @@ def _diverse(pool: list[dict], n: int) -> list[dict]:
 
 def choose(new: list[dict], listings: list[dict], today: date) -> tuple[str, list[dict], list[dict]]:
     """Returns (kind, three positions to show, positions to put on the map)."""
-    from .fbspotlight import citizens_only, score
+    from .fbspotlight import citizens_only, has_place, score
+    new, listings = [x for x in new if has_place(x)], [x for x in listings if has_place(x)]
     cut = (today + timedelta(days=SOON_DAYS[0])).isoformat()
     open_ = [x for x in listings if x.get("category", "main") == "main" and (not x.get("deadline") or x["deadline"] >= today.isoformat())]
     fresh = [x for x in new if x.get("category", "main") == "main" and not citizens_only(x)
@@ -84,7 +144,7 @@ def choose(new: list[dict], listings: list[dict], today: date) -> tuple[str, lis
 # --------------------------------------------------------------------------- drawing helpers
 def _background() -> Image.Image:
     """Peach at the top, cream in the middle, sage at the bottom, with faint tree rings in two corners."""
-    stops = [(0, (255, 231, 210)), (0.45, (253, 242, 226)), (1, (227, 240, 220))]
+    stops = STOPS
     col = []
     for y in range(H):
         t = y / (H - 1)
@@ -97,8 +157,8 @@ def _background() -> Image.Image:
     strip.putdata(col)
     im = strip.resize((W, H))
     d = ImageDraw.Draw(im)
-    _rings(d, W + 40, 300, 420, 7, "#f6d9bf")
-    _rings(d, -60, H - 260, 380, 11, "#d3e5c9")
+    _rings(d, W + 40, 300, 420, 7, RINGS[0])
+    _rings(d, -60, H - 260, 380, 11, RINGS[1])
     return im
 
 
@@ -170,6 +230,15 @@ SHORT_FIELD = {
     "Climate, Carbon & Environmental Science": "Climate & Carbon", "Agricultural & Resource Economics, Policy": "Ag Economics",
     "Rangeland & Grassland Science": "Rangeland", "Agricultural & Biological Engineering": "Ag Engineering",
     "Other related field": "Related fields",
+    # engineering site
+    "Civil & Structural Engineering": "Civil & Structural", "Geotechnical Engineering": "Geotechnical",
+    "Transportation Engineering": "Transportation", "Construction Engineering & Management": "Construction",
+    "Environmental Engineering": "Environmental", "Water Resources & Coastal Engineering": "Water & Coastal",
+    "Mechanical Engineering": "Mechanical", "Aerospace Engineering": "Aerospace",
+    "Electrical & Electronics Engineering": "Electrical", "Computer Engineering & Robotics": "Computer & Robotics",
+    "Chemical & Biomolecular Engineering": "Chemical", "Materials Science & Engineering": "Materials",
+    "Biomedical Engineering": "Biomedical", "Industrial & Systems Engineering": "Industrial",
+    "Energy & Nuclear Engineering": "Energy & Nuclear", "Other engineering field": "Other engineering",
 }
 
 
@@ -191,7 +260,7 @@ def _map(box: tuple[int, int, int, int], positions: list[dict]) -> Image.Image:
         for part in re.split(r"[Mm]", r["d"]):
             pts = [(ox + float(a) * s, oy + float(b) * s) for a, b in re.findall(r"(-?[\d.]+),(-?[\d.]+)", part)]
             if len(pts) >= 3:
-                d.polygon(pts, fill="#cfe3c6" if has else "#f1e8db", outline="#ffffff")
+                d.polygon(pts, fill=MAP_ON if has else MAP_OFF, outline="#ffffff")
     glow = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
     g = ImageDraw.Draw(glow)
     spots = []
@@ -223,7 +292,7 @@ def make_story(kind: str, picks: list[dict], on_map: list[dict], today: date, n_
 
     # header: ring logo, name, date
     _logo(d, pad + 26, TOP + 24)
-    d.text((pad + 70, TOP + 6), "GRAD ASSISTANTSHIPS USA", font=sans(30, 800), fill=TERRA)
+    d.text((pad + 70, TOP + 6), HEADER, font=sans(30, 800), fill=TERRA)
     day = (today.strftime("%a · %b ") + str(today.day)).upper()
     d.text((W - pad - d.textlength(day, font=sans(26, 600)), TOP + 10), day, font=sans(26, 600), fill=INK_SOFT)
     y = TOP + 92
@@ -232,7 +301,7 @@ def make_story(kind: str, picks: list[dict], on_map: list[dict], today: date, n_
     if kind == "new":
         num, nf, tf = str(n_new), serif(240), serif(60)
         nb = d.textbbox((0, 0), num, font=nf)
-        lines = ["new funded", "MS & PhD jobs", "today"]
+        lines = ["new MS & PhD", "positions", "today"]
         line_h = 70
         block = len(lines) * line_h - 18
         num_h = nb[3] - nb[1]
@@ -246,7 +315,7 @@ def make_story(kind: str, picks: list[dict], on_map: list[dict], today: date, n_
             d.text((tx, ty - lb[1]), ln, font=tf, fill=INK)
             ty += line_h
         y += head_h + 40
-        sub = f"{n_open} funded positions open right now"
+        sub = f"{n_open} positions open right now"
     else:
         _pill(d, pad, y, "CLOSING SOON", sans(26, 800), TERRA, "#ffffff")
         y += 74
@@ -256,7 +325,7 @@ def make_story(kind: str, picks: list[dict], on_map: list[dict], today: date, n_
             d.text((pad, y - lb[1]), ln, font=tf, fill=FOREST)
             y += 112
         y += 16
-        sub = f"{n_open} funded positions open right now"
+        sub = f"{n_open} positions open right now"
     d.text((pad, y), sub, font=sans(32, 600), fill=INK_SOFT)
     y += 40 + 30
 
@@ -319,7 +388,7 @@ def make_story(kind: str, picks: list[dict], on_map: list[dict], today: date, n_
     box = (pad - 10, y, W - pad + 10, BOTTOM)
     _shadowed_card(im, box, 70, fill=FOREST)
     d = ImageDraw.Draw(im)
-    _center(d, y + 24, "Links in today's posts  ·  tap our page name", sans(27, 600), "#d9ead2")
+    _center(d, y + 24, CTA, sans(27, 600), ON_DARK)
     for size in (36, 34, 32, 30):
         uf = sans(size, 800)
         if d.textlength(SITE_TEXT, font=uf) <= box[2] - box[0] - 60:
@@ -354,7 +423,9 @@ def run(new: list[dict], listings: list[dict], record: dict, today: date, graph:
         print(f"Facebook story: the {slot} story was already posted today.")
         return False
     if slot == "evening":
-        shown = {i for s in todays for i in s.get("positions", [])}
+        # nothing from any story of the last few days, so the same three positions don't come back every evening
+        since = (today - timedelta(days=EVENING_REPEAT_DAYS)).isoformat()
+        shown = {i for s in record.get("stories", []) if (s.get("date") or "") >= since for i in s.get("positions", [])}
         kind, picks, on_map = choose([], [x for x in listings if x.get("id") not in shown], today)
     else:
         kind, picks, on_map = choose(new, listings, today)

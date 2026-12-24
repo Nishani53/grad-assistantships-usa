@@ -3,7 +3,7 @@
 Each run (.github/workflows/instagram.yml, a few times a day) does whatever is still missing today:
   * feed posts: one 🌲 ag/forestry position and one ⚙️ engineering position a day, one per run, taking turns
     (a tall 4:5 picture drawn for the position, pipeline/igcard.py)
-  * one story a day: the same "new today / closing soon" picture as the Facebook story
+  * one story a day: ag/forestry one day, engineering the next ("new today" or "closing soon")
   * reels: every reel the Facebook robot posted is shared to Instagram too
 US-citizen-only positions are left out (same rule as Facebook). Instagram captions can't hold clickable links,
 so they say "link in bio". Uses the FB_PAGE_TOKEN secret (it has the Instagram permissions) and the
@@ -40,6 +40,7 @@ SITES = {
 }
 ORDER = ["ag", "eng"]          # the day's feed posts, in this order
 MAX_AGE_DAYS = 21              # feed posts show positions found in the last 3 weeks
+STORY_REPEAT_DAYS = 7          # a position shown in a story is not shown again for a week
 REEL_MAX_AGE_DAYS = 3          # Facebook reels newer than this are shared to Instagram
 COMMON_TAGS = "#gradschool #phd #phdlife #masters #assistantship #fundedphd #studyinusa #internationalstudents"
 
@@ -182,26 +183,48 @@ def feed(record: dict, today: date, ig: str, token: str, preview: bool, page_id:
     return False
 
 
+def story_site(record: dict, today: date) -> str:
+    """Stories take turns: the opposite of the last one posted before today (ag/forestry came last so far)."""
+    last = next((s.get("site") for s in record.get("stories", []) if s.get("date", "") < today.isoformat()), "ag")
+    return "ag" if last == "eng" else "eng"
+
+
 def story(record: dict, today: date, ig: str, token: str, page_id: str, preview: bool) -> bool:
     day = record.setdefault("days", {}).setdefault(today.isoformat(), {})
     if day.get("story"):
         return False
-    from .fbstory import choose, make_story
-    listings = story_free(load_listings("ag"))
+    from . import fbstory
+    from .fbspotlight import has_place
+    site = story_site(record, today)
+    listings = load_listings(site)
+    if not listings:                       # that site could not be read: use the other one
+        site = "ag" if site == "eng" else "eng"
+        listings = load_listings(site)
+    listings = [x for x in story_free(listings) if has_place(x)]
+    since = (today - timedelta(days=STORY_REPEAT_DAYS)).isoformat()
+    shown = {i for s in record.get("stories", []) if s.get("date", "") >= since for i in s.get("positions", [])}
     new = [x for x in listings if x.get("first_seen") == today.isoformat()]
-    kind, picks, on_map = choose(new, listings, today)
+    kind, picks, on_map = fbstory.choose([x for x in new if x["id"] not in shown],
+                                         [x for x in listings if x["id"] not in shown], today)
     if not picks:
         return False
     n_open = sum(1 for x in listings if x.get("category", "main") == "main"
                  and (not x.get("deadline") or x["deadline"] >= today.isoformat()))
-    png = make_story(kind, picks, on_map, today, len(new), n_open)
+    old_cta, fbstory.CTA = fbstory.CTA, "Apply links: tap our name, then the link in bio"
+    try:
+        with fbstory.themed(site):
+            png = fbstory.make_story(kind, picks, on_map, today, len(new), n_open)
+    finally:
+        fbstory.CTA = old_cta
     if preview:
         (ROOT / "ig-story.png").write_bytes(png)
-        print("[IG preview] story picture saved to ig-story.png")
+        print(f"[IG preview] {site} story picture saved to ig-story.png")
         return False
     mid = publish(ig, token, {"media_type": "STORIES", "image_url": hosted_png(page_id, token, png)})
     day["story"] = mid
-    print(f"Instagram story published ({mid}).")
+    record["stories"] = ([{"date": today.isoformat(), "site": site, "positions": [x["id"] for x in picks]}]
+                         + record.get("stories", []))[:60]
+    print(f"Instagram {site} story published ({mid}).")
     return True
 
 
@@ -222,7 +245,7 @@ def reels(record: dict, today: date, ig: str, token: str, preview: bool) -> bool
         src = _check(requests.get(f"{GRAPH}/{vid}", params={"fields": "source,description", "access_token": token},
                                   timeout=30), "reel link")
         text = (src.get("description") or "").split("http")[0].strip()
-        text = (text + "\n\n🔗 Full details: link in bio\n\n" + COMMON_TAGS + " " + SITES["ag"]["tags"]).strip()
+        text = (text + "\n\n🔗 Full details: link in bio\n\n" + COMMON_TAGS + " " + SITES[r.get("site") or "ag"]["tags"]).strip()
         mid = publish(ig, token, {"media_type": "REELS", "video_url": src["source"], "caption": text[:2150],
                                   "share_to_feed": "true"}, wait=600)
         record.setdefault("reels", []).insert(0, vid)

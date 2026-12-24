@@ -55,7 +55,7 @@ class ChooseTests(unittest.TestCase):
 
     def test_caption(self):
         text = fr.caption("new", [pos(1), pos(2, deadline="")], 6, 40, TODAY)
-        self.assertIn("6 new funded", text)
+        self.assertIn("6 new MS & PhD", text)
         self.assertIn("open until filled", text)
         self.assertIn("nareshkhanal.com.np/grad-assistantships-usa", text)
         self.assertIn("#GradSchool", text)

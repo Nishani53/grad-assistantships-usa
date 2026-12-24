@@ -40,7 +40,8 @@ from PIL import Image, ImageDraw
 
 from . import present
 from .fbimage import sans, serif, wrap
-from .fbstory import (CREAM, FOREST, INK, INK_SOFT, MAP, SAGE, SHORT_FIELD, SITE_TEXT, TERRA,
+from .fbstory import (CREAM, DOT_OFF, FOREST, HEADER, INK, INK_SOFT, MAP, MAP_OFF, MAP_ON, ON_DARK, SAGE,
+                      SHORT_FIELD, SITE_TEXT, STOPS, TERRA, themed,
                       _deadline_short, _diverse, _logo, _pill, _shadowed_card, _stipend_short)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,6 +50,7 @@ LISTINGS = DATA / "listings.json"
 REELS = DATA / "reels.json"
 GRAPH = "https://graph.facebook.com/" + os.environ.get("FB_GRAPH_VERSION", "v26.0")
 SITE_URL = "https://nareshkhanal.com.np/grad-assistantships-usa/"
+ENG_URL = "https://nareshkhanal.com.np/engineering-assistantships-usa/"
 
 W, H, FPS = 1080, 1920, 30
 LEFT, RIGHT = 64, 940          # keep clear of the buttons Facebook draws down the right side and along the bottom
@@ -62,6 +64,7 @@ SOON_WINDOW_DAYS = 45
 NO_REPEAT_DAYS = 28            # do not show the same position in two reels within four weeks
 WEEK_GAP_DAYS = 2              # at least 2 days between reels (3 a week: Sunday, Tuesday, Thursday)
 NEW_REEL_WEEKDAY = 6           # Sunday's reel shows "new this week"; the others show "closing soon" (Monday = 0)
+ENG_WEEKDAYS = (1, 2)          # Tuesday's reel is engineering (Wednesday too, in case GitHub starts it after midnight)
 AUDIO = True                   # the generated tune; False = silent reel
 
 HOOK_S, MAP_S, CARD_S, CTA_S = 3.4, 4.6, 3.2, 3.6
@@ -70,7 +73,8 @@ HOOK_S, MAP_S, CARD_S, CTA_S = 3.4, 4.6, 3.2, 3.6
 # --------------------------------------------------------------------------- choosing
 def choose(listings: list[dict], record: dict, today: date) -> tuple[str, list[dict], list[dict], int]:
     """Returns (kind, positions to show, open positions for the map, the number for the headline)."""
-    from .fbspotlight import citizens_only, score
+    from .fbspotlight import citizens_only, has_place, score
+    listings = [x for x in listings if has_place(x)]
     iso = today.isoformat()
     cut = (today + timedelta(days=MIN_DAYS_TO_DEADLINE)).isoformat()
     hi = (today + timedelta(days=SOON_WINDOW_DAYS)).isoformat()
@@ -103,21 +107,28 @@ def choose(listings: list[dict], record: dict, today: date) -> tuple[str, list[d
     return kind, picks, open_, max(count, len(picks))
 
 
-def caption(kind: str, picks: list[dict], count: int, n_open: int, today: date) -> str:
+def caption(kind: str, picks: list[dict], count: int, n_open: int, today: date, site: str = "ag") -> str:
     from .facebook import hashtags, nice_date
-    if kind == "new":
-        head = f"{count} new funded MS & PhD positions this week, and {n_open} open right now."
+    what, url = "MS & PhD positions", SITE_URL
+    if site == "eng":
+        from .fbeng import FIELD
+        what, url = "MS & PhD engineering positions", ENG_URL
+        tags = " ".join(["#Engineering", "#GradSchool", "#PhD"] + [FIELD[x["field"]][1] for x in picks if x.get("field") in FIELD])
     else:
-        head = f"{count} funded MS & PhD positions closing in the next few weeks."
+        tags = hashtags(picks)
+    if kind == "new":
+        head = f"{count} new {what} this week, and {n_open} open right now."
+    else:
+        head = f"{count} {what} closing in the next few weeks."
     lines = []
     for i, x in enumerate(picks, 1):
         when = "apply by " + nice_date(x["deadline"]) if x.get("deadline") else "open until filled"
         where = ", ".join(p for p in [x.get("university"), x.get("state")] if p)
         lines.append(f"{i}. {x.get('title', '').strip()} ({where}), {when}")
     return "\n\n".join([head, "\n".join(lines),
-                        f"All positions, free, with apply links:\n{SITE_URL}",
+                        f"All positions, free, with apply links:\n{url}",
                         "Know someone applying to grad school? Share this reel with them.",
-                        hashtags(picks)])
+                        tags])
 
 
 # --------------------------------------------------------------------------- animation helpers
@@ -144,7 +155,7 @@ def pop(x: float) -> float:
 
 
 def _gradient() -> Image.Image:
-    stops = [(0, (255, 231, 210)), (0.45, (253, 242, 226)), (1, (227, 240, 220))]
+    stops = STOPS
     col = []
     for y in range(H):
         t = y / (H - 1)
@@ -203,7 +214,7 @@ class Reel:
         im = _gradient()
         d = ImageDraw.Draw(im)
         _logo(d, LEFT + 26, 252)
-        d.text((LEFT + 70, 232), "GRAD ASSISTANTSHIPS USA", font=sans(30, 800), fill=TERRA)
+        d.text((LEFT + 70, 232), HEADER, font=sans(30, 800), fill=TERRA)
         day = (self.today.strftime("%b ") + str(self.today.day)).upper()
         d.text((RIGHT - d.textlength(day, font=sans(26, 600)), 236), day, font=sans(26, 600), fill=INK_SOFT)
         return im
@@ -226,8 +237,8 @@ class Reel:
     # ---- 1: the hook
     def _hook(self):
         b = self.base
-        num, lines = str(self.count), (["new funded", "MS & PhD positions", "this week"] if self.kind == "new"
-                                       else ["funded MS & PhD", "positions closing", "in weeks"])
+        num, lines = str(self.count), (["new MS & PhD", "positions", "this week"] if self.kind == "new"
+                                       else ["MS & PhD", "positions closing", "in weeks"])
         nf, tf = serif(330), serif(78)
 
         def draw_num(im, d):
@@ -244,7 +255,7 @@ class Reel:
             _pill(d, int((LEFT + RIGHT) / 2 - w / 2), 1160, label, f, TERRA, "#ffffff", padx=35, h=70)
 
         def draw_sub(im, d):
-            _ctext(d, (LEFT + RIGHT) / 2, 1290, f"{self.n_open} funded positions open right now", sans(34, 600), INK_SOFT)
+            _ctext(d, (LEFT + RIGHT) / 2, 1290, f"{self.n_open} positions open right now", sans(34, 600), INK_SOFT)
             _ctext(d, (LEFT + RIGHT) / 2, 1344, "United States and Canada", sans(30, 400), INK_SOFT)
 
         parts = [(Slab(b, 350, 760, draw_num), 0.1), (Slab(b, 790, 1110, draw_lines), 0.55),
@@ -313,7 +324,7 @@ class Reel:
                 x, y = mbox[0] + cx, mbox[1] + cy
                 if k < 1.6:   # a ring that spreads out and fades into the map colour
                     rr = r + 34 * (k / 1.6)
-                    d.ellipse((x - rr, y - rr, x + rr, y + rr), outline=_lerp_hex(TERRA, "#cfe3c6", clamp(k / 1.6)), width=4)
+                    d.ellipse((x - rr, y - rr, x + rr, y + rr), outline=_lerp_hex(TERRA, MAP_ON, clamp(k / 1.6)), width=4)
                 d.ellipse((x - r, y - r, x + r, y + r), fill=TERRA, outline="#ffffff", width=3)
             # the counter
             if t > 0.7:
@@ -321,8 +332,8 @@ class Reel:
                 s = str(val)
                 d.text((LEFT, count_y), s, font=nf, fill=FOREST)
                 nw = d.textbbox((0, 0), str(self.n_open), font=nf)[2]
-                d.text((LEFT + nw + 44, count_y + 22), "open funded", font=tf, fill=INK)
-                d.text((LEFT + nw + 44, count_y + 78), "positions right now", font=tf, fill=INK)
+                d.text((LEFT + nw + 44, count_y + 22), "positions open", font=tf, fill=INK)
+                d.text((LEFT + nw + 44, count_y + 78), "right now", font=tf, fill=INK)
             fields.put(frame, a=ease_out((t - 2.9) / 0.5))
             self.fade_out(frame, t, MAP_S)
         return scene
@@ -403,7 +414,7 @@ class Reel:
             for j in range(n):
                 on = j == i
                 r = 10 if on else 7
-                d.ellipse((x0 + j * gap - r, dots_y - r, x0 + j * gap + r, dots_y + r), fill=TERRA if on else "#e3d3bd")
+                d.ellipse((x0 + j * gap - r, dots_y - r, x0 + j * gap + r, dots_y + r), fill=TERRA if on else DOT_OFF)
         return scene
 
     # ---- 4: the address
@@ -426,7 +437,7 @@ class Reel:
                 if d.textlength(SITE_TEXT, font=uf) <= CW - 50:
                     break
             _ctext(d, cx, 920, SITE_TEXT, sans(size, 800), "#ffffff")
-            _ctext(d, cx, 975, "Updated every morning  ·  no sign-up", sans(26, 600), "#d9ead2")
+            _ctext(d, cx, 975, "Updated every morning  ·  no sign-up", sans(26, 600), ON_DARK)
 
         def draw_follow(im, d):
             label = "Follow this page for new positions"
@@ -460,7 +471,7 @@ def _map_parts(geo: dict, box: tuple[int, int, int, int], positions: list[dict])
         for part in re.split(r"[Mm]", r["d"]):
             pts = [(ox + float(a) * s, oy + float(b) * s) for a, b in re.findall(r"(-?[\d.]+),(-?[\d.]+)", part)]
             if len(pts) >= 3:
-                d.polygon(pts, fill="#cfe3c6" if has else "#f1e8db", outline="#ffffff")
+                d.polygon(pts, fill=MAP_ON if has else MAP_OFF, outline="#ffffff")
     spots = []
     for r in geo["regions"]:
         n = counts.get(r["name"], 0)
@@ -605,7 +616,7 @@ def post_reel(graph: str, page_id: str, token: str, mp4: Path, description: str,
 
 
 def run(listings: list[dict], record: dict, today: date, graph: str, page_id: str, token: str,
-        preview: bool = False, out: Path | None = None, force: bool = False) -> bool:
+        preview: bool = False, out: Path | None = None, force: bool = False, site: str = "ag") -> bool:
     """Make (and post) this week's reel. Updates record["reels"]. Returns True when a reel was posted."""
     last = max((r.get("date", "") for r in record.get("reels", [])), default="")
     if not preview and not force and last and (today - date.fromisoformat(last)).days < WEEK_GAP_DAYS:
@@ -616,16 +627,17 @@ def run(listings: list[dict], record: dict, today: date, graph: str, page_id: st
         print("Facebook reel: nothing to show.")
         return False
     n_open = len(on_map)
-    reel = Reel(kind, picks, on_map, count, n_open, today)
     path = out or (ROOT / "reel-preview.mp4" if preview else Path(tempfile.gettempdir()) / "reel.mp4")
     started = time.time()
-    make_video(reel, path)
-    print(f"Facebook reel ({kind}, {len(picks)} positions, {reel.duration:.1f}s): video made in {time.time() - started:.0f}s, "
+    with themed(site, sys.modules[__name__]):
+        reel = Reel(kind, picks, on_map, count, n_open, today)
+        make_video(reel, path)
+    print(f"Facebook reel ({site}, {kind}, {len(picks)} positions, {reel.duration:.1f}s): video made in {time.time() - started:.0f}s, "
           f"{path.stat().st_size / 1e6:.1f} MB -> {path}")
     if preview:
         return False
-    vid = post_reel(graph, page_id, token, path, caption(kind, picks, count, n_open, today))
-    record["reels"] = ([{"date": today.isoformat(), "kind": kind, "video_id": vid, "positions": [x.get("id") for x in picks]}]
+    vid = post_reel(graph, page_id, token, path, caption(kind, picks, count, n_open, today, site))
+    record["reels"] = ([{"date": today.isoformat(), "kind": kind, "site": site, "video_id": vid, "positions": [x.get("id") for x in picks]}]
                        + record.get("reels", []))[:60]
     print(f"Facebook reel posted ({vid}).")
     return True
@@ -643,16 +655,26 @@ def main(argv=None) -> int:
     ap.add_argument("--preview", action="store_true", help="make the video only, do not post it")
     ap.add_argument("--force", action="store_true", help="post even if a reel already went out this week")
     ap.add_argument("--out", type=Path, default=None)
+    ap.add_argument("--site", choices=["auto", "ag", "eng"], default="auto", help="auto = Tuesday engineering, else ag/forestry")
     args = ap.parse_args(argv)
     today = datetime.now(ZoneInfo("America/New_York")).date()
-    listings = _load(LISTINGS, {}).get("listings", [])
+    site = args.site if args.site != "auto" else ("eng" if today.weekday() in ENG_WEEKDAYS else "ag")
+    listings = []
+    if site == "eng":
+        from .instagram import load_listings
+        listings = load_listings("eng")
+        if not listings:
+            print("Facebook reel: the engineering positions could not be read, so this one is ag/forestry.")
+            site = "ag"
+    if site == "ag":
+        listings = _load(LISTINGS, {}).get("listings", [])
     record = _load(REELS, {"reels": []})
     page_id, token = os.environ.get("FB_PAGE_ID", "").strip(), os.environ.get("FB_PAGE_TOKEN", "").strip()
     preview = args.preview or not (page_id and token)
     if preview and not args.preview:
         print("Facebook reel: FB_PAGE_ID or FB_PAGE_TOKEN is not set, so the video is made but not posted.")
     try:
-        if run(listings, record, today, GRAPH, page_id, token, preview=preview, out=args.out, force=args.force):
+        if run(listings, record, today, GRAPH, page_id, token, preview=preview, out=args.out, force=args.force, site=site):
             REELS.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
     except Exception as e:  # noqa: BLE001 - a reel problem must never break anything else
         print(f"::warning::Facebook reel skipped: {e}", file=sys.stderr)

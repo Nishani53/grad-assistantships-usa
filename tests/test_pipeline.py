@@ -265,11 +265,11 @@ class FacebookPostTest(unittest.TestCase):
         from pipeline import facebook
         today = date(2026, 12, 1)
         rows = [
-            {"url": "a", "title": "A", "first_seen": "2026-12-01", "deadline": "2027-01-15", "category": "main"},
-            {"url": "b", "title": "B", "first_seen": "2026-12-01", "deadline": "2026-11-01", "category": "main"},
-            {"url": "c", "title": "C", "first_seen": "2026-12-01", "category": "possible"},
-            {"url": "d", "title": "D", "first_seen": "2026-10-01", "category": "main"},
-            {"url": "e", "title": "E", "first_seen": "2026-11-30", "category": "main"},
+            {"url": "a", "university": "University of Maine", "state": "Maine", "title": "A", "first_seen": "2026-12-01", "deadline": "2027-01-15", "category": "main"},
+            {"url": "b", "university": "University of Maine", "state": "Maine", "title": "B", "first_seen": "2026-12-01", "deadline": "2026-11-01", "category": "main"},
+            {"url": "c", "university": "University of Maine", "state": "Maine", "title": "C", "first_seen": "2026-12-01", "category": "possible"},
+            {"url": "d", "university": "University of Maine", "state": "Maine", "title": "D", "first_seen": "2026-10-01", "category": "main"},
+            {"url": "e", "university": "University of Maine", "state": "Maine", "title": "E", "first_seen": "2026-11-30", "category": "main"},
         ]
         got = [x["url"] for x in facebook.pick_new(rows, {"e"}, today)]
         self.assertEqual(got, ["a"])

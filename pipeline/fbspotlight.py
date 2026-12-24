@@ -9,6 +9,7 @@ Called from pipeline/facebook.py right after the summary is posted. A problem he
 """
 from __future__ import annotations
 
+import re
 import sys
 from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
@@ -64,6 +65,16 @@ def citizens_only(x: dict) -> bool:
     return x.get("international") == "US citizens / permanent residents only"
 
 
+# never posted: no university named, or a foreign one that got a state by mistake (add names here if one slips through)
+NOT_POSTED = re.compile(r"^\s*$|^see posting$|^university$|politecnico", re.I)
+
+
+def has_place(x: dict) -> bool:
+    """A real US or Canadian posting names its state or province. The few without one are nearly always in
+    another country (wrongly labelled by the checker), so they are never posted anywhere."""
+    return bool((x.get("state") or "").strip()) and not NOT_POSTED.search(x.get("university") or "")
+
+
 def _pair(x: dict) -> tuple[str, str]:
     return ((x.get("university") or "").strip().lower(), x.get("field") or "")
 
@@ -71,7 +82,7 @@ def _pair(x: dict) -> tuple[str, str]:
 def _usable(x: dict, today: date, already: set[str]) -> bool:
     cut = (today + timedelta(days=MIN_DAYS_TO_DEADLINE)).isoformat()
     return bool(x.get("id")) and x.get("url") not in already and x.get("category", "main") == "main" \
-        and not citizens_only(x) and (not x.get("deadline") or x["deadline"] >= cut)
+        and has_place(x) and not citizens_only(x) and (not x.get("deadline") or x["deadline"] >= cut)
 
 
 def reminder_score(x: dict, today: date) -> int:
