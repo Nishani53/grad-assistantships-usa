@@ -1,6 +1,18 @@
 {
  "reels": [
   {
+   "date": "2026-12-24",
+   "kind": "soon",
+   "site": "ag",
+   "video_id": "1580968213870891",
+   "positions": [
+    "7beb7c90afb9",
+    "3dc253cfa200",
+    "930a178141a0",
+    "54dba7eb3577"
+   ]
+  },
+  {
    "date": "2026-12-22",
    "kind": "soon",
    "video_id": "1219047350464363",
