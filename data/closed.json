@@ -3960,44 +3960,6 @@
    "category": "main"
   }
  },
- "cef4e100770a": {
-  "closed_on": "2026-12-11",
-  "listing": {
-   "id": "cef4e100770a",
-   "title": "PhD Student in Ecosystem Modeling and Remote Sensing",
-   "university": "University of Illinois Urbana-Champaign",
-   "department": "Natural Resources and Environmental Sciences",
-   "advisor": "Kaiyu Guan",
-   "city": "Urbana",
-   "state": "Illinois",
-   "country": "United States",
-   "degree": "PhD",
-   "field": "Remote Sensing, GIS & Data Science",
-   "topics": [
-    "Remote Sensing",
-    "Ecosystem Modeling",
-    "Artificial Intelligence",
-    "Agroecosystems"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "Applications are reviewed on a rolling basis",
-   "start_term": "",
-   "international": "Open to international applicants",
-   "how_to_apply": "Please email your application materials, including your CV, cover letter, transcripts, and three references to the admissions email with the appropriate prospective subject line.",
-   "summary": "The research group of Dr. Kaiyu Guan at the University of Illinois Urbana-Champaign is recruiting PhD students focused on ecosystem modeling, remote sensing, and artificial intelligence to address agricultural and environmental sustainability. Prospective students can apply through affiliated departments such as Natural Resources and Environmental Sciences, Plant Biology and Ecology, Informatics, or Computer Science.",
-   "url": "https://kaiyuguan.nres.illinois.edu",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-04",
-   "last_checked": "2026-12-04",
-   "category": "main"
-  }
- },
  "d1769154fb57": {
   "closed_on": "2026-12-11",
   "listing": {
@@ -10194,39 +10156,6 @@
    "category": "main"
   }
  },
- "bfc799816f86": {
-  "closed_on": "2026-12-18",
-  "listing": {
-   "id": "bfc799816f86",
-   "title": "PhD Student in Remote Sensing and Tropical Community Ecology",
-   "university": "University of Guelph",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Ontario",
-   "country": "Canada",
-   "degree": "PhD",
-   "field": "Remote Sensing, GIS & Data Science",
-   "topics": [],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The LEMR and GEO labs are seeking a PhD student for an interdisciplinary project involving remote sensing, tropical community ecology, and biodiversity conservation. The research investigates how macro-scale environmental variation shapes lemur species richness and interactions in dry forests of Madagascar.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-03",
-   "last_checked": "2026-12-11",
-   "category": "main"
-  }
- },
  "da0aa594b518": {
   "closed_on": "2026-12-18",
   "listing": {
@@ -16085,6 +16014,457 @@
    ],
    "first_seen": "2026-12-21",
    "last_checked": "2026-12-21",
+   "category": "main"
+  }
+ },
+ "14775217fba5": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "14775217fba5",
+   "title": "Prospective PhD Student in Ecosystem Modeling and Remote Sensing",
+   "university": "University of Illinois Urbana-Champaign",
+   "department": "Department of Natural Resources and Environmental Sciences",
+   "advisor": "Kaiyu Guan",
+   "city": "Urbana-Champaign",
+   "state": "Illinois",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "Agroecosystem Modeling",
+    "Remote Sensing",
+    "Artificial Intelligence",
+    "Ecosystem Science"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "Rolling basis",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Email a CV, cover letter or research statement, transcripts, and three references to the designated application email address.",
+   "summary": "The research group is recruiting prospective PhD students to work on AI-driven agroecosystem science, ecosystem modeling, and cross-scale remote sensing. Students can enroll through programs such as Natural Resources and Environmental Sciences, Plant Biology and Conservation, Informatics, or Computer Science.",
+   "url": "https://kaiyuguan.nres.illinois.edu",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-11",
+   "last_checked": "2026-12-18",
+   "category": "main"
+  }
+ },
+ "2d41e2e85229": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "2d41e2e85229",
+   "title": "Presidential Fellowship PhD Student in Nitrogen Management",
+   "university": "University of Maryland Center for Environmental Science",
+   "department": "",
+   "advisor": "",
+   "city": "",
+   "state": "Maryland",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Climate, Carbon & Environmental Science",
+   "topics": [
+    "nitrogen management",
+    "environmental sustainability"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Maryland Center for Environmental Science is offering Presidential Fellowships for motivated PhD students beginning in Fall 2027 through its Global Horizons, Local Impact initiative. The opportunity is connected with the Global Nitrogen Innovation Center for Clean Energy and the Environment, focusing on nitrogen management and environmental sustainability.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "category": "main"
+  }
+ },
+ "3e9f224ec865": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "3e9f224ec865",
+   "title": "Funded Master's Assistantship in AI-Driven Insect Pest Monitoring and Crop Stress Sensing",
+   "university": "The University of Tennessee Knoxville",
+   "department": "Department of Entomology and Plant Pathology",
+   "advisor": "",
+   "city": "Knoxville",
+   "state": "Tennessee",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "topics": [
+    "Insect Pest Monitoring",
+    "Crop Stress Sensing",
+    "AI in Agriculture",
+    "Computer Vision"
+   ],
+   "funding_status": "Funded",
+   "funding": "Funded master's assistantship",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply through the Department of Entomology and Plant Pathology at the University of Tennessee, Knoxville.",
+   "summary": "The GC PhytoEnto Sensing & AI Lab is offering a funded master's assistantship focused on developing low-cost sensing systems and artificial intelligence methods for real-time insect pest monitoring. Research combines computer vision, deep learning, and machine learning for agricultural applications.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/biology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "category": "main"
+  }
+ },
+ "7c72aa274c07": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "7c72aa274c07",
+   "title": "Graduate Student in Plant Virology",
+   "university": "University of Hawaiʻi",
+   "department": "",
+   "advisor": "Jing Zhou",
+   "city": "",
+   "state": "Hawaii",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "topics": [
+    "plant virology",
+    "plant pathology",
+    "plant disease"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The plant virology program at the University of Hawaiʻi is recruiting graduate students for both M.S. and Ph.D. study. The opportunity is suited to students interested in plant viruses, plant disease research, and related areas of plant biology and pathology.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "category": "main"
+  }
+ },
+ "8801058ce59e": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "8801058ce59e",
+   "title": "Master's Student in Avian Influenza Virus Vaccine Immunity",
+   "university": "University of Maryland",
+   "department": "",
+   "advisor": "Andrew Broadbent",
+   "city": "",
+   "state": "Maryland",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Animal, Dairy & Poultry Science",
+   "topics": [
+    "Avian Influenza",
+    "Vaccine Immunity",
+    "Virology",
+    "Immunology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Contact Andrew Broadbent at the University of Maryland.",
+   "summary": "The University of Maryland is seeking a Master's student to contribute to a research project investigating immune responses associated with vaccination against avian influenza. The project provides experience in virology, immunology, infectious disease research, and vaccine science.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/biology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "category": "main"
+  }
+ },
+ "984f8288405d": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "984f8288405d",
+   "title": "Graduate Research Assistantships in Entomology",
+   "university": "Kansas State University",
+   "department": "Department of Entomology",
+   "advisor": "Kim Eco Lab",
+   "city": "",
+   "state": "Kansas",
+   "country": "United States",
+   "degree": "MS or PhD",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "topics": [
+    "insect ecology",
+    "agroecology",
+    "pollinators",
+    "GIS"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded Graduate Research Assistantships",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Apply directly through the department application process.",
+   "summary": "The Kim Eco Lab is offering two fully funded Graduate Research Assistantships at the MSc or PhD level within the Department of Entomology. Research focuses on insect ecology, pollinator conservation, agroecology, regenerative agriculture, and GIS modeling.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/epigenetics",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-09",
+   "last_checked": "2026-12-16",
+   "category": "main"
+  }
+ },
+ "9fbcac2124c2": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "9fbcac2124c2",
+   "title": "PhD Student in Migratory Landbird Ecology",
+   "university": "Boreal Avian Modelling Centre",
+   "department": "",
+   "advisor": "",
+   "city": "Edmonton",
+   "state": "Alberta",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Avian Ecology",
+    "Migration",
+    "Boreal Forest",
+    "Population Trends"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This project investigates seasonal drivers of migratory landbird declines using high-resolution population density and trend products. The student will quantify changes in bird numbers across Canada's boreal forest and connect those patterns with migratory connectivity.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "category": "main"
+  }
+ },
+ "bdc5c794c63e": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "bdc5c794c63e",
+   "title": "PhD Opportunity in Fire Ecology and Forest-Savanna Mosaics",
+   "university": "University of British Columbia",
+   "department": "Department of Geography",
+   "advisor": "Naomi Schwartz",
+   "city": "",
+   "state": "British Columbia",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "Fire Ecology",
+    "Forest-Savanna Mosaics",
+    "Geospatial Analysis",
+    "Southeast Asia"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This project focuses on fire ecology and forest-savanna mosaic landscapes with a regional focus on Southeast Asia. The research involves ecological processes, landscape change, geospatial analysis, and fire-related environmental research.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "category": "main"
+  }
+ },
+ "be62ce3bd798": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "be62ce3bd798",
+   "title": "Funded Master’s Research Assistantship in Aquaculture and Aquatic Science",
+   "university": "Kentucky State University",
+   "department": "",
+   "advisor": "Patrick Erbland",
+   "city": "",
+   "state": "Kentucky",
+   "country": "United States",
+   "degree": "MS",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Aquaculture",
+    "Aquatic Science",
+    "Animal Behavior",
+    "Sensor Monitoring"
+   ],
+   "funding_status": "Funded",
+   "funding": "Funded assistantship",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "Contact Dr. Patrick Erbland to apply for the assistantship.",
+   "summary": "This master's research assistantship investigates fish behavior using video, audio, and motion sensors to develop automated, behavior-based feeding systems for aquaculture. The student will work at the intersection of aquaculture, aquatic science, animal behavior, and sensor-based monitoring.",
+   "url": "https://www.applykite.com/search/positions/master/united-states/biology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "category": "main"
+  }
+ },
+ "c9bed8b07f6d": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "c9bed8b07f6d",
+   "title": "PhD Student in Landscape Ecology",
+   "university": "University of Texas at El Paso",
+   "department": "Ecology and Evolutionary Biology (EEB) Program",
+   "advisor": "",
+   "city": "",
+   "state": "Texas",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Ecology & Conservation",
+   "topics": [
+    "landscape ecology",
+    "remote sensing",
+    "soil ecology"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "The University of Texas at El Paso Landscape Ecology Lab is considering applications for a Fall 2027 PhD student in the Ecology and Evolutionary Biology Program. The doctoral researcher will study the remote sensing of forest vegetation structure, roots, soil ecology, and ecosystem function.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "category": "main"
+  }
+ },
+ "d1d24f0e51a7": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "d1d24f0e51a7",
+   "title": "Ph.D. Student in Autonomous Agricultural Vehicle Safety",
+   "university": "University of California, Davis",
+   "department": "",
+   "advisor": "Farzaneh Khorsandi",
+   "city": "",
+   "state": "California",
+   "country": "United States",
+   "degree": "PhD",
+   "field": "Agricultural & Biological Engineering",
+   "topics": [
+    "agricultural robotics",
+    "autonomous vehicles",
+    "safety"
+   ],
+   "funding_status": "Not stated",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Farzaneh Khorsandi’s laboratory at the University of California, Davis is recruiting a Ph.D. student for research on autonomous agricultural vehicle safety. The student will investigate safety challenges associated with autonomous vehicles operating in agricultural environments.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/agriculture",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
+   "category": "main"
+  }
+ },
+ "d438f20ba0a3": {
+  "closed_on": "2026-12-25",
+  "listing": {
+   "id": "d438f20ba0a3",
+   "title": "PhD Student in Tropical Community Ecology and Remote Sensing",
+   "university": "University of Guelph",
+   "department": "Department of Geography, Environment & Geomatics",
+   "advisor": "",
+   "city": "",
+   "state": "Ontario",
+   "country": "Canada",
+   "degree": "PhD",
+   "field": "Remote Sensing, GIS & Data Science",
+   "topics": [
+    "Remote Sensing",
+    "Tropical Ecology",
+    "Biodiversity Conservation",
+    "Lemurs"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "This interdisciplinary project investigates how macro-scale environmental variation shapes lemur species richness, occurrence, and interactions in the dry forests of Madagascar. The research combines remote sensing, tropical community ecology, and biodiversity conservation.",
+   "url": "https://www.applykite.com/search/positions/phd/canada/ecology",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-18",
+   "last_checked": "2026-12-18",
    "category": "main"
   }
  }

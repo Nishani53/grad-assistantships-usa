@@ -1,17 +1,17 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 340,
- "minutes": 4.5,
+ "listings": 344,
+ "minutes": 3.8,
  "stats": {
-  "opened": 53,
-  "unchanged": 10,
-  "ai_checks": 30,
+  "opened": 45,
+  "unchanged": 7,
+  "ai_checks": 28,
   "rule_checks": 0,
-  "published_pages": 15,
-  "rejected_pages": 15,
-  "fetch_errors": 13,
+  "published_pages": 16,
+  "rejected_pages": 12,
+  "fetch_errors": 10,
   "carried_over": 0
  },
  "sources": {
@@ -128,13 +128,12 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 104,
+   "candidates": 99,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): PhD Scholarship in Human Health Nutritional Impact Modelling",
-  "low confidence (0.20): PhD Scholarship in Data Science for Healthy and Sustainable "
+  "off-topic: PhD Position in Urban and Housing Economics"
  ]
 }

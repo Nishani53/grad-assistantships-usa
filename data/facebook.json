@@ -13,6 +13,7 @@
   "https://applynow.co.zw/2026/11/02/ubc-funded-msc-and-phd-opportunities-2027",
   "https://artsci.tamu.edu/atmos-science/academics/prospective-students/graduate-student-opportunities-2027.html",
   "https://biology.wwu.edu/prospective-graduate-student-information",
+  "https://careers.eku.edu/jobs/graduate-assistant-environmental-health-science-sustainability-richmond-campus-kentucky-united-states-f346934a-4b33-42d2-abb0-b5836e7e77fe",
   "https://cfwe.auburn.edu/research-assistantships-and-positions/",
   "https://coloss.org/category/jobs",
   "https://csss.ca/professional-and-graduate-student-opportunities/",
@@ -23,6 +24,7 @@
   "https://eeb.uconn.edu/2026/12/04/ms-student-position-in-the-ecology-and-evolution-of-thermal-seasonal-physiology/",
   "https://entomology.umn.edu/people/jacob-simon",
   "https://ffgs.ifas.ufl.edu/jobs/Assistantship-Student",
+  "https://findajob.agu.org/jobs/phd/north-america",
   "https://findajob.agu.org/jobs/student-graduate/north-america",
   "https://fireecology.org/jobs-posts/category/Utah",
   "https://iafss.org/2026/11/phd-position-experiments-for-data-driven-fire-simulation-nyu-ignyte-lab",
@@ -92,6 +94,7 @@
   "https://pathabroad.africa/agriculture-opportunities",
   "https://phdfinder.com/2026/11/29/usa-phd-msc-position-in-turfgrass-science-at-oklahoma-state-university",
   "https://phdhunter.org/opportunities/fully-funded-phd-in-soil-science-2027-entry-19996",
+  "https://phdhunter.org/opportunities/phd-in-air-pollution-and-greenhouse-gas-research-19952",
   "https://plantscience.psu.edu/graduate/funding-opportunities",
   "https://propakistani.pk/2026/10/31/us-university-offers-30000-annual-salary-for-phd-students-in-aquaculture-research",
   "https://propakistani.pk/edunation/scholarships/graduate-assistantship-in-advancing-sustainable-materials-research-and-green-chemistry-phd",
@@ -118,7 +121,6 @@
   "https://www.applykite.com/search/positions/master/canada/geology",
   "https://www.applykite.com/search/positions/master/canada/mining-engineering",
   "https://www.applykite.com/search/positions/master/canada/petroleum-engineering",
-  "https://www.applykite.com/search/positions/master/united-states/biology",
   "https://www.applykite.com/search/positions/master/united-states/ecology",
   "https://www.applykite.com/search/positions/master/united-states/hydrology",
   "https://www.applykite.com/search/positions/master/united-states/veterinary-science",
@@ -134,7 +136,6 @@
   "https://www.applykite.com/search/positions/phd/united-states/climate-science",
   "https://www.applykite.com/search/positions/phd/united-states/electrical-engineering",
   "https://www.applykite.com/search/positions/phd/united-states/environmental-sustainability",
-  "https://www.applykite.com/search/positions/phd/united-states/epigenetics",
   "https://www.applykite.com/search/positions/phd/united-states/food-science",
   "https://www.applykite.com/search/positions/phd/united-states/neuroscience",
   "https://www.applykite.com/search/positions/phd/united-states/plant-biology",
@@ -165,6 +166,7 @@
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
   "https://www.owlindex.com/academic-research-opportunities/fully-funded-ms-assistantship-rangeland-ecology-pasture-mealybug/24aa9cbc-ada3-4ffc-805b-ee56008153fd",
   "https://www.owlindex.com/service-explorer/master-explorer/details/71f1ed20-837d-4c4b-b81c-9401387b3434?service_page=2&category-drop=03c1f05f-c731-404c-be80-da12b7090ac8",
+  "https://www.owlindex.com/service-explorer/master-explorer/details/90820535-413e-496b-a593-3e4142d0f4b9?service_page=2&category-drop=0cd0dc7f-81b6-40ec-802f-692dbc3e4989",
   "https://www.owlindex.com/service-explorer/master-explorer/details/a9f662a4-911a-4008-b0f0-ffed3ba6b713?category-drop=100c5cdd-2b04-48cb-a9bc-c069f8604c79",
   "https://www.owlindex.com/service-explorer/master-explorer/details/f206daea-9d9a-4add-8dbf-d358fadc7442?category-drop=ab8d09ba-d964-45ad-97ce-1d3e38afdc10",
   "https://www.owlindex.com/service-explorer/phd-explorer/details/197bcd1c-a0d3-4def-a586-d1dcf0700bc5?service_page=2&category-drop=179003e1-4fcb-4083-a5c0-3d064eb85292",
@@ -178,6 +180,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-25",
+   "positions": 4,
+   "post_id": "749483168464013_1698732538713441"
+  },
   {
    "date": "2026-12-24",
    "positions": 5,
@@ -335,6 +342,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-25",
+   "url": "https://phdhunter.org/opportunities/phd-in-air-pollution-and-greenhouse-gas-research-19952",
+   "id": "389877f11384",
+   "university": "north carolina state university",
+   "field": "Climate, Carbon & Environmental Science",
+   "scheduled_for": "2026-12-28T14:15:00+00:00",
+   "post_id": "1698732595380102"
+  },
+  {
+   "date": "2026-12-25",
+   "url": "https://www.owlindex.com/service-explorer/master-explorer/details/90820535-413e-496b-a593-3e4142d0f4b9?service_page=2&category-drop=0cd0dc7f-81b6-40ec-802f-692dbc3e4989",
+   "id": "392eef788434",
+   "university": "east tennessee state university",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2026-12-29T01:00:00+00:00",
+   "post_id": "1698732645380097"
+  },
   {
    "date": "2026-12-24",
    "url": "https://www.jobleads.com/us/job/2027-university-of-wyoming-graduate-teaching-assistantship-for-all-graduate-students--laramie--e9e2a8a1cdc956e95d180352deda7e6d1",
@@ -805,6 +830,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-25",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1890199548773286",
+   "positions": [
+    "389877f11384",
+    "392eef788434",
+    "5af25a5b53cf"
+   ]
+  },
   {
    "date": "2026-12-24",
    "slot": "evening",
