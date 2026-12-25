@@ -1,6 +1,24 @@
 {
  "posts": [
   {
+   "for": "2026-12-26",
+   "post_id": "1698962802023748",
+   "positions": [
+    "1705c351d64e",
+    "0eafb7e775b7",
+    "cceb241be254",
+    "b5fdd02e901c",
+    "0204f63c2c3d"
+   ],
+   "fields": [
+    "Geotechnical Engineering",
+    "Biomedical Engineering",
+    "Electrical & Electronics Engineering",
+    "Chemical & Biomolecular Engineering",
+    "Energy & Nuclear Engineering"
+   ]
+  },
+  {
    "for": "2026-12-25",
    "post_id": "1697866405466721",
    "positions": [
@@ -20,6 +38,11 @@
   }
  ],
  "posted": [
+  "1705c351d64e",
+  "0eafb7e775b7",
+  "cceb241be254",
+  "b5fdd02e901c",
+  "0204f63c2c3d",
   "d43b6f79a513",
   "2016df7b54f6",
   "1a77fe93ff1e",
