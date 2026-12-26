@@ -1,6 +1,24 @@
 {
  "posts": [
   {
+   "for": "2026-12-27",
+   "post_id": "1699955681924460",
+   "positions": [
+    "a7d308d247b3",
+    "e1dc7a9e2c70",
+    "62cf5ff07657",
+    "1c52aa9bf33e",
+    "cebd2bbe4d0c"
+   ],
+   "fields": [
+    "Materials Science & Engineering",
+    "Industrial & Systems Engineering",
+    "Environmental Engineering",
+    "Transportation Engineering",
+    "Computer Engineering & Robotics"
+   ]
+  },
+  {
    "for": "2026-12-26",
    "post_id": "1698962802023748",
    "positions": [
@@ -38,6 +56,11 @@
   }
  ],
  "posted": [
+  "a7d308d247b3",
+  "e1dc7a9e2c70",
+  "62cf5ff07657",
+  "1c52aa9bf33e",
+  "cebd2bbe4d0c",
   "1705c351d64e",
   "0eafb7e775b7",
   "cceb241be254",
