@@ -1,17 +1,17 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 344,
- "minutes": 3.8,
+ "listings": 341,
+ "minutes": 3.2,
  "stats": {
   "opened": 45,
-  "unchanged": 7,
-  "ai_checks": 28,
+  "unchanged": 12,
+  "ai_checks": 27,
   "rule_checks": 0,
-  "published_pages": 16,
-  "rejected_pages": 12,
-  "fetch_errors": 10,
+  "published_pages": 7,
+  "rejected_pages": 20,
+  "fetch_errors": 6,
   "carried_over": 0
  },
  "sources": {
@@ -128,12 +128,14 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 99,
+   "candidates": 84,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: PhD Position in Urban and Housing Economics"
+  "off-topic: NIH T32 Training Program in Health Integrated Technologies",
+  "outside the US and Canada: PhD Fellowship in Lipidomics and Metabolomics for Fish Biolo",
+  "low confidence (0.20): Advancing Environmental Risk Prediction through Distribution"
  ]
 }

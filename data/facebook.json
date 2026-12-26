@@ -343,6 +343,24 @@
  ],
  "spotlight": [
   {
+   "date": "2026-12-26",
+   "url": "https://www.scholarshipregion.com/texas-am-university-scholarships",
+   "id": "111aa4096b4e",
+   "university": "texas a&m university",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2026-12-29T14:15:00+00:00",
+   "post_id": "1699719768614718"
+  },
+  {
+   "date": "2026-12-26",
+   "url": "https://www.joshswaterjobs.com/wp-content/uploads/2026/11/UBC_OldenLab_GradRecruitment2027.pdf",
+   "id": "2cfd4791c578",
+   "university": "university of british columbia",
+   "field": "Water, Hydrology & Watersheds",
+   "scheduled_for": "2026-12-30T01:00:00+00:00",
+   "post_id": "1699719808614714"
+  },
+  {
    "date": "2026-12-25",
    "url": "https://phdhunter.org/opportunities/phd-in-air-pollution-and-greenhouse-gas-research-19952",
    "id": "389877f11384",
@@ -830,6 +848,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-26",
+   "slot": "morning",
+   "kind": "soon",
+   "post_id": "1193566193275561",
+   "positions": [
+    "a1e410956556",
+    "930a178141a0",
+    "7deaa952eec5"
+   ]
+  },
   {
    "date": "2026-12-25",
    "slot": "evening",
