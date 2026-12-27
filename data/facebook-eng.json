@@ -1,6 +1,24 @@
 {
  "posts": [
   {
+   "for": "2026-12-28",
+   "post_id": "1700986631821365",
+   "positions": [
+    "d2c896847cc7",
+    "fbafff49b772",
+    "2c4010c96ace",
+    "6c99abe7174c",
+    "dbdee5acd4a9"
+   ],
+   "fields": [
+    "Aerospace Engineering",
+    "Other engineering field",
+    "Biomedical Engineering",
+    "Agricultural & Biological Engineering",
+    "Civil & Structural Engineering"
+   ]
+  },
+  {
    "for": "2026-12-27",
    "post_id": "1699955681924460",
    "positions": [
@@ -56,6 +74,11 @@
   }
  ],
  "posted": [
+  "d2c896847cc7",
+  "fbafff49b772",
+  "2c4010c96ace",
+  "6c99abe7174c",
+  "dbdee5acd4a9",
   "a7d308d247b3",
   "e1dc7a9e2c70",
   "62cf5ff07657",
