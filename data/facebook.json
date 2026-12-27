@@ -55,7 +55,6 @@
   "https://jobs.rwfm.tamu.edu/view-job/?id=120664",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120716",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120736",
-  "https://jobs.rwfm.tamu.edu/view-job/?id=120740",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120745",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120775",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120784",
@@ -85,6 +84,7 @@
   "https://miriamjohnston.com/opportunities",
   "https://mun.ca/geography/news-articles/mun-geography-msc-position.php",
   "https://newsnowgh.com/study-in-usa-montana-state-university-graduate-scholarship-2027",
+  "https://newsnowgh.com/study-in-usa-oklahoma-state-university-scholarship-2027",
   "https://nextgenscholarship.com/university-of-georgia-graduate-research-assistantship-2027-fully-funded-masters-and-phd-study-in-the-usa",
   "https://nfn.ca/wp-content/uploads/2026/11/PFAS.Survey.Policy.Position.Advert.Fall_.26.pdf",
   "https://niche-canada.org/2026/11/18/how-canadians-ate-graduate-position-2027",
@@ -103,6 +103,7 @@
   "https://scasscsa.mcjobboard.net",
   "https://sgsup.asu.edu/PGA",
   "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology",
+  "https://techgeo.org/geospatial-phd-postdoc-opportunities-canada-december-2026",
   "https://warnell.uga.edu/job-type/assistantship",
   "https://warnell.uga.edu/job/field-research-lead-m-s-or-ph-d/",
   "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
@@ -113,7 +114,6 @@
   "https://www.applykite.com/positions/funded-msc-and-phd-opportunities-in-northern-forest-ecology-freshwater-biogeochemistry-and-environmental-change-m88jaredr0",
   "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
   "https://www.applykite.com/search/positions/master/all/freshwater-ecology",
-  "https://www.applykite.com/search/positions/master/canada/biology",
   "https://www.applykite.com/search/positions/master/canada/civil-engineering",
   "https://www.applykite.com/search/positions/master/canada/earth-science",
   "https://www.applykite.com/search/positions/master/canada/ecology",
@@ -123,22 +123,24 @@
   "https://www.applykite.com/search/positions/master/canada/petroleum-engineering",
   "https://www.applykite.com/search/positions/master/united-states/ecology",
   "https://www.applykite.com/search/positions/master/united-states/hydrology",
+  "https://www.applykite.com/search/positions/master/united-states/microbiology",
   "https://www.applykite.com/search/positions/master/united-states/veterinary-science",
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
   "https://www.applykite.com/search/positions/phd/canada/earth-science",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
   "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
-  "https://www.applykite.com/search/positions/phd/canada/hydrology",
   "https://www.applykite.com/search/positions/phd/canada/veterinary-science",
   "https://www.applykite.com/search/positions/phd/united-states/agriculture",
   "https://www.applykite.com/search/positions/phd/united-states/bioinformatics",
   "https://www.applykite.com/search/positions/phd/united-states/biology",
   "https://www.applykite.com/search/positions/phd/united-states/climate-science",
+  "https://www.applykite.com/search/positions/phd/united-states/economics",
   "https://www.applykite.com/search/positions/phd/united-states/electrical-engineering",
   "https://www.applykite.com/search/positions/phd/united-states/environmental-sustainability",
   "https://www.applykite.com/search/positions/phd/united-states/food-science",
   "https://www.applykite.com/search/positions/phd/united-states/neuroscience",
   "https://www.applykite.com/search/positions/phd/united-states/plant-biology",
+  "https://www.applykite.com/search/positions/phd/united-states/political-science",
   "https://www.ceu.edu/news/2026-12/special-call-phd-position-relational-baltic-seascapes-project",
   "https://www.clemson.edu/cafls/plant-environmental-sciences/students/assistantships.html",
   "https://www.conservation-careers.com/es/job/ph-d-graduate-research-assistantship-rangeland-ecology-cows-and-creeks-2",
@@ -168,7 +170,6 @@
   "https://www.owlindex.com/service-explorer/master-explorer/details/71f1ed20-837d-4c4b-b81c-9401387b3434?service_page=2&category-drop=03c1f05f-c731-404c-be80-da12b7090ac8",
   "https://www.owlindex.com/service-explorer/master-explorer/details/90820535-413e-496b-a593-3e4142d0f4b9?service_page=2&category-drop=0cd0dc7f-81b6-40ec-802f-692dbc3e4989",
   "https://www.owlindex.com/service-explorer/master-explorer/details/a9f662a4-911a-4008-b0f0-ffed3ba6b713?category-drop=100c5cdd-2b04-48cb-a9bc-c069f8604c79",
-  "https://www.owlindex.com/service-explorer/master-explorer/details/f206daea-9d9a-4add-8dbf-d358fadc7442?category-drop=ab8d09ba-d964-45ad-97ce-1d3e38afdc10",
   "https://www.owlindex.com/service-explorer/phd-explorer/details/197bcd1c-a0d3-4def-a586-d1dcf0700bc5?service_page=2&category-drop=179003e1-4fcb-4083-a5c0-3d064eb85292",
   "https://www.pedersenfisherieslab.com/join",
   "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
@@ -180,6 +181,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-27",
+   "positions": 8,
+   "post_id": "749483168464013_1700768395176522"
+  },
   {
    "date": "2026-12-25",
    "positions": 4,
@@ -342,6 +348,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-27",
+   "url": "https://newsnowgh.com/study-in-usa-oklahoma-state-university-scholarship-2027",
+   "id": "4e954813e0cb",
+   "university": "oklahoma state university",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2026-12-30T14:15:00+00:00",
+   "post_id": "1700768455176516"
+  },
+  {
+   "date": "2026-12-27",
+   "url": "https://techgeo.org/geospatial-phd-postdoc-opportunities-canada-december-2026",
+   "id": "cea721ce3ef6",
+   "university": "université de sherbrooke",
+   "field": "Remote Sensing, GIS & Data Science",
+   "scheduled_for": "2026-12-31T01:00:00+00:00",
+   "post_id": "1700768518509843"
+  },
   {
    "date": "2026-12-26",
    "url": "https://www.scholarshipregion.com/texas-am-university-scholarships",
@@ -848,6 +872,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-27",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1704128637919994",
+   "positions": [
+    "4e954813e0cb",
+    "cea721ce3ef6",
+    "33c0f911e609"
+   ]
+  },
   {
    "date": "2026-12-26",
    "slot": "evening",

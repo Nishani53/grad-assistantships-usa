@@ -1,23 +1,23 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 341,
- "minutes": 3.2,
+ "listings": 342,
+ "minutes": 5.1,
  "stats": {
-  "opened": 45,
-  "unchanged": 12,
-  "ai_checks": 27,
+  "opened": 46,
+  "unchanged": 3,
+  "ai_checks": 37,
   "rule_checks": 0,
-  "published_pages": 7,
-  "rejected_pages": 20,
+  "published_pages": 10,
+  "rejected_pages": 27,
   "fetch_errors": 6,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 120
+   "candidates": 121
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -111,7 +111,7 @@
   },
   "Canadian Society of Soil Science Opportunities": {
    "ok": true,
-   "candidates": 2
+   "candidates": 1
   },
   "Entomological Society of Canada Opportunities": {
    "ok": true,
@@ -128,14 +128,15 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 84,
+   "candidates": 111,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: NIH T32 Training Program in Health Integrated Technologies",
-  "outside the US and Canada: PhD Fellowship in Lipidomics and Metabolomics for Fish Biolo",
-  "low confidence (0.20): Advancing Environmental Risk Prediction through Distribution"
+  "low confidence (0.30): PhD Student in Robotics and Autonomous Forestry Machines",
+  "low confidence (0.00): PhD Position in Soil Microbial Carbon Feedbacks",
+  "low confidence (0.20): ACCE+ DLA Programme: Black carbon in upland ecosystems: unde",
+  "off-topic: Ph.D. opportunity in neurotoxicology"
  ]
 }
