@@ -1,6 +1,24 @@
 {
  "posts": [
   {
+   "for": "2026-12-29",
+   "post_id": "1701592938427401",
+   "positions": [
+    "72dbb4309b40",
+    "2f3ab2a12201",
+    "a953c33fb320",
+    "5562f4b91771",
+    "5b0d2d29a653"
+   ],
+   "fields": [
+    "Mechanical Engineering",
+    "Computer Engineering & Robotics",
+    "Environmental Engineering",
+    "Chemical & Biomolecular Engineering",
+    "Electrical & Electronics Engineering"
+   ]
+  },
+  {
    "for": "2026-12-28",
    "post_id": "1700986631821365",
    "positions": [
@@ -74,6 +92,11 @@
   }
  ],
  "posted": [
+  "72dbb4309b40",
+  "2f3ab2a12201",
+  "a953c33fb320",
+  "5562f4b91771",
+  "5b0d2d29a653",
   "d2c896847cc7",
   "fbafff49b772",
   "2c4010c96ace",
