@@ -15,6 +15,7 @@
   "https://biology.wwu.edu/prospective-graduate-student-information",
   "https://careers.eku.edu/jobs/graduate-assistant-environmental-health-science-sustainability-richmond-campus-kentucky-united-states-f346934a-4b33-42d2-abb0-b5836e7e77fe",
   "https://cfwe.auburn.edu/research-assistantships-and-positions/",
+  "https://cias.wisc.edu/news",
   "https://coloss.org/category/jobs",
   "https://csss.ca/professional-and-graduate-student-opportunities/",
   "https://eeb.uconn.edu/2026/11/09/phd-position-global-effects-of-grazing-on-carbon/",
@@ -27,19 +28,17 @@
   "https://findajob.agu.org/jobs/phd/north-america",
   "https://findajob.agu.org/jobs/student-graduate/north-america",
   "https://fireecology.org/jobs-posts/category/Utah",
+  "https://freshscholarship.com/gund-phd-research-assistantships-2027",
   "https://iafss.org/2026/11/phd-position-experiments-for-data-driven-fire-simulation-nyu-ignyte-lab",
   "https://interninsider.me/internships/agriculture-and-agri-food-canada-agriculture-et-agroalimentaire-canada/msc-student-nitrogen-budgeting-in-perennial-cropping-systems-8bce20c1-4539-48ae-87aa-a347e8ddd5bf",
   "https://interninsider.me/internships/the-university-of-georgia/graduate-research-assistant-huang-7df7e3b5-596a-4d7d-9ab9-209606c82eab",
   "https://jenniferraynor.com/recruitment",
   "https://jingzhang.wordpress.ncsu.edu/opportunities/",
-  "https://jobrxiv.org/job-category/phd",
-  "https://jobs.fisheries.org/job/coastal-sciences-doctoral-fellowship-division-of-coastal-sciences-school-of-ocean-science-and-engineering-the-university-of-southern-mississippi-ocean-springs-mississippi-2696",
   "https://jobs.rwfm.tamu.edu/view-job/?id=100620",
   "https://jobs.rwfm.tamu.edu/view-job/?id=117804",
   "https://jobs.rwfm.tamu.edu/view-job/?id=119826",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120092",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120170",
-  "https://jobs.rwfm.tamu.edu/view-job/?id=120180",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120299",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120347",
   "https://jobs.rwfm.tamu.edu/view-job/?id=120426",
@@ -76,6 +75,9 @@
   "https://jobs.rwfm.tamu.edu/view-job/?id=121243",
   "https://jobs.rwfm.tamu.edu/view-job/?id=121265",
   "https://jobs.rwfm.tamu.edu/view-job/?id=121278",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=121324",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=121325",
+  "https://jobs.rwfm.tamu.edu/view-job/?id=121350",
   "https://jobs.rwfm.tamu.edu/view-job?id=120469",
   "https://kaiyuguan.nres.illinois.edu",
   "https://lnkd.in/p/g6ZMMVWs",
@@ -146,7 +148,6 @@
   "https://www.conservation-careers.com/es/job/ph-d-graduate-research-assistantship-rangeland-ecology-cows-and-creeks-2",
   "https://www.conservation-careers.com/job/graduate-research-assistantship-in-aquatic-ecology-and-harmful-algal-blooms-phd",
   "https://www.conservation-careers.com/job/graduate-research-assistantship-in-rangeland-ecology-m-s",
-  "https://www.conservation-careers.com/job/graduate-research-assistantship-leading-to-a-ph-d-in-wildlife-ecology-waterfowl-and-wetlands-conservation",
   "https://www.conservation-careers.com/job/ph-d-graduate-research-assistantship-small-wetlands-in-agricultural-landscapes",
   "https://www.conservation-careers.com/job/phd-position",
   "https://www.csz-scz.ca/job-postings/fully-funded-2-year-msc-position-to-develop-and-validate-a-transgenic-zebrafish-line-to-quantify-pfas-effects-on-pancreatic-development-and-glucoregulatory-function",
@@ -181,6 +182,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-28",
+   "positions": 5,
+   "post_id": "749483168464013_1702069898379705"
+  },
   {
    "date": "2026-12-27",
    "positions": 8,
@@ -348,6 +354,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-28",
+   "url": "https://freshscholarship.com/gund-phd-research-assistantships-2027",
+   "id": "70ba456db5dd",
+   "university": "university of vermont",
+   "field": "Ecology & Conservation",
+   "scheduled_for": "2026-12-31T14:15:00+00:00",
+   "post_id": "1702069935046368"
+  },
+  {
+   "date": "2026-12-28",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121325",
+   "id": "84d0c9e94c30",
+   "university": "university of massachusetts amherst",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2027-01-01T01:00:00+00:00",
+   "post_id": "1702069975046364"
+  },
   {
    "date": "2026-12-27",
    "url": "https://newsnowgh.com/study-in-usa-oklahoma-state-university-scholarship-2027",
@@ -872,6 +896,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-28",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1761859645473262",
+   "positions": [
+    "70ba456db5dd",
+    "84d0c9e94c30",
+    "d905dabbfbc7"
+   ]
+  },
   {
    "date": "2026-12-27",
    "slot": "evening",

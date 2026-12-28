@@ -1,17 +1,17 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 342,
- "minutes": 5.1,
+ "listings": 344,
+ "minutes": 7.3,
  "stats": {
-  "opened": 46,
-  "unchanged": 3,
-  "ai_checks": 37,
+  "opened": 140,
+  "unchanged": 61,
+  "ai_checks": 68,
   "rule_checks": 0,
-  "published_pages": 10,
-  "rejected_pages": 27,
-  "fetch_errors": 6,
+  "published_pages": 27,
+  "rejected_pages": 41,
+  "fetch_errors": 11,
   "carried_over": 0
  },
  "sources": {
@@ -111,7 +111,7 @@
   },
   "Canadian Society of Soil Science Opportunities": {
    "ok": true,
-   "candidates": 1
+   "candidates": 2
   },
   "Entomological Society of Canada Opportunities": {
    "ok": true,
@@ -128,15 +128,13 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 111,
+   "candidates": 101,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.30): PhD Student in Robotics and Autonomous Forestry Machines",
-  "low confidence (0.00): PhD Position in Soil Microbial Carbon Feedbacks",
-  "low confidence (0.20): ACCE+ DLA Programme: Black carbon in upland ecosystems: unde",
-  "off-topic: Ph.D. opportunity in neurotoxicology"
+  "low confidence (0.50): Aquaculture PhD | Southern Rock Lobster Post-Harvest Vitalit",
+  "low confidence (0.30): Graduate Research Assistant"
  ]
 }
