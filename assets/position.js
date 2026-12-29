@@ -40,4 +40,37 @@
     native.hidden = false;
     native.addEventListener("click", () => navigator.share({ title: document.title, url: copyBtn ? copyBtn.dataset.copy : location.href }).catch(() => {}));
   }
+
+  // "Email the professor": fill in the draft while typing. Name and degree are remembered on this device only.
+  const mailer = document.querySelector(".mailer");
+  if (mailer) {
+    const KEY = "gau-mail", text = mailer.querySelector(".mailer-text"), base = text.textContent;
+    const fields = [...mailer.querySelectorAll("[data-fill]")], ticks = [...mailer.querySelectorAll("[data-q]")];
+    const mail = mailer.querySelector("[data-mail]"), gmail = mailer.querySelector("[data-gmail]"), cp = mailer.querySelector("[data-mailcopy]");
+    let kept = [];
+    try { kept = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) {}
+    fields.slice(0, 2).forEach((f, i) => { f.value = typeof kept[i] === "string" ? kept[i] : ""; });
+    let body = base;
+    const write = () => {
+      body = base;
+      ticks.forEach((t) => { if (!t.checked) body = body.replace("- " + t.dataset.q + "\n", ""); });
+      if (ticks.length && !ticks.some((t) => t.checked)) body = body.replace("May I ask:\n\n", "");
+      fields.forEach((f) => { const v = f.value.trim(); if (v) body = body.split(f.dataset.fill).join(v); });
+      text.textContent = "";
+      body.split(/(\[[^\]]+\])/).forEach((part) => {
+        if (fields.some((f) => f.dataset.fill === part)) { const m = document.createElement("mark"); m.textContent = part; text.append(m); } else text.append(part);
+      });
+      const e = encodeURIComponent, s = e(mailer.dataset.subject), b = e(body.replace(/\n/g, "\r\n")), to = mailer.dataset.to;
+      mail.href = `mailto:${to}?subject=${s}&body=${b}`;
+      gmail.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${e(to)}&su=${s}&body=${b}`;
+      try { localStorage.setItem(KEY, JSON.stringify(fields.slice(0, 2).map((f) => f.value))); } catch (err) {}
+    };
+    [...fields, ...ticks].forEach((f) => f.addEventListener("input", write));
+    gmail.hidden = cp.hidden = false;
+    cp.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(body); toast("Email copied. Paste it into your own email."); }
+      catch (e) { getSelection().selectAllChildren(text); toast("Selected. Now copy it."); }
+    });
+    write();
+  }
 })();

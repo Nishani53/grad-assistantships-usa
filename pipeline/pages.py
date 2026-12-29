@@ -24,13 +24,13 @@ from urllib.parse import quote, urlencode
 
 from PIL import Image, ImageDraw
 
-from . import config, fbimage, present, store
+from . import config, fbimage, mailer, present, store
 
 PAGES = Path("p")
 SITEMAP = Path("sitemap.xml")
 CLOSED = store.DATA / "closed.json"
 SITE = config.SITE_URL
-ASSET_VERSION = "6"
+ASSET_VERSION = "7"
 KEEP_FIELDS = ("id", "title", "university", "department", "advisor", "city", "state", "country", "degree", "field",
                "topics", "funding_status", "funding", "stipend", "tuition", "deadline", "deadline_note", "start_term",
                "international", "how_to_apply", "summary", "url", "sources", "first_seen", "last_checked", "category")
@@ -313,6 +313,8 @@ def page_html(x: dict, pool: list[dict], today: date, closed_on: str = "") -> st
     <div class="pos-actions">
       {"".join(actions)}
     </div>
+    {"" if closed_on else mailer.helper(x, info["left"])}
+    {mailer.SOP}
     <section class="share" aria-label="Share this position">
       <p class="share-label">Share with a friend who should apply</p>
       <div class="share-row">
@@ -321,7 +323,7 @@ def page_html(x: dict, pool: list[dict], today: date, closed_on: str = "") -> st
     </section>
     <p class="meta">Found {esc(present.nice_date(x['first_seen']))} on {esc(sources)}. Last checked {esc(present.nice_date(x['last_checked']))}.
       Details are pulled from the posting automatically and can be wrong, so always read the original and email the advisor before you apply.
-      <a href="{esc(issue_link(x))}" target="_blank" rel="noopener">Report a problem</a></p>
+      <a href="{esc(mailer.problem_link(x, url))}">Report a problem by email</a> or <a href="{esc(issue_link(x))}" target="_blank" rel="noopener">on GitHub</a>.</p>
   </article>
   {similar_block}
 </main>

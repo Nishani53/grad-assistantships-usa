@@ -488,3 +488,30 @@ h1 { font-family: var(--display); font-weight: 400; font-size: clamp(2.4rem, 4.6
   .bar .bar-inner, .bar-inner { gap: 6px; }
   .bar nav a { padding: 8px 6px; }
 }
+
+/* position pages: "Email the professor" helper and SOP link */
+.mailer { margin: 0 0 14px; border: 1.5px solid var(--sage-2); border-radius: 18px; background: var(--sage); overflow: hidden; }
+.mailer summary { display: flex; align-items: center; gap: 16px; padding: 18px 20px; cursor: pointer; list-style: none; }
+.mailer summary::-webkit-details-marker { display: none; }
+.mailer summary::after { content: ""; width: 10px; height: 10px; margin: -4px 6px 0 auto; flex: none; border: solid var(--spruce); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); transition: transform .2s; }
+.mailer[open] summary::after { transform: rotate(225deg); margin-top: 6px; }
+.mailer summary svg { width: 30px; height: 30px; flex: none; fill: none; stroke: var(--spruce); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.mailer summary b { display: block; font-size: 1.1rem; color: var(--spruce-deep); }
+.mailer summary span span { color: var(--ink-soft); }
+.mailer-in { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 26px; padding: 22px 20px 20px; background: #fff; }
+.mailer-fields { display: grid; gap: 14px; align-content: start; }
+.mailer-fields > label { display: grid; gap: 5px; font-weight: 600; font-size: .95rem; }
+.mailer input[type=text], .mailer textarea { font: inherit; font-weight: 400; font-size: 1rem; color: var(--ink); padding: 11px 13px; border: 1.5px solid var(--rule); border-radius: 12px; background: var(--lichen-2); width: 100%; resize: vertical; }
+.mailer fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+.mailer legend { padding: 0; margin-bottom: 6px; font-weight: 600; font-size: .95rem; }
+.mailer fieldset label { display: flex; align-items: center; gap: 9px; }
+.mailer fieldset input { width: 18px; height: 18px; accent-color: var(--spruce); flex: none; }
+.mailer-text { margin: 0; padding: 18px 20px; white-space: pre-wrap; overflow-wrap: anywhere; font: 1rem/1.6 var(--text); background: var(--lichen-2); border: 1px solid var(--rule); border-radius: 14px; }
+.mailer-text mark { background: var(--gold-wash); color: var(--gold-deep); border-radius: 4px; padding: 0 2px; }
+.mailer-where { margin: 12px 0; font-size: .95rem; overflow-wrap: anywhere; }
+.mailer-go { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+.mailer-note { margin: 12px 0 0; font-size: .9rem; color: var(--ink-soft); }
+.soplink { display: block; margin: 0 0 26px; padding: 16px 20px; border-radius: 18px; background: var(--peach); color: var(--ink); text-decoration: none; }
+.soplink b { color: var(--spruce-deep); }
+.soplink:hover { color: var(--ink); text-decoration: underline; }
+@media (max-width: 760px) { .mailer-in { grid-template-columns: minmax(0, 1fr); } .mailer-go .btn { flex: 1 1 auto; justify-content: center; } }
