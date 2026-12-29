@@ -34,6 +34,17 @@
 @media (max-width: 900px) { .beyond ul { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .beyond ul { grid-template-columns: 1fr; } .beyond { padding: 44px 0 48px; } }
 </style>
+<style>
+.sopband { background: linear-gradient(120deg, var(--sage), var(--peach)); padding: 48px 0; }
+.sopband .wrap { display: flex; align-items: center; justify-content: space-between; gap: 28px 56px; }
+.sopband h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.2; margin: 0 0 10px; text-wrap: balance; }
+.sopband p { margin: 0; max-width: 46em; line-height: 1.6; }
+.sopband a { flex: none; background: var(--spruce); color: #fff; font-weight: 700; padding: 15px 26px; border-radius: 999px; text-decoration: none; }
+.sopband a:hover { background: var(--spruce-deep); }
+@media (max-width: 600px) { .hero-top nav .pill { display: none; } }
+@media (max-width: 480px) { .hero-top .brand { font-size: .98rem; gap: 7px; } .hero-top .bar-inner { gap: 6px; } .hero-top nav a { padding: 8px 6px; } }
+@media (max-width: 760px) { .sopband .wrap { flex-direction: column; align-items: stretch; } .sopband a { text-align: center; } }
+</style>
 </head>
 <body>
   <a class="skip" href="#list-top">Skip to positions</a>
@@ -44,6 +55,7 @@
       <div class="wrap bar-inner">
         <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Grad Assistantships USA</a>
         <nav aria-label="Site">
+          <a href="sop-help.html" class="hide-sm">SOP help</a>
           <a href="#how" class="hide-sm">How it works</a>
           <a href="?view=saved#list-top" id="nav-saved"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Saved <span class="badge" data-saved-count hidden></span></a>
           <a id="submit-top" class="pill" href="#how" target="_blank" rel="noopener">Submit a position</a>
@@ -177,6 +189,16 @@
     </div>
   </section>
 
+  <section class="sopband" id="sop-help" aria-labelledby="sop-h">
+    <div class="wrap">
+      <div>
+        <h2 id="sop-h">Found one you love? Let's make your application stronger</h2>
+        <p>A free guide to your statement of purpose, a private draft check, and honest feedback from a PhD student who once applied from abroad. Five drafts a month, free of charge.</p>
+      </div>
+      <a href="sop-help.html">Get free SOP help</a>
+    </div>
+  </section>
+
   <section class="how" id="how" aria-labelledby="how-h">
     <div class="wrap">
       <h2 id="how-h">How positions get here</h2>
@@ -257,7 +279,7 @@
   <footer class="foot">
     <div class="wrap foot-inner">
       <p>Developed by <a href="https://nareshkhanal.com.np/" target="_blank" rel="noopener">Naresh Khanal</a>. Free for every student, no sign-up.</p>
-      <nav aria-label="More"><a href="privacy.html">Privacy</a><a id="repo-link" href="#" target="_blank" rel="noopener">Source code</a></nav>
+      <nav aria-label="More"><a href="sop-help.html">SOP help</a><a href="privacy.html">Privacy</a><a id="repo-link" href="#" target="_blank" rel="noopener">Source code</a></nav>
     </div>
   </footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

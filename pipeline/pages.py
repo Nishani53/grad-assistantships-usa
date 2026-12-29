@@ -412,7 +412,7 @@ def _remove_wrong_case_folder() -> None:
 
 
 def sitemap(items: list[dict]) -> str:
-    rows = [f"<url><loc>{esc(SITE)}</loc></url>"]
+    rows = [f"<url><loc>{esc(SITE)}</loc></url>", f"<url><loc>{esc(SITE)}sop-help.html</loc></url>"]
     for x in items:
         rows.append(f"<url><loc>{esc(SITE)}p/{esc(x['id'])}/</loc><lastmod>{esc(x.get('first_seen', ''))}</lastmod></url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
