@@ -1,6 +1,24 @@
 {
  "posts": [
   {
+   "for": "2026-12-30",
+   "post_id": "1703268164926545",
+   "positions": [
+    "cf337d2a74e9",
+    "2980b664e1c8",
+    "4eb3ae3ce312",
+    "6d794c1224b4",
+    "70bbcc7ec372"
+   ],
+   "fields": [
+    "Construction Engineering & Management",
+    "Water Resources & Coastal Engineering",
+    "Materials Science & Engineering",
+    "Energy & Nuclear Engineering",
+    "Industrial & Systems Engineering"
+   ]
+  },
+  {
    "for": "2026-12-29",
    "post_id": "1701592938427401",
    "positions": [
@@ -92,6 +110,11 @@
   }
  ],
  "posted": [
+  "cf337d2a74e9",
+  "2980b664e1c8",
+  "4eb3ae3ce312",
+  "6d794c1224b4",
+  "70bbcc7ec372",
   "72dbb4309b40",
   "2f3ab2a12201",
   "a953c33fb320",
