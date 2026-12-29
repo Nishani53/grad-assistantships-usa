@@ -94,7 +94,7 @@ def country_of(state: str, given: str) -> str:
 
 
 def make_listings(positions: list[dict], url: str, source: str, today: date, checked_by: str,
-                  old: dict[str, dict], min_confidence: float | None = None) -> tuple[list[dict], list[str]]:
+                  old: dict[str, dict]) -> tuple[list[dict], list[str]]:
     """Validate positions returned by the checker. Returns (listings, reasons_for_drops)."""
     norm = web.normalize_url(url)
     out, drops = [], []
@@ -107,7 +107,7 @@ def make_listings(positions: list[dict], url: str, source: str, today: date, che
             conf = float(p.get("confidence", 0))
         except (TypeError, ValueError):
             conf = 0.0
-        if conf < (config.AI_MIN_CONFIDENCE if min_confidence is None else min_confidence):
+        if conf < config.AI_MIN_CONFIDENCE:
             drops.append(f"low confidence ({conf:.2f}): {title[:60]}")
             continue
         deadline = rules.parse_any_date(p.get("deadline", "")) if p.get("deadline") else None
@@ -197,10 +197,24 @@ def _richness(item: dict) -> int:
         (2 if item.get("checked_by") == "AI" else 0) + (1 if ".edu" in item.get("url", "") else 0)
 
 
+_NOTE_DATE = re.compile(r"^(?:(?:application )?deadline:?|apply by|applications? due(?: by)?|due|closes)?\s*"
+                        r"([A-Z][a-z]+\.? \d{1,2},? 20\d\d)\s*(?:\((?:passed|closed|expired)\))?\.?$", re.I)
+
+
+def deadline_from_note(item: dict) -> None:
+    """The AI sometimes writes a plain date in the deadline note and leaves the deadline empty, so a closed
+    position looks open. Move such a date to the deadline. Notes like "Review begins January 15" stay notes."""
+    m = _NOTE_DATE.match((item.get("deadline_note") or "").strip()) if not item.get("deadline") else None
+    d = rules.parse_any_date(m.group(1)) if m else None
+    if d:
+        item["deadline"], item["deadline_note"] = d.isoformat(), ""
+
+
 def finalize(listings: list[dict], today: date) -> list[dict]:
     """Drop expired items and merge copies of the same position found on different sites."""
     keep: list[dict] = []
     for item in listings:
+        deadline_from_note(item)
         if item.get("deadline") and item["deadline"] < (today - timedelta(days=config.KEEP_AFTER_DEADLINE_DAYS)).isoformat():
             continue
         if not item.get("deadline"):
