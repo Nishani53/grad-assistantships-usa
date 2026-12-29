@@ -1,9 +1,9 @@
 {
  "site": "Grad Assistantships USA",
- "last_updated": "2026-12-28 15:58 EST",
- "count": 287,
+ "last_updated": "2026-12-28 19:21 EST",
+ "count": 276,
  "possibly_related": 16,
- "new_this_week": 130,
+ "new_this_week": 133,
  "fields": [
   "Forestry & Forest Ecology",
   "Wildlife & Fisheries",
@@ -24,6 +24,117 @@
   "Other related field"
  ],
  "listings": [
+  {
+   "id": "f2d76c84b0ac",
+   "title": "Amphibian Ecotoxicology Graduate Position",
+   "university": "Queen's University",
+   "department": "Biology or Environmental Studies",
+   "advisor": "Dr. Diane Orihel",
+   "city": "Kingston",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Ecology & Conservation",
+   "topics": [
+    "microplastics",
+    "ecotoxicology",
+    "amphibians",
+    "freshwater ecology"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "December 15, 2026",
+   "start_term": "May 2027 or September 2027",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Email a cover letter, CV, transcripts, writing sample, and reference contacts to the recruitment email.",
+   "summary": "This position investigates whether legacy microplastics remain a risk to the health of American toads in boreal lakes through field sampling and in situ experiments. The student will join the Queen's Ecotoxicology for Environmental Policy research group and collaborate on broader freshwater ecosystem recovery research.",
+   "url": "https://www.queensu.ca/ensc/sites/enscwww/files/uploaded_files/pELAstic_Recruitment26_Final.pdf",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-29",
+   "last_checked": "2026-12-29",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "92924f043d64",
+   "title": "Sediment Remediation Graduate Position",
+   "university": "Queen's University",
+   "department": "Biology or Environmental Studies",
+   "advisor": "Dr. Diane Orihel",
+   "city": "Kingston",
+   "state": "Ontario",
+   "country": "Canada",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Water, Hydrology & Watersheds",
+   "topics": [
+    "microplastics",
+    "sediment remediation",
+    "limnology",
+    "environmental chemistry"
+   ],
+   "funding_status": "Funded",
+   "funding": "",
+   "stipend": "",
+   "tuition": "Not stated",
+   "deadline": "",
+   "deadline_note": "December 15, 2026",
+   "start_term": "May 2027 or September 2027",
+   "international": "US citizens / permanent residents only",
+   "how_to_apply": "Email a cover letter, CV, transcripts, writing sample, and reference contacts to the recruitment email.",
+   "summary": "This research examines factors controlling the degradation of microplastics in boreal lake sediments and tests novel remediation techniques using field-based experiments. The successful candidate will work within an interdisciplinary team investigating the fate and effects of freshwater plastic pollution.",
+   "url": "https://www.queensu.ca/ensc/sites/enscwww/files/uploaded_files/pELAstic_Recruitment26_Final.pdf",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-29",
+   "last_checked": "2026-12-29",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "294f73d02e93",
+   "title": "Ph.D. Research assistantship in Tree Ecophysiology",
+   "university": "University of Maine",
+   "department": "School of Forest Resources",
+   "advisor": "Dr. Jay Wason",
+   "city": "Orono",
+   "state": "Maine",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Forestry & Forest Ecology",
+   "topics": [
+    "Tree ecophysiology",
+    "Forest productivity",
+    "Acadian Forest",
+    "Dendrometers"
+   ],
+   "funding_status": "Funded",
+   "funding": "12-month stipend of $31,333 for PhD students, partial coverage of health and dental insurance, and a tuition waiver.",
+   "stipend": "$31,333 for 12-month",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Completed application deadline to be considered for School of Forest Resources Graduate Assistantships is January 15th.",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Follow the university application guidelines for the School of Forest Resources.",
+   "summary": "A PhD position is available in the Wason Lab to study tree ecophysiology and forest productivity in the Acadian Forest. The student will use automated point dendrometers and advanced modeling to investigate environmental drivers of tree growth and response to stressors.",
+   "url": "https://umaine.edu/elh/school-of-forest-resources/available-assistantships/",
+   "sources": [
+    "Submitted by a visitor"
+   ],
+   "first_seen": "2026-12-29",
+   "last_checked": "2026-12-29",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
   {
    "id": "df6f4bc8bbd1",
    "title": "Graduate Study in Plant Virology",
@@ -87,46 +198,6 @@
    "last_checked": "2026-12-28",
    "checked_by": "AI",
    "confidence": 0.95
-  },
-  {
-   "id": "98865877416c",
-   "title": "M.S. Student in Turfgrass Science",
-   "university": "Oklahoma State University",
-   "department": "Department of Horticulture and Landscape Architecture",
-   "advisor": "Dr. Mingying Xiang",
-   "city": "Stillwater",
-   "state": "Oklahoma",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Horticulture",
-   "topics": [
-    "turfgrass management",
-    "plant stress physiology",
-    "water conservation",
-    "sustainable management"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded, including a competitive stipend and tuition waiver",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "Application review begins immediately and continues until the positions are filled",
-   "start_term": "Summer 2027",
-   "international": "Open to international applicants",
-   "how_to_apply": "Email the required application materials to Dr. Mingying Xiang with the appropriate subject line.",
-   "summary": "This graduate research assistantship focuses on turfgrass performance, stress resilience, and sustainable management practices through field, greenhouse, and laboratory experiments. The student will have opportunities to present research at scientific conferences, publish in peer-reviewed journals, and collaborate with industry partners.",
-   "url": "https://phdfinder.com/2026/11/29/usa-phd-msc-position-in-turfgrass-science-at-oklahoma-state-university",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-28",
-   "last_checked": "2026-12-28",
-   "checked_by": "AI",
-   "confidence": 1.0,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/plant-biology"
-   ]
   },
   {
    "id": "72095750a883",
@@ -223,6 +294,46 @@
    "last_checked": "2026-12-28",
    "checked_by": "AI",
    "confidence": 0.95
+  },
+  {
+   "id": "98865877416c",
+   "title": "M.S. Student in Turfgrass Science",
+   "university": "Oklahoma State University",
+   "department": "Department of Horticulture and Landscape Architecture",
+   "advisor": "Dr. Mingying Xiang",
+   "city": "Stillwater",
+   "state": "Oklahoma",
+   "country": "United States",
+   "category": "main",
+   "degree": "MS or PhD",
+   "field": "Horticulture",
+   "topics": [
+    "turfgrass management",
+    "plant stress physiology",
+    "water conservation",
+    "sustainable management"
+   ],
+   "funding_status": "Funded",
+   "funding": "Fully funded, including a competitive stipend and tuition waiver",
+   "stipend": "",
+   "tuition": "Covered",
+   "deadline": "",
+   "deadline_note": "Application review begins immediately and continues until the positions are filled",
+   "start_term": "Summer 2027",
+   "international": "Open to international applicants",
+   "how_to_apply": "Email the required application materials to Dr. Mingying Xiang with the appropriate subject line.",
+   "summary": "This graduate research assistantship focuses on turfgrass performance, stress resilience, and sustainable management practices through field, greenhouse, and laboratory experiments. The student will have opportunities to present research at scientific conferences, publish in peer-reviewed journals, and collaborate with industry partners.",
+   "url": "https://phdfinder.com/2026/11/29/usa-phd-msc-position-in-turfgrass-science-at-oklahoma-state-university",
+   "sources": [
+    "Web search"
+   ],
+   "first_seen": "2026-12-28",
+   "last_checked": "2026-12-28",
+   "checked_by": "AI",
+   "confidence": 1.0,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/plant-biology"
+   ]
   },
   {
    "id": "c54cbb3152a9",
@@ -3361,48 +3472,6 @@
    "confidence": 0.9
   },
   {
-   "id": "2fc95acc5834",
-   "title": "PhD Position in Avian Disease Ecology",
-   "university": "University of New Hampshire",
-   "department": "Department of Natural Resources and the Environment",
-   "advisor": "Dr. Andrea Ayala",
-   "city": "Durham",
-   "state": "New Hampshire",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Wildlife & Fisheries",
-   "topics": [
-    "Avian Disease Ecology",
-    "Pathogens",
-    "Wildlife",
-    "Agricultural Disease"
-   ],
-   "funding_status": "Funded",
-   "funding": "An annual stipend of $25,935 for the academic year and $17,290 for the summer will be provided along with a tuition waiver and health insurance.",
-   "stipend": "$43,225 per year",
-   "tuition": "Covered",
-   "deadline": "2027-03-01",
-   "deadline_note": "Application Deadline: 03/01/2027 (also mentions February 1, 2027 in text)",
-   "start_term": "Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "Please send a single PDF application consisting of a cover letter, CV, references, and unofficial transcripts to Dr. Andrea Ayala.",
-   "summary": "A PhD student is sought to study avian disease ecology, specifically examining the role of birds in carrying livestock-associated pathogens in agricultural landscapes. The project involves field mist-netting, laboratory sample testing, and statistical or mathematical modeling of pathogens.",
-   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121265",
-   "sources": [
-    "Texas A&M Natural Resources Job Board",
-    "Web search"
-   ],
-   "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22",
-   "checked_by": "AI",
-   "confidence": 1.0,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-    "https://www.applykite.com/search/positions/phd/united-states/biology"
-   ]
-  },
-  {
    "id": "7a55d50a8d0c",
    "title": "Ph.D. Graduate Research Assistantship – Rangeland Ecology Virtual Fencing",
    "university": "South Dakota State University",
@@ -3435,7 +3504,45 @@
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
+   "checked_by": "AI",
+   "confidence": 1.0
+  },
+  {
+   "id": "2fc95acc5834",
+   "title": "PhD Position in Avian Disease Ecology",
+   "university": "University of New Hampshire",
+   "department": "Department of Natural Resources and the Environment",
+   "advisor": "Dr. Andrea Ayala",
+   "city": "Durham",
+   "state": "New Hampshire",
+   "country": "United States",
+   "category": "main",
+   "degree": "PhD",
+   "field": "Wildlife & Fisheries",
+   "topics": [
+    "Avian disease ecology",
+    "Wildlife management",
+    "Pathogen surveillance",
+    "Agricultural disease"
+   ],
+   "funding_status": "Funded",
+   "funding": "An annual stipend of $25,935 for the academic year and $17,290 for the summer will be provided along with a tuition waiver and health insurance.",
+   "stipend": "$43,225 per year",
+   "tuition": "Covered",
+   "deadline": "2027-02-01",
+   "deadline_note": "",
+   "start_term": "Fall 2027",
+   "international": "Not stated",
+   "how_to_apply": "Please send a single PDF file containing your cover letter, CV, references, and unofficial transcripts to Dr. Andrea Ayala.",
+   "summary": "A PhD assistantship is available to study avian disease ecology, specifically examining the role of birds in carrying livestock-associated pathogens in dairy farms. The student will conduct both fieldwork involving bird mist-netting and laboratory assays to test samples for pathogens.",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=121265",
+   "sources": [
+    "Texas A&M Natural Resources Job Board",
+    "Web search"
+   ],
+   "first_seen": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -3474,7 +3581,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0,
    "also_at": [
@@ -3515,83 +3622,44 @@
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.9
   },
   {
-   "id": "f38cc74bb82f",
-   "title": "Graduate Student - Amphibian Ecotoxicology",
-   "university": "Queen's University",
-   "department": "School of Environmental Studies",
-   "advisor": "Dr. Diane Orihel",
-   "city": "Kingston",
-   "state": "Ontario",
-   "country": "Canada",
+   "id": "7b5eeeb84e30",
+   "title": "PhD Student in Weed Science",
+   "university": "Mississippi State University",
+   "department": "Weed Science Research Group",
+   "advisor": "Luis Avila",
+   "city": "",
+   "state": "Mississippi",
+   "country": "United States",
    "category": "main",
-   "degree": "MS or PhD",
-   "field": "Wildlife & Fisheries",
-   "topics": [
-    "ecotoxicology",
-    "microplastics",
-    "amphibians",
-    "aquatic ecology"
-   ],
+   "degree": "PhD",
+   "field": "Plant Pathology, Entomology & Weed Science",
+   "topics": [],
    "funding_status": "Funded",
    "funding": "",
    "stipend": "",
    "tuition": "Not stated",
-   "deadline": "2026-12-15",
+   "deadline": "",
    "deadline_note": "",
-   "start_term": "May 2027 or September 2027",
-   "international": "US citizens / permanent residents only",
-   "how_to_apply": "Email a cover letter, CV, transcripts, a writing sample, and reference contact info to QE3recruitment@gmail.com with subject pELAstic26.",
-   "summary": "The successful student will investigate whether legacy microplastics remain a risk to the health of American toads through field and in-situ experiments in boreal lakes. Research is part of the pELAstic Project examining freshwater ecosystem recovery from plastic pollution.",
-   "url": "https://www.queensu.ca/ensc/sites/enscwww/files/uploaded_files/pELAstic_Recruitment26_Final.pdf",
+   "start_term": "",
+   "international": "Not stated",
+   "how_to_apply": "",
+   "summary": "Mississippi State University's Weed Science Research Group is recruiting a Ph.D. student for a funded project developing RNA interference technologies for sustainable weed management. The doctoral researcher will investigate gene function and identify RNAi targets relevant to weed management.",
+   "url": "https://www.applykite.com/search/positions/phd/united-states/plant-biology",
    "sources": [
     "Web search"
    ],
-   "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22",
+   "first_seen": "2026-12-21",
+   "last_checked": "2026-12-28",
    "checked_by": "AI",
-   "confidence": 1.0
-  },
-  {
-   "id": "10dd36e7ecb6",
-   "title": "Graduate Student - Sediment Remediation",
-   "university": "Queen's University",
-   "department": "School of Environmental Studies",
-   "advisor": "Dr. Diane Orihel",
-   "city": "Kingston",
-   "state": "Ontario",
-   "country": "Canada",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [
-    "sediment remediation",
-    "microplastics",
-    "limnology",
-    "environmental chemistry"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "2026-12-15",
-   "deadline_note": "",
-   "start_term": "May 2027 or September 2027",
-   "international": "US citizens / permanent residents only",
-   "how_to_apply": "Email a cover letter, CV, transcripts, a writing sample, and reference contact info to QE3recruitment@gmail.com with subject pELAstic26.",
-   "summary": "The student will examine factors controlling the degradation of microplastics in boreal lake sediments and test novel remediation techniques using field experiments. The project is part of the broader pELAstic Project focusing on microplastics in freshwater ecosystems.",
-   "url": "https://www.queensu.ca/ensc/sites/enscwww/files/uploaded_files/pELAstic_Recruitment26_Final.pdf",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-22",
-   "last_checked": "2026-12-22",
-   "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 0.95,
+   "also_at": [
+    "https://www.applykite.com/search/positions/phd/united-states/bioinformatics"
+   ]
   },
   {
    "id": "62af788889db",
@@ -3701,41 +3769,6 @@
    "last_checked": "2026-12-28",
    "checked_by": "AI",
    "confidence": 1.0
-  },
-  {
-   "id": "7b5eeeb84e30",
-   "title": "PhD Student in Weed Science",
-   "university": "Mississippi State University",
-   "department": "Weed Science Research Group",
-   "advisor": "Luis Avila",
-   "city": "",
-   "state": "Mississippi",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Plant Pathology, Entomology & Weed Science",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Mississippi State University's Weed Science Research Group is recruiting a Ph.D. student for a funded project developing RNA interference technologies for sustainable weed management. The doctoral researcher will investigate gene function and identify RNAi targets relevant to weed management.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/plant-biology",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-21",
-   "last_checked": "2026-12-28",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/bioinformatics"
-   ]
   },
   {
    "id": "8e80a66b9939",
@@ -4052,7 +4085,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -4084,7 +4117,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -4116,7 +4149,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -4771,7 +4804,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.9
   },
@@ -4808,7 +4841,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -4845,7 +4878,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -4882,7 +4915,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -4919,7 +4952,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.9
   },
@@ -4956,7 +4989,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -5430,7 +5463,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -5703,203 +5736,6 @@
    "also_at": [
     "https://www.applykite.com/en-cn/search/positions/phd/united-states/agriculture"
    ]
-  },
-  {
-   "id": "301c523715ad",
-   "title": "Fully funded MS assistantship in Rangeland Ecology and Pasture Mealybug",
-   "university": "Texas A&M University",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Texas",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS",
-   "field": "Rangeland & Grassland Science",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "Closes in 5 months",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This Master's degree program at Texas A&M University offers a fully funded assistantship focusing on rangeland ecology and pasture mealybug. The student will engage in research related to rangeland management and insect ecology.",
-   "url": "https://www.owlindex.com/academic-research-opportunities/fully-funded-ms-assistantship-rangeland-ecology-pasture-mealybug/24aa9cbc-ada3-4ffc-805b-ee56008153fd",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-20",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.8
-  },
-  {
-   "id": "ef45f10c4bf0",
-   "title": "PhD Position in Watershed Hydrology and AI Modeling",
-   "university": "University of Florida",
-   "department": "Watershed Hydrology and AI Modeling Lab",
-   "advisor": "Golmar Golmohammadi",
-   "city": "",
-   "state": "Florida",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [
-    "watershed hydrology",
-    "artificial intelligence",
-    "agricultural management",
-    "remote sensing"
-   ],
-   "funding_status": "Funded",
-   "funding": "Funded position",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact the lab for application instructions.",
-   "summary": "The Watershed Hydrology and AI Modeling Lab is seeking a doctoral student to integrate artificial intelligence, remote sensing, and IoT technologies for agricultural decision support. The project focuses heavily on grazing lands and environmental management.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/electrical-engineering",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-20",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "77d3a0cfd143",
-   "title": "PhD Opportunity in Ocean-Focused Research",
-   "university": "Memorial University of Newfoundland",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Newfoundland and Labrador",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "This doctoral opportunity focuses on ocean-related research within a research-intensive Canadian setting. It welcomes students from engineering, physics, and related disciplines to contribute to marine studies.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/earth-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-20",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "6dfb7d8ed0df",
-   "title": "PhD Fellow in Environmental Intelligence and Water Prediction",
-   "university": "University of Saskatchewan",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "Saskatchewan",
-   "country": "Canada",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Water, Hydrology & Watersheds",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The researcher will contribute to a program focused on next-generation environmental intelligence and water prediction. The work connects environmental data, physical modeling, and advanced computational methods.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/earth-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-20",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "a928b396971b",
-   "title": "MSc and PhD Positions in Remote Sensing",
-   "university": "Simon Fraser University",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "British Columbia",
-   "country": "Canada",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Remote Sensing, GIS & Data Science",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "The research focuses on synthetic aperture radar, satellite data, programming, and radar-sensor applications. Students will engage in publishable research involving radar observations and computational methods.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/earth-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-20",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.9
-  },
-  {
-   "id": "a736a2547ff2",
-   "title": "MSc and PhD Students in Freshwater Science",
-   "university": "The University of British Columbia",
-   "department": "",
-   "advisor": "",
-   "city": "",
-   "state": "British Columbia",
-   "country": "Canada",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Wildlife & Fisheries",
-   "topics": [],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "",
-   "summary": "Research areas include sustainable water management, climate adaptation, environmental DNA, and freshwater conservation. Students will participate in fieldwork, data analysis, and collaborative ecological research.",
-   "url": "https://www.applykite.com/search/positions/phd/canada/earth-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-20",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95
   },
   {
    "id": "e572f685e6ba",
@@ -6895,7 +6731,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -6933,7 +6769,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -6970,7 +6806,7 @@
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -7007,7 +6843,7 @@
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -7044,7 +6880,7 @@
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -7082,7 +6918,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -7119,7 +6955,7 @@
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -7156,7 +6992,7 @@
     "Texas A&M Natural Resources Job Board"
    ],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -7452,158 +7288,6 @@
    "confidence": 1.0
   },
   {
-   "id": "d915b3ba6a2d",
-   "title": "MS or PhD in Food Science",
-   "university": "University of Hawaii at Manoa",
-   "department": "",
-   "advisor": "",
-   "city": "Honolulu",
-   "state": "Hawaii",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Food Science & Nutrition",
-   "topics": [
-    "food rheology",
-    "soft materials",
-    "machine learning",
-    "food structure"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "2027",
-   "international": "Not stated",
-   "how_to_apply": "Visit the University of Hawaii at Manoa admissions page to apply.",
-   "summary": "The University of Hawai'i at Mānoa offers fully funded research opportunities in food science beginning in 2027. Students will investigate food rheology, soft materials, machine learning, and food structure-function relationships.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-13",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "545aa43e8977",
-   "title": "PhD in Food Microbiology and Biofilm Persistence",
-   "university": "Penn State University",
-   "department": "Food Microbiology and Safety Applied Laboratory",
-   "advisor": "Dr. Valentina Trinetta",
-   "city": "University Park",
-   "state": "Pennsylvania",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Food Science & Nutrition",
-   "topics": [
-    "food microbiology",
-    "biofilm persistence",
-    "molecular biology",
-    "food safety"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact Dr. Valentina Trinetta in the Food Microbiology and Safety Applied Laboratory.",
-   "summary": "Penn State University offers a fully funded PhD opportunity in Food Microbiology and Biofilm Persistence with Dr. Valentina Trinetta. The project centers on microbial persistence in food-related environments and applied microbiological methods.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-13",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "1bfb4577c264",
-   "title": "PhD in Precision Fermentation",
-   "university": "University of Massachusetts Amherst",
-   "department": "Food Science",
-   "advisor": "Lutz Grossmann",
-   "city": "Amherst",
-   "state": "Massachusetts",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Food Science & Nutrition",
-   "topics": [
-    "precision fermentation",
-    "protein expression",
-    "microbial systems",
-    "food science"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded 4-year project with stipend + tuition support",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Spring 2027",
-   "international": "Not stated",
-   "how_to_apply": "Contact the Grossmann Lab at the University of Massachusetts Amherst.",
-   "summary": "The Grossmann Lab at the University of Massachusetts Amherst is recruiting a PhD student for a newly launched, fully funded 4-year project in precision fermentation starting spring 2027. The research focuses on developing next-generation protein ingredients through microbial expression systems.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-13",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "826287dc59db",
-   "title": "MS or PhD in Food Engineering and Sustainable Biorefining",
-   "university": "University of Massachusetts Amherst",
-   "department": "Food Science",
-   "advisor": "Jiakai Lu",
-   "city": "Amherst",
-   "state": "Massachusetts",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Food Science & Nutrition",
-   "topics": [
-    "food engineering",
-    "sustainable biorefining",
-    "separation technologies",
-    "agricultural processing"
-   ],
-   "funding_status": "Funded",
-   "funding": "USDA-funded project",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact the Jiakai Lu Research Group in the Department of Food Science at the University of Massachusetts Amherst.",
-   "summary": "The Jiakai Lu Research Group at the University of Massachusetts Amherst is recruiting M.S. and Ph.D. students for a USDA-funded project. The research centers on converting agricultural and food-processing resources into functional ingredients using innovative technologies.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-13",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/master/united-states/biology",
-    "https://www.applykite.com/search/positions/master/united-states/robotics"
-   ]
-  },
-  {
    "id": "14882d791096",
    "title": "MS Student in Entomology",
    "university": "University of Minnesota",
@@ -7663,7 +7347,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.9
   },
@@ -7695,7 +7379,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -8873,7 +8557,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-08",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -8911,7 +8595,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-08",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 1.0
   },
@@ -8986,7 +8670,7 @@
     "Web search"
    ],
    "first_seen": "2026-12-08",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
    "confidence": 0.95
   },
@@ -9364,85 +9048,6 @@
    ]
   },
   {
-   "id": "83b94095608f",
-   "title": "PhD in Food Science",
-   "university": "University of Georgia",
-   "department": "",
-   "advisor": "Lingling Liu",
-   "city": "Athens",
-   "state": "Georgia",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Food Science & Nutrition",
-   "topics": [
-    "food science",
-    "materials science",
-    "chemical engineering",
-    "chemistry"
-   ],
-   "funding_status": "Not stated",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "Spring 2027 or Fall 2027",
-   "international": "Not stated",
-   "how_to_apply": "Contact Assistant Professor Lingling Liu at the University of Georgia.",
-   "summary": "Assistant Professor Lingling Liu at the University of Georgia seeks a PhD student to join her research group in Spring or Fall 2027. Applicants should have a background in food science, materials science, or chemical engineering, with a minimum GPA of 3.5.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-06",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95
-  },
-  {
-   "id": "37044c5e8df3",
-   "title": "Master's or PhD in Food Microbiology and Safety",
-   "university": "North Carolina State University",
-   "department": "Food, Bioprocessing and Nutrition Sciences",
-   "advisor": "Dr. Mairui Gao",
-   "city": "Raleigh",
-   "state": "North Carolina",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Food Science & Nutrition",
-   "topics": [
-    "food microbiology",
-    "food safety",
-    "animal science",
-    "veterinary medicine"
-   ],
-   "funding_status": "Funded",
-   "funding": "Fully funded",
-   "stipend": "",
-   "tuition": "Covered",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact Dr. Mairui Gao in the Department of Food, Bioprocessing and Nutrition Sciences.",
-   "summary": "Fully funded Master's and PhD positions are available in Food Microbiology and Safety in Dr. Mairui Gao's Lab at North Carolina State University. Applicants are preferred to have prior hands-on research experience in wet-lab settings.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-06",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/master/united-states/medical-science",
-    "https://www.applykite.com/search/positions/master/united-states/microbiology",
-    "https://www.applykite.com/search/positions/phd/united-states/microbiology"
-   ]
-  },
-  {
    "id": "e6f136f03bbd",
    "title": "M.S. Student in Sustainable Vegetable Production",
    "university": "University of Florida",
@@ -9519,46 +9124,6 @@
    "last_checked": "2026-12-06",
    "checked_by": "AI",
    "confidence": 1.0
-  },
-  {
-   "id": "c129f8e1664d",
-   "title": "PhD in Enology and Sensory Science",
-   "university": "Texas A&M University",
-   "department": "Horticultural Sciences",
-   "advisor": "Dr. Andreea Botezatu",
-   "city": "College Station",
-   "state": "Texas",
-   "country": "United States",
-   "category": "main",
-   "degree": "PhD",
-   "field": "Food Science & Nutrition",
-   "topics": [
-    "enology",
-    "sensory science",
-    "wine chemistry",
-    "fermentation"
-   ],
-   "funding_status": "Funded",
-   "funding": "",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "2027-01-01",
-   "deadline_note": "",
-   "start_term": "January 2027",
-   "international": "Not stated",
-   "how_to_apply": "Contact Dr. Andreea Botezatu in the Department of Horticultural Sciences to apply.",
-   "summary": "Texas A&M University seeks a PhD student for an applied enology and sensory science project beginning in January 2027. Under Dr. Andreea Botezatu, the student will address wine quality issues through chemistry, sensory evaluation, and fermentation science.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-06",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/phd/united-states/agriculture"
-   ]
   },
   {
    "id": "f17a9770f1bc",
@@ -9818,48 +9383,6 @@
    "last_checked": "2026-12-26",
    "checked_by": "AI",
    "confidence": 0.95
-  },
-  {
-   "id": "9cce5f21b095",
-   "title": "MS or PhD in Food Safety and Applied Microbiology",
-   "university": "University of Minnesota Twin Cities",
-   "department": "Food Science and Nutrition",
-   "advisor": "Dr. Hanyu Chen",
-   "city": "Minneapolis",
-   "state": "Minnesota",
-   "country": "United States",
-   "category": "main",
-   "degree": "MS or PhD",
-   "field": "Food Science & Nutrition",
-   "topics": [
-    "food safety",
-    "applied microbiology",
-    "biotechnology",
-    "data science"
-   ],
-   "funding_status": "Funded",
-   "funding": "Funded graduate research assistantship",
-   "stipend": "",
-   "tuition": "Not stated",
-   "deadline": "",
-   "deadline_note": "",
-   "start_term": "",
-   "international": "Not stated",
-   "how_to_apply": "Contact Dr. Hanyu Chen in the Department of Food Science and Nutrition.",
-   "summary": "A funded graduate research assistantship is available in Dr. Hanyu Chen's Food Safety Innovation Group at the University of Minnesota Twin Cities. The research focuses on food safety and applied microbiology for students with lab or computational experience.",
-   "url": "https://www.applykite.com/search/positions/phd/united-states/food-science",
-   "sources": [
-    "Web search"
-   ],
-   "first_seen": "2026-12-04",
-   "last_checked": "2026-12-20",
-   "checked_by": "AI",
-   "confidence": 0.95,
-   "also_at": [
-    "https://www.applykite.com/search/positions/master/united-states/microbiology",
-    "https://www.applykite.com/search/positions/phd/united-states/biology",
-    "https://www.applykite.com/search/positions/phd/united-states/biotechnology"
-   ]
   },
   {
    "id": "54ca756f7a10",
@@ -11585,26 +11108,27 @@
    "topics": [
     "AI",
     "Remote Sensing",
-    "Water Resources"
+    "Water Resources",
+    "Hydrology"
    ],
    "funding_status": "Funded",
    "funding": "",
    "stipend": "",
-   "tuition": "Not stated",
+   "tuition": "Covered",
    "deadline": "",
-   "deadline_note": "",
+   "deadline_note": "Not stated",
    "start_term": "",
    "international": "Not stated",
-   "how_to_apply": "Read the full official advert to check specific application requirements and follow their instructions.",
-   "summary": "The Department of Civil, Construction, and Environmental Engineering at Marquette University is seeking motivated MS and/or PhD students for fully funded research assistantships. The selected students will work on projects involving artificial intelligence and remote sensing applied to water resources under the supervision of Dr. Walter McDonald.",
+   "how_to_apply": "Read the full official announcement to see application requirements and apply directly through the university website.",
+   "summary": "The Department of Civil, Construction, and Environmental Engineering at Marquette University is seeking MS and/or PhD students for graduate research assistantships. The research focuses on utilizing artificial intelligence and remote sensing for water resources applications.",
    "url": "https://academicradar.org/opportunity/1121187",
    "sources": [
     "Web search"
    ],
    "first_seen": "2026-11-28",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "checked_by": "AI",
-   "confidence": 1.0
+   "confidence": 0.95
   },
   {
    "id": "1fc43cf71596",

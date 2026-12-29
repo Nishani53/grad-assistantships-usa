@@ -106,6 +106,7 @@
   "https://sgsup.asu.edu/PGA",
   "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology",
   "https://techgeo.org/geospatial-phd-postdoc-opportunities-canada-december-2026",
+  "https://umaine.edu/elh/school-of-forest-resources/available-assistantships/",
   "https://warnell.uga.edu/job-type/assistantship",
   "https://warnell.uga.edu/job/field-research-lead-m-s-or-ph-d/",
   "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
@@ -128,7 +129,6 @@
   "https://www.applykite.com/search/positions/master/united-states/microbiology",
   "https://www.applykite.com/search/positions/master/united-states/veterinary-science",
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
-  "https://www.applykite.com/search/positions/phd/canada/earth-science",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
   "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
   "https://www.applykite.com/search/positions/phd/canada/veterinary-science",
@@ -137,9 +137,7 @@
   "https://www.applykite.com/search/positions/phd/united-states/biology",
   "https://www.applykite.com/search/positions/phd/united-states/climate-science",
   "https://www.applykite.com/search/positions/phd/united-states/economics",
-  "https://www.applykite.com/search/positions/phd/united-states/electrical-engineering",
   "https://www.applykite.com/search/positions/phd/united-states/environmental-sustainability",
-  "https://www.applykite.com/search/positions/phd/united-states/food-science",
   "https://www.applykite.com/search/positions/phd/united-states/neuroscience",
   "https://www.applykite.com/search/positions/phd/united-states/plant-biology",
   "https://www.applykite.com/search/positions/phd/united-states/political-science",
@@ -167,13 +165,13 @@
   "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01456.html",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
-  "https://www.owlindex.com/academic-research-opportunities/fully-funded-ms-assistantship-rangeland-ecology-pasture-mealybug/24aa9cbc-ada3-4ffc-805b-ee56008153fd",
   "https://www.owlindex.com/service-explorer/master-explorer/details/71f1ed20-837d-4c4b-b81c-9401387b3434?service_page=2&category-drop=03c1f05f-c731-404c-be80-da12b7090ac8",
   "https://www.owlindex.com/service-explorer/master-explorer/details/90820535-413e-496b-a593-3e4142d0f4b9?service_page=2&category-drop=0cd0dc7f-81b6-40ec-802f-692dbc3e4989",
   "https://www.owlindex.com/service-explorer/master-explorer/details/a9f662a4-911a-4008-b0f0-ffed3ba6b713?category-drop=100c5cdd-2b04-48cb-a9bc-c069f8604c79",
   "https://www.owlindex.com/service-explorer/phd-explorer/details/197bcd1c-a0d3-4def-a586-d1dcf0700bc5?service_page=2&category-drop=179003e1-4fcb-4083-a5c0-3d064eb85292",
   "https://www.pedersenfisherieslab.com/join",
   "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
+  "https://www.queensu.ca/ensc/sites/enscwww/files/uploaded_files/pELAstic_Recruitment26_Final.pdf",
   "https://www.scholarshipregion.com/texas-am-university-scholarships",
   "https://www.tamuk.edu/engineering/_assets_CoE/chev/newhome/Graduate-Students-Opportunities-Hydrology-and-Water-Resources.pdf",
   "https://www.threads.com/@jobnewstimescom/post/DgyimoHD4lL/funded-ph-d-positions-in-food-engineering-sustainable-smart-food-systems-purdue",
@@ -182,6 +180,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-28",
+   "positions": 3,
+   "post_id": "749483168464013_1702217238364971"
+  },
   {
    "date": "2026-12-28",
    "positions": 5,
@@ -354,6 +357,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-28",
+   "url": "https://umaine.edu/elh/school-of-forest-resources/available-assistantships/",
+   "id": "294f73d02e93",
+   "university": "university of maine",
+   "field": "Forestry & Forest Ecology",
+   "scheduled_for": "2027-01-01T14:15:00+00:00",
+   "post_id": "1702217291698299"
+  },
+  {
+   "date": "2026-12-28",
+   "url": "https://propakistani.pk/2026/10/31/us-university-offers-30000-annual-salary-for-phd-students-in-aquaculture-research",
+   "id": "ef258565e6ef",
+   "university": "auburn university",
+   "field": "Wildlife & Fisheries",
+   "scheduled_for": "2027-01-02T01:00:00+00:00",
+   "post_id": "1702217345031627"
+  },
   {
    "date": "2026-12-28",
    "url": "https://freshscholarship.com/gund-phd-research-assistantships-2027",

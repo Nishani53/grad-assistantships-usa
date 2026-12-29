@@ -1,17 +1,17 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 344,
- "minutes": 7.3,
+ "listings": 331,
+ "minutes": 2.4,
  "stats": {
-  "opened": 140,
-  "unchanged": 61,
-  "ai_checks": 68,
+  "opened": 50,
+  "unchanged": 15,
+  "ai_checks": 18,
   "rule_checks": 0,
-  "published_pages": 27,
-  "rejected_pages": 41,
-  "fetch_errors": 11,
+  "published_pages": 4,
+  "rejected_pages": 14,
+  "fetch_errors": 17,
   "carried_over": 0
  },
  "sources": {
@@ -128,13 +128,12 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 101,
+   "candidates": 102,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.50): Aquaculture PhD | Southern Rock Lobster Post-Harvest Vitalit",
-  "low confidence (0.30): Graduate Research Assistant"
+  "low confidence (0.20): Agricultural Economics PhD | Precision Technology Sustainabi"
  ]
 }
