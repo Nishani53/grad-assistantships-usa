@@ -94,7 +94,7 @@ def country_of(state: str, given: str) -> str:
 
 
 def make_listings(positions: list[dict], url: str, source: str, today: date, checked_by: str,
-                  old: dict[str, dict]) -> tuple[list[dict], list[str]]:
+                  old: dict[str, dict], min_confidence: float | None = None) -> tuple[list[dict], list[str]]:
     """Validate positions returned by the checker. Returns (listings, reasons_for_drops)."""
     norm = web.normalize_url(url)
     out, drops = [], []
@@ -107,7 +107,7 @@ def make_listings(positions: list[dict], url: str, source: str, today: date, che
             conf = float(p.get("confidence", 0))
         except (TypeError, ValueError):
             conf = 0.0
-        if conf < config.AI_MIN_CONFIDENCE:
+        if conf < (config.AI_MIN_CONFIDENCE if min_confidence is None else min_confidence):
             drops.append(f"low confidence ({conf:.2f}): {title[:60]}")
             continue
         deadline = rules.parse_any_date(p.get("deadline", "")) if p.get("deadline") else None
