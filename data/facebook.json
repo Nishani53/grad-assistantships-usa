@@ -32,7 +32,7 @@
   "https://iafss.org/2026/11/phd-position-experiments-for-data-driven-fire-simulation-nyu-ignyte-lab",
   "https://interninsider.me/internships/agriculture-and-agri-food-canada-agriculture-et-agroalimentaire-canada/msc-student-nitrogen-budgeting-in-perennial-cropping-systems-8bce20c1-4539-48ae-87aa-a347e8ddd5bf",
   "https://interninsider.me/internships/the-university-of-georgia/graduate-research-assistant-huang-7df7e3b5-596a-4d7d-9ab9-209606c82eab",
-  "https://jenniferraynor.com/recruitment",
+  "https://jenniferraynor.com/recruitment/",
   "https://jingzhang.wordpress.ncsu.edu/opportunities/",
   "https://jobs.rwfm.tamu.edu/view-job/?id=100620",
   "https://jobs.rwfm.tamu.edu/view-job/?id=117804",
@@ -107,6 +107,7 @@
   "https://sites.ua.edu/mkumar/open-phd-position-in-hydrology",
   "https://techgeo.org/geospatial-phd-postdoc-opportunities-canada-december-2026",
   "https://umaine.edu/elh/school-of-forest-resources/available-assistantships/",
+  "https://uniatlas.org/blog/top-10-fully-funded-masters-programs-in-the-usa-for-international-students-202627-guide",
   "https://warnell.uga.edu/job-type/assistantship",
   "https://warnell.uga.edu/job/field-research-lead-m-s-or-ph-d/",
   "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
@@ -117,23 +118,21 @@
   "https://www.applykite.com/positions/funded-msc-and-phd-opportunities-in-northern-forest-ecology-freshwater-biogeochemistry-and-environmental-change-m88jaredr0",
   "https://www.applykite.com/positions/phd-graduate-assistantship-in-biological-and-agricultural-engineering-at-the-university-of-arkansas-2e1j0spe08",
   "https://www.applykite.com/search/positions/master/all/freshwater-ecology",
+  "https://www.applykite.com/search/positions/master/canada",
   "https://www.applykite.com/search/positions/master/canada/civil-engineering",
-  "https://www.applykite.com/search/positions/master/canada/earth-science",
   "https://www.applykite.com/search/positions/master/canada/ecology",
   "https://www.applykite.com/search/positions/master/canada/environmental-science",
   "https://www.applykite.com/search/positions/master/canada/geology",
-  "https://www.applykite.com/search/positions/master/canada/mining-engineering",
   "https://www.applykite.com/search/positions/master/canada/petroleum-engineering",
   "https://www.applykite.com/search/positions/master/united-states/ecology",
   "https://www.applykite.com/search/positions/master/united-states/hydrology",
+  "https://www.applykite.com/search/positions/master/united-states/machine-learning",
   "https://www.applykite.com/search/positions/master/united-states/microbiology",
   "https://www.applykite.com/search/positions/master/united-states/veterinary-science",
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
   "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
-  "https://www.applykite.com/search/positions/phd/canada/veterinary-science",
   "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-  "https://www.applykite.com/search/positions/phd/united-states/bioinformatics",
   "https://www.applykite.com/search/positions/phd/united-states/biology",
   "https://www.applykite.com/search/positions/phd/united-states/climate-science",
   "https://www.applykite.com/search/positions/phd/united-states/economics",
@@ -174,12 +173,16 @@
   "https://www.queensu.ca/ensc/sites/enscwww/files/uploaded_files/pELAstic_Recruitment26_Final.pdf",
   "https://www.scholarshipregion.com/texas-am-university-scholarships",
   "https://www.tamuk.edu/engineering/_assets_CoE/chev/newhome/Graduate-Students-Opportunities-Hydrology-and-Water-Resources.pdf",
-  "https://www.threads.com/@jobnewstimescom/post/DgyimoHD4lL/funded-ph-d-positions-in-food-engineering-sustainable-smart-food-systems-purdue",
   "https://www.us-ocb.org/student-opportunities",
   "https://www.xudong-fan.com/news/phd-openings-fall-2027",
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-30",
+   "positions": 8,
+   "post_id": "749483168464013_1704068108179884"
+  },
   {
    "date": "2026-12-28",
    "positions": 3,
@@ -357,6 +360,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-30",
+   "url": "https://uniatlas.org/blog/top-10-fully-funded-masters-programs-in-the-usa-for-international-students-202627-guide",
+   "id": "93e42dab41a6",
+   "university": "wake forest university",
+   "field": "Ecology & Conservation",
+   "scheduled_for": "2027-01-02T14:15:00+00:00",
+   "post_id": "1704068144846547"
+  },
+  {
+   "date": "2026-12-30",
+   "url": "https://uniatlas.org/blog/top-10-fully-funded-masters-programs-in-the-usa-for-international-students-202627-guide",
+   "id": "0df2731ed0b7",
+   "university": "cornell university",
+   "field": "Food Science & Nutrition",
+   "scheduled_for": "2027-01-03T01:00:00+00:00",
+   "post_id": "1704068174846544"
+  },
   {
    "date": "2026-12-28",
    "url": "https://umaine.edu/elh/school-of-forest-resources/available-assistantships/",
@@ -917,6 +938,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-30",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1188936117115853",
+   "positions": [
+    "93e42dab41a6",
+    "70cbb498d44b",
+    "0df2731ed0b7"
+   ]
+  },
   {
    "date": "2026-12-29",
    "slot": "evening",

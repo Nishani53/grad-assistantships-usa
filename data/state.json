@@ -2568,9 +2568,10 @@
    "status": "published",
    "checked": "2026-12-23",
    "hash": "5bc85c7c4dafbe75",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page describes multiple funded MSc and PhD student opportunities in freshwater science at the University of British Columbia.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://applykite.com/search/positions/phd/united-states/ecology": {
    "url": "https://www.applykite.com/search/positions/phd/united-states/ecology",
@@ -7626,9 +7627,10 @@
    "status": "published",
    "checked": "2026-12-23",
    "hash": "01391c7d8640979b",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists several graduate student research and fellowship opportunities across US universities with details on focus areas, funding, and start dates.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://owlindex.com/service-explorer/phd-explorer/details/ab1f51c1-f513-462f-b073-ecc6211a1b1e": {
    "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/ab1f51c1-f513-462f-b073-ecc6211a1b1e",
@@ -7976,7 +7978,7 @@
    "source": "Texas A&M Natural Resources Job Board",
    "kind": "posting",
    "status": "published",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "hash": "e56aae24f40f4775",
    "fails": 0,
    "reason": "The page describes a funded MS graduate position in wildlife biology at the University of Alaska Fairbanks with clear application instructions.",
@@ -8345,10 +8347,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "30edbb0ec7a97b89",
+   "checked": "2026-12-30",
+   "hash": "7e06320411105a39",
    "fails": 0,
-   "reason": "The page lists multiple graduate student opportunities across the United States and Canada in relevant scientific fields.",
+   "reason": "The page lists multiple graduate research positions at universities in the United States and Canada related to agriculture, environment, and natural resources.",
    "checked_by": "AI"
   },
   "https://jobs.bridgew.edu/postings/34228": {
@@ -8484,12 +8486,11 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "a1151181de8e09e9",
-   "fails": 1,
-   "reason": "The page lists multiple open graduate research positions across various Canadian universities in environmental science and related fields.",
-   "checked_by": "AI",
-   "last_error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-"
+   "checked": "2026-12-30",
+   "hash": "e6ab984ffa2ccd9c",
+   "fails": 0,
+   "reason": "The page lists multiple specific graduate research opportunities across various Canadian universities.",
+   "checked_by": "AI"
   },
   "https://applykite.com/search/positions/master/united-states/climate-science": {
    "url": "https://www.applykite.com/search/positions/master/united-states/climate-science",
@@ -8541,10 +8542,10 @@
    "title": "Master's opportunities in Earth Science in Canada | ApplyKite",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-21",
    "hash": "2b98bf465474fb4e",
-   "fails": 2,
+   "fails": 3,
    "reason": "The page lists multiple graduate student research opportunities at Canadian universities across various earth and environmental science disciplines.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -8555,7 +8556,7 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "hash": "2ad0bba1f4112391",
    "fails": 0,
    "reason": "The page lists several graduate student positions in Canadian universities related to aquatic sciences and ecology.",
@@ -10154,10 +10155,10 @@
    "title": "PhD opportunities in Veterinary Science in Canada | ApplyKite",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-21",
    "hash": "92b3709485056e37",
-   "fails": 2,
+   "fails": 3,
    "reason": "The page lists several specific graduate student research positions across various Canadian universities in environmental science, ecology, and related fields.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -11228,10 +11229,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "e27871418efc8b74",
+   "checked": "2026-12-30",
+   "hash": "585da25edd140f8a",
    "fails": 0,
-   "reason": "The page lists multiple specific graduate positions and assistantships in the United States and Canada related to ecology, fisheries, and water resources.",
+   "reason": "Extracted multiple specific graduate research opportunities in the US and Canada related to ecology, fisheries, and water resources from the provided list.",
    "checked_by": "AI"
   },
   "https://hrnerr.org/research-monitoring/student-research-opportunities": {
@@ -12775,7 +12776,7 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "hash": "2499356880c8223e",
    "fails": 0,
    "reason": "The page describes a funded master's position at a Canadian university focusing on food and environmental history.",
@@ -13197,10 +13198,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "a95ac25b7f20ebf2",
+   "checked": "2026-12-30",
+   "hash": "f9e3fe9c4ba22973",
    "fails": 0,
-   "reason": "The page contains a clearly defined, fully funded MS or PhD graduate research assistantship at Purdue University focusing on plant and microbial ecology.",
+   "reason": "The page describes a specific fully funded MS or PhD position at Purdue University in the United States involving agricultural and plant-microbial research.",
    "checked_by": "AI"
   },
   "https://wegreened.com/niw-cases/success-story-niw-approval-for-an-iranian-researcher-advancing-sustainable-agriculture": {
@@ -13244,11 +13245,11 @@
    "title": "Apply Now | 2027 Northern Michigan University Scholarships | USA | Success Tonics Blog",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
-   "checked": "2026-12-23",
-   "hash": "3ca5bae2efa7edac",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "a9a2bd447734a2fa",
    "fails": 0,
-   "reason": "The page describes two specific fully funded Master of Science assistantships in wildlife ecology at Northern Michigan University with explicit application instructions and deadlines.",
+   "reason": "The page is a blog post about general scholarships and does not advertise a specific graduate student research position.",
    "checked_by": "AI"
   },
   "https://propakistani.pk/edunation/guides/how-to-study-in-the-us-with-the-ms-assistantship-in-texas-wildlife-census-2027": {
@@ -13257,10 +13258,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "426401d7f14d6860",
+   "checked": "2026-12-30",
+   "hash": "f867ae5ea57389fa",
    "fails": 0,
-   "reason": "The page describes a specific funded MS assistantship in wildlife monitoring at Texas A&M University.",
+   "reason": "The page describes a fully funded MS assistantship in wildlife monitoring at Texas A&M University with clear application instructions.",
    "checked_by": "AI"
   },
   "https://umassd.edu/programs/biology-marine-biology-ms": {
@@ -13391,7 +13392,7 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "hash": "4f55dd4ee7a4ca77",
    "fails": 0,
    "reason": "The page describes a single funded Master of Science thesis student position at Nipissing University in Canada focused on watershed science and PFAS contamination.",
@@ -13416,7 +13417,7 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "hash": "a3b2780ce30cf2a7",
    "fails": 0,
    "reason": "The page details multiple fully funded PhD positions at a Canadian university focusing on sustainable materials research and green chemistry.",
@@ -13502,10 +13503,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "73ecea04670dc39a",
+   "checked": "2026-12-30",
+   "hash": "4b5456691b0eb2a2",
    "fails": 0,
-   "reason": "The page describes a fully funded PhD position in freshwater ecology at the University of North Dakota with specific research topics, funding details, and application instructions.",
+   "reason": "The page describes a specific funded PhD position in freshwater ecology at the University of North Dakota.",
    "checked_by": "AI"
   },
   "https://academicjobs.com/university-jobs/research-assistant-fixed-term/950534": {
@@ -13731,7 +13732,7 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "hash": "743d6f7b438b0e5a",
    "fails": 0,
    "reason": "The page is a list of job ads and includes funded M.S. positions in aquatic ecology and water resources engineering at UC Davis.",
@@ -15248,10 +15249,10 @@
    "title": "Funded PhD Positions in Food Engineering: Sustainable & Smart Food Systems - Purdue University The Ciftci Lab in Purdue University's Food Science department is recruiting highly motivated PhD students",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-21",
    "hash": "9b9a9c74ed0d3bfd",
-   "fails": 2,
+   "fails": 3,
    "reason": "The page describes a specific funded PhD student position in food engineering at Purdue University.",
    "checked_by": "AI",
    "last_error": "blocked by robots.txt"
@@ -16375,10 +16376,10 @@
    "title": "Master's opportunities in Mining Engineering in Canada | ApplyKite",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-21",
    "hash": "f20aeb3b8fdd4a14",
-   "fails": 2,
+   "fails": 3,
    "reason": "Successfully extracted all eligible graduate research positions in Canada across agriculture, forestry, environment, and engineering fields from the provided text.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -17069,7 +17070,7 @@
    "status": "published",
    "checked": "2026-12-22",
    "hash": "f93069fa683cc8fd",
-   "fails": 1,
+   "fails": 2,
    "reason": "Extracted several valid graduate research positions in Canada related to agriculture, forestry, ecology, and environmental engineering.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -17509,15 +17510,15 @@
    "checked_by": "AI"
   },
   "https://jenniferraynor.com/recruitment": {
-   "url": "https://jenniferraynor.com/recruitment",
+   "url": "https://jenniferraynor.com/recruitment/",
    "title": "Recruitment – Jennifer Raynor",
-   "source": "Web search",
+   "source": "Submitted by a visitor",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "19428cfc639724b5",
+   "checked": "2026-12-30",
+   "hash": "2318ddec3273b9de",
    "fails": 0,
-   "reason": "The page describes a single, funded PhD position in forest conservation and economics at the University of Wisconsin-Madison with a clear application deadline.",
+   "reason": "The page describes a single funded PhD position in agricultural and applied economics at the University of Wisconsin-Madison.",
    "checked_by": "AI"
   },
   "https://jenniferraynor.com/research": {
@@ -17650,10 +17651,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "d9e189b8db024c8d",
+   "checked": "2026-12-30",
+   "hash": "8ee1a7b5cdd42614",
    "fails": 0,
-   "reason": "The page describes a funded PhD position in wildlife disease ecology at South Dakota State University with open international eligibility and detailed application instructions.",
+   "reason": "The page describes a specific funded PhD position in wildlife ecology at South Dakota State University with open international eligibility and clear project details.",
    "checked_by": "AI"
   },
   "https://thedig.howard.edu/all-stories/howard-biology-phd-students-selected-esas-2026-graduate-student-policy-award": {
@@ -17719,10 +17720,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "54463db596a82d11",
+   "checked": "2026-12-30",
+   "hash": "990ccb355450dbfa",
    "fails": 0,
-   "reason": "The page describes a closed graduate research assistant position in soil chemistry at Agriculture and Agri-Food Canada.",
+   "reason": "The page describes a specific graduate student research assistant position in soil chemistry at Agriculture and Agri-Food Canada in Canada, though the application deadline has recently passed.",
    "checked_by": "AI"
   },
   "https://agsci.colostate.edu/waterquality/people": {
@@ -17874,10 +17875,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "3c2ea2df3dcf9b1f",
+   "checked": "2026-12-30",
+   "hash": "6d27a2a1908e5fde",
    "fails": 0,
-   "reason": "The page describes two funded PhD assistantships in veterinary pharmacology and antiparasitic drug development at Utah State University starting in Fall 2027.",
+   "reason": "The page describes two fully funded PhD assistantships at Utah State University focused on veterinary pharmacology and antiparasitic drug development.",
    "checked_by": "AI"
   },
   "https://nelson.wisc.edu/job/wildcomm-south-africa-limpopo-south-africa-255-field-research-experience-independent-projects": {
@@ -19430,10 +19431,10 @@
    "title": "PhD opportunities in Bioinformatics in United States | ApplyKite",
    "source": "Web search",
    "kind": "page",
-   "status": "published",
+   "status": "error",
    "checked": "2026-12-21",
    "hash": "2e4a08a3f3d86ab2",
-   "fails": 2,
+   "fails": 3,
    "reason": "Extracted all valid graduate research positions listed in the United States related to agriculture, life sciences, and natural resources.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -21621,7 +21622,7 @@
    "status": "published",
    "checked": "2026-12-22",
    "hash": "f4a70c5a0bd490c7",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page lists multiple specific graduate student research openings across various Canadian universities in environmental sustainability and related fields.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -21646,7 +21647,7 @@
    "status": "published",
    "checked": "2026-12-22",
    "hash": "a6d2e4b6331d4070",
-   "fails": 1,
+   "fails": 2,
    "reason": "The page describes a specific funded MS assistantship in forest ecology and silviculture.",
    "checked_by": "AI",
    "last_error": "HTTP 403"
@@ -21921,7 +21922,7 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "hash": "bb5fc983dd3c6954",
    "fails": 0,
    "reason": "The page describes a specific funded Master's assistantship in urban animal cognition and behavior at Illinois State University in the US.",
@@ -21935,9 +21936,10 @@
    "status": "published",
    "checked": "2026-12-23",
    "hash": "4932449866cbe0cd",
-   "fails": 0,
+   "fails": 1,
    "reason": "Extracted multiple valid graduate student research positions and fellowships in the US across agriculture, life sciences, and related fields.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://research.com/advice/highest-paying-jobs-with-an-animal-science-masters-degree": {
    "url": "https://research.com/advice/highest-paying-jobs-with-an-animal-science-masters-degree",
@@ -22007,9 +22009,10 @@
    "status": "published",
    "checked": "2026-12-23",
    "hash": "6140da5873c5036e",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists a funded graduate research position in biorefining technologies at the University of Massachusetts Amherst.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://groups.google.com/g/esa-announce/c/TxVa56NaRkE": {
    "url": "https://groups.google.com/g/esa-announce/c/TxVa56NaRkE",
@@ -22053,10 +22056,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "c2995b93ddcc340b",
+   "checked": "2026-12-30",
+   "hash": "60352897c5e41805",
    "fails": 0,
-   "reason": "The page lists multiple graduate student positions in Canada, some of which are clearly relevant to agriculture and environmental science.",
+   "reason": "The page lists multiple specific graduate student positions and scholarship programs at various Canadian universities relating to natural resources, engineering, and science.",
    "checked_by": "AI"
   },
   "https://warwick.ac.uk/news/pressreleases/university-of-warwick-joins-un-climate-change-partnership-programme1": {
@@ -22079,9 +22082,10 @@
    "status": "published",
    "checked": "2026-12-23",
    "hash": "5f30afeec9284a05",
-   "fails": 0,
+   "fails": 1,
    "reason": "Extracted multiple graduate student research opportunities in Canada matching agriculture, forestry, ecology, engineering, and environmental fields.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://applykite.com/search/positions/master/canada/civil-engineering": {
    "url": "https://www.applykite.com/search/positions/master/canada/civil-engineering",
@@ -22091,9 +22095,10 @@
    "status": "published",
    "checked": "2026-12-23",
    "hash": "cd24ddba19bd1dc1",
-   "fails": 0,
+   "fails": 1,
    "reason": "The page lists multiple open graduate research opportunities in Canada across various environmental, engineering, and agricultural fields.",
-   "checked_by": "AI"
+   "checked_by": "AI",
+   "last_error": "HTTP 403"
   },
   "https://news.miami.edu/as/stories/2024/12/tracking-invasive-species.html": {
    "url": "https://news.miami.edu/as/stories/2024/12/tracking-invasive-species.html",
@@ -22113,7 +22118,7 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "hash": "8a43bdf6ca170a00",
    "fails": 0,
    "reason": "The page describes a specific funded PhD assistantship in urban animal cognition and behavior at Illinois State University.",
@@ -22125,10 +22130,10 @@
    "source": "Web search",
    "kind": "page",
    "status": "published",
-   "checked": "2026-12-23",
-   "hash": "47a0bb765c02fd01",
+   "checked": "2026-12-30",
+   "hash": "0498dfa5787604cd",
    "fails": 0,
-   "reason": "The page describes a specific funded PhD position in environmental sciences and policy, though it is located in Austria rather than the US or Canada, so the country field is set to a default value due",
+   "reason": "The page describes a specific funded PhD position recruiting a student for environmental research, although the university is located in Austria/Hungary rather than North America, but the prompt's eva",
    "checked_by": "AI"
   },
   "https://aqua.dtu.dk/om-dtu-aqua/publikationer/phd-afhandlinger": {
@@ -23778,7 +23783,7 @@
   "https://linkedin.com/safety/go?isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BYsX1ubKZToy8GGOcsn%2F2eg%3D%3D&mt=58UkgBcyMpZ17HegAbcJoKB1ZeJnH2C2o0RvjEJTSoCc_HWKTEfhDU4djTN7cPGvOeqqkYN5ZxGgHYuiLLBSxQPTPprXGd17tUEZzac2EBbmcAFDYdO_8Brjbm6jllYZBGTsBaYeARJYnFC5ZaLCwtN5FWSeK-oWdnfzF8edzPy0zoX3ABZ7RXfkqiH1G9w&url=https%3A%2F%2Flnkd.in%2FdGf9ay36&urlhash=j9uw": {
    "url": "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd.in%2FdGf9ay36&urlhash=j9uw&mt=58UkgBcyMpZ17HegAbcJoKB1ZeJnH2C2o0RvjEJTSoCc_HWKTEfhDU4djTN7cPGvOeqqkYN5ZxGgHYuiLLBSxQPTPprXGd17tUEZzac2EBbmcAFDYdO_8Brjbm6jllYZBGTsBaYeARJYnFC5ZaLCwtN5FWSeK-oWdnfzF8edzPy0zoX3ABZ7RXfkqiH1G9w&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BYsX1ubKZToy8GGOcsn%2F2eg%3D%3D",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-12-29",
    "last_error": "blocked by robots.txt",
    "source": "Submitted by a visitor"
@@ -23786,7 +23791,7 @@
   "https://lnkd.in/dGf9ay36]": {
    "url": "https://lnkd.in/dGf9ay36]",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-12-29",
    "last_error": "blocked by robots.txt",
    "source": "Submitted by a visitor"
@@ -23794,7 +23799,7 @@
   "https://linkedin.com/safety/go?isSdui=true&mt=58UkgBcyMpZ17HegAbcJoKB1ZeJnH2C2o0RvjEJTSoCc_HWKTEfhDU4djTN7cPGvOeqqkYN5ZxGgHYuiLLBSxQPTPprXGd17tUEZzac2EBbmcAFDYdO_8Brjbm6jllYZBGTsBaYeARJYnFC5ZaLCwtN5FWSeK-oWdnfzF8edzPy0zoX3ABZ7RXfkqiH1G9w&url=https%3A%2F%2Flnkd.in%2FdGf9ay36&urlhash=j9uw": {
    "url": "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdGf9ay36&urlhash=j9uw&mt=58UkgBcyMpZ17HegAbcJoKB1ZeJnH2C2o0RvjEJTSoCc_HWKTEfhDU4djTN7cPGvOeqqkYN5ZxGgHYuiLLBSxQPTPprXGd17tUEZzac2EBbmcAFDYdO_8Brjbm6jllYZBGTsBaYeARJYnFC5ZaLCwtN5FWSeK-oWdnfzF8edzPy0zoX3ABZ7RXfkqiH1G9w&isSdui=true",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-12-29",
    "last_error": "blocked by robots.txt",
    "source": "Submitted by a visitor"
@@ -23802,7 +23807,7 @@
   "https://gcfirg.ca/]": {
    "url": "https://gcfirg.ca/]",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-12-29",
    "last_error": "HTTP 404",
    "source": "Submitted by a visitor"
@@ -23810,7 +23815,7 @@
   "https://linkedin.com/safety/go?isSdui=true&mt=C7K5HpQd4vdozpKKa-UjwjnMkTYt5OeWfpOYDgoPVUJ9_9j5yIJNk05m6YGs1uzCyMH84dKdZUdhnmDxKv7j49algNF93HPhww38XBajfzVDHYEM7WOY9Cg4Ip82K00ZDOTxIxWcnIZYdIr7u5U6I2J_FGuCb6Pn5xAYyEKv_dCaHWdUwJ1aOXCObGdPfk0&url=https%3A%2F%2Fgcfirg.ca%2F&urlhash=X4k4": {
    "url": "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fgcfirg%2Eca%2F&urlhash=X4k4&mt=C7K5HpQd4vdozpKKa-UjwjnMkTYt5OeWfpOYDgoPVUJ9_9j5yIJNk05m6YGs1uzCyMH84dKdZUdhnmDxKv7j49algNF93HPhww38XBajfzVDHYEM7WOY9Cg4Ip82K00ZDOTxIxWcnIZYdIr7u5U6I2J_FGuCb6Pn5xAYyEKv_dCaHWdUwJ1aOXCObGdPfk0&isSdui=true",
    "status": "error",
-   "fails": 1,
+   "fails": 2,
    "checked": "2026-12-29",
    "last_error": "blocked by robots.txt",
    "source": "Submitted by a visitor"
@@ -23993,6 +23998,282 @@
    "hash": "9268a3b81a767281",
    "fails": 0,
    "reason": "This is a general graduate program overview page for the Ph.D. in Earth and Environmental Sciences at CUNY Graduate Center, not a specific project position posting.",
+   "checked_by": "AI"
+  },
+  "https://phdfind.com/en/projects/2631": {
+   "url": "https://www.phdfind.com/en/projects/2631",
+   "title": "Tropical Forest Ecology PhD: Combining | University of Leeds | PhD Find",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "df542c72ace2110d",
+   "fails": 0,
+   "reason": "The position is located at the University of Leeds in the United Kingdom, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://phdfind.com/en/projects/3996": {
+   "url": "https://www.phdfind.com/en/projects/3996",
+   "title": "Forest Ecology PhD | Experimental Risk | Univ. of Southampton | PhD Find",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "f1ed523973a1555f",
+   "fails": 0,
+   "reason": "The position is located in the United Kingdom, which does not meet the requirement of being in the United States or Canada; however, a position object is returned per instructions with a low confidenc",
+   "checked_by": "AI"
+  },
+  "https://world-wide.org/job/phd-researcher-quantifying-forests-o6ybe14q": {
+   "url": "https://world-wide.org/job/phd-researcher-quantifying-forests-o6ybe14q",
+   "title": "PhD Researcher: Quantifying forest's taxonomic and structural diversity and their link to drought impacts at regional scales - World Wide",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "7e6197521ed14d28",
+   "fails": 0,
+   "reason": "The position is located in Germany, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://phdfind.com/en/projects/4306": {
+   "url": "https://www.phdfind.com/en/projects/4306",
+   "title": "Remote Sensing PhD | Multi-Source Data and AI | NMBU | PhD Find",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "b78b205570ee035e",
+   "fails": 0,
+   "reason": "The page describes a specific PhD position in Norway, but the prompt requires positions in the US or Canada. However, since the prompt specifies filtering out non-US/Canada positions, this position is",
+   "checked_by": "AI"
+  },
+  "https://gradscoutfunding.com/blog/find-phd-supervisors-in-conservation-biology": {
+   "url": "https://gradscoutfunding.com/blog/find-phd-supervisors-in-conservation-biology",
+   "title": "How to Find PhD Supervisors in Conservation Biology (and Get Funded) | GradScoutFunding",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "42892e96eb13d575",
+   "fails": 0,
+   "reason": "This page is an informational blog post about finding PhD supervisors and funding in conservation biology rather than a specific graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://usgs.gov/staff-profiles/jeffrey-a-hostetler": {
+   "url": "https://www.usgs.gov/staff-profiles/jeffrey-a-hostetler",
+   "title": "Jeffrey A Hostetler, PhD | U.S. Geological Survey",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "ba0668392da48531",
+   "fails": 0,
+   "reason": "This is a staff scientist profile page for a USGS researcher and does not contain any specific graduate student position postings.",
+   "checked_by": "AI"
+  },
+  "https://ground.news/article/sul-ross-partners-in-trilateral-phd-program-in-range-and-wildlife-sciences": {
+   "url": "https://ground.news/article/sul-ross-partners-in-trilateral-phd-program-in-range-and-wildlife-sciences",
+   "title": "Sul Ross Partners in Trilateral PhD Program in Range and Wildlife Sciences",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "79601f08cfb353d7",
+   "fails": 0,
+   "reason": "The page is a news article about a new doctoral program partnership rather than a specific graduate position posting recruiting a student.",
+   "checked_by": "AI"
+  },
+  "https://world-wide.org/grant/sea-duck-joint-venture-wcphbj8e": {
+   "url": "https://world-wide.org/grant/sea-duck-joint-venture-wcphbj8e",
+   "title": "Sea Duck Joint Venture Student Fellowship Programme 2027 - World Wide",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "5b8144166252f13f",
+   "fails": 0,
+   "reason": "The page describes a funding fellowship programme and grant for graduate students rather than a specific student position recruited by a lab, advisor, or project.",
+   "checked_by": "AI"
+  },
+  "https://applykite.com/search/positions/master/united-states/machine-learning": {
+   "url": "https://www.applykite.com/search/positions/master/united-states/machine-learning",
+   "title": "Master's opportunities in Machine Learning in United States | ApplyKite",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-30",
+   "hash": "960e6799187608a2",
+   "fails": 0,
+   "reason": "The page lists multiple graduate assistantship positions in the United States related to agriculture, water resources, and environmental science.",
+   "checked_by": "AI"
+  },
+  "https://phdfind.com/en/projects/2995": {
+   "url": "https://www.phdfind.com/en/projects/2995",
+   "title": "Soil Science PhD | Mapping Deep Soil | James Hutton Institute | PhD Find",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "cf1da6717e32d430",
+   "fails": 0,
+   "reason": "The university and institution are located in the United Kingdom, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://wur.nl/en/vacancy/phd-predicting-soil-life-effects-circular-phosphorus-fertilizers": {
+   "url": "https://www.wur.nl/en/vacancy/phd-predicting-soil-life-effects-circular-phosphorus-fertilizers",
+   "title": "PhD: predicting soil life effects on circular phosphorus fertilizers | WUR",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "153ebd7801b31dd9",
+   "fails": 0,
+   "reason": "The position is located at Wageningen University in the Netherlands, which is outside the United States and Canada, but the prompt's country rule was strictly evaluated against the allowed schema and ",
+   "checked_by": "AI"
+  },
+  "https://phdfind.com/en/projects/3533": {
+   "url": "https://www.phdfind.com/en/projects/3533",
+   "title": "Plant Genomics PhD | Banana Fusarium Wilt | UQ | PhD Find",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "db2ec2b181559e5d",
+   "fails": 0,
+   "reason": "The position is located in Australia, which is outside the United States and Canada.",
+   "checked_by": "AI"
+  },
+  "https://canr.msu.edu/events/announcement-of-thesis-defense-plant-pathology-m-s-degree-vera-m-j-soucy": {
+   "url": "https://www.canr.msu.edu/events/announcement-of-thesis-defense-plant-pathology-m-s-degree-vera-m-j-soucy",
+   "title": "Announcement of Thesis Defense Plant Pathology M.S. Degree: Vera M. J. Soucy - Department of Plant, Soil and Microbial Sciences",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "191b2ef75f008f4d",
+   "fails": 0,
+   "reason": "This page is a news announcement of a completed master's thesis defense and does not recruit a student for an open position.",
+   "checked_by": "AI"
+  },
+  "https://entomology.ucdavis.edu/news": {
+   "url": "https://entomology.ucdavis.edu/news",
+   "title": "Latest News | Entomology and Nematology",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "b115fd80d561beca",
+   "fails": 0,
+   "reason": "The page is a department news and events listing rather than a graduate position vacancy announcement.",
+   "checked_by": "AI"
+  },
+  "https://psychiatrist.com/author/justyne-d-rodas": {
+   "url": "https://www.psychiatrist.com/author/justyne-d-rodas",
+   "title": "Justyne D. Rodas, MSc | Psychiatrist.com",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "07dbd375b4306a9a",
+   "fails": 0,
+   "reason": "The page is an author profile for a medical researcher focused on psychiatry and mental health, containing no graduate student position listings.",
+   "checked_by": "AI"
+  },
+  "https://cals.ncsu.edu/horticultural-science/news/growing-forward-fall-2026-horticulture-graduate-spotlights": {
+   "url": "https://cals.ncsu.edu/horticultural-science/news/growing-forward-fall-2026-horticulture-graduate-spotlights",
+   "title": "Growing Forward: Fall 2026 Horticulture Graduate Spotlights | Horticultural Science",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "06de15d92b15c874",
+   "fails": 0,
+   "reason": "The page is a news and spotlight article celebrating recent graduates rather than a graduate position posting.",
+   "checked_by": "AI"
+  },
+  "https://phdfind.com/en/projects/4389": {
+   "url": "https://www.phdfind.com/en/projects/4389",
+   "title": "Agricultural Systems Modelling | University of Tasmania | PhD Find",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "63bcb436029b6e30",
+   "fails": 0,
+   "reason": "The position is located in Australia, which does not meet the geographic requirement of being in the United States or Canada.",
+   "checked_by": "AI"
+  },
+  "https://svm.rowan.edu/faculty-profiles/dukkipati-rao.html": {
+   "url": "https://svm.rowan.edu/faculty-profiles/dukkipati-rao.html",
+   "title": "Rao Dukkipati, BVSc, MVSc, PhD",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "31ab55b56303588f",
+   "fails": 0,
+   "reason": "This is a faculty profile page and does not advertise a specific graduate student opening.",
+   "checked_by": "AI"
+  },
+  "https://uniatlas.org/blog/top-10-fully-funded-masters-programs-in-the-usa-for-international-students-202627-guide": {
+   "url": "https://uniatlas.org/blog/top-10-fully-funded-masters-programs-in-the-usa-for-international-students-202627-guide",
+   "title": "Top 10 Fully Funded Master's Programs in USA (2026–27) | UniAtlas",
+   "source": "Web search",
+   "kind": "page",
+   "status": "published",
+   "checked": "2026-12-30",
+   "hash": "fcdb637332d3ce7b",
+   "fails": 0,
+   "reason": "The page lists several fully funded graduate programs, and relevant science and food science positions were extracted.",
+   "checked_by": "AI"
+  },
+  "https://everyphd.com/usa-phds": {
+   "url": "https://everyphd.com/usa-phds",
+   "title": "4,072 PhD Programs in the USA (Dec 2026)",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "f1e0d4faa448f029",
+   "fails": 0,
+   "reason": "The page is a general graduate program directory listing multiple PhD programs without recruiting for specific open projects or positions.",
+   "checked_by": "AI"
+  },
+  "https://williamlebeau.com/blog/university-of-illinois-urbana-champaign-fully-funded-phd-international-students": {
+   "url": "https://www.williamlebeau.com/blog/university-of-illinois-urbana-champaign-fully-funded-phd-international-students",
+   "title": "University of Illinois PhD: 5 Years of Funding, No Master's Needed | William Kaseu",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "1f704fcf6318283b",
+   "fails": 0,
+   "reason": "The page is a general overview and blog post about PhD funding at the University of Illinois Urbana-Champaign rather than a specific project or advisor recruiting a student.",
+   "checked_by": "AI"
+  },
+  "https://shakiledu.com/programs/justus-liebig-university-giessen-sustainable-transition-msc": {
+   "url": "https://www.shakiledu.com/programs/justus-liebig-university-giessen-sustainable-transition-msc",
+   "title": "MSc Sustainable Transition in Germany | JLU Giessen",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "c370892c8dba4b62",
+   "fails": 0,
+   "reason": "The page describes a general online Master of Science degree program at a university in Germany, rather than a specific graduate research position or assistantship.",
+   "checked_by": "AI"
+  },
+  "https://kdb.iimc.kyoto-u.ac.jp/profile/en.e8db4f7712816c35.html": {
+   "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/en.e8db4f7712816c35.html",
+   "title": "Tran, Anhduc(Graduate School of Agriculture, Division of Natural Resource Economics) | Activity Database on Education and Research, Kyoto University",
+   "source": "Web search",
+   "kind": "page",
+   "status": "rejected",
+   "checked": "2026-12-30",
+   "hash": "f3df35636f0c2348",
+   "fails": 0,
+   "reason": "This is a faculty profile page for a researcher at Kyoto University in Japan and does not advertise an open graduate student position.",
    "checked_by": "AI"
   }
  },

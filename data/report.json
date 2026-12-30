@@ -1,23 +1,23 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 331,
- "minutes": 2.4,
+ "listings": 325,
+ "minutes": 5.5,
  "stats": {
-  "opened": 50,
-  "unchanged": 15,
-  "ai_checks": 18,
+  "opened": 63,
+  "unchanged": 8,
+  "ai_checks": 36,
   "rule_checks": 0,
-  "published_pages": 4,
-  "rejected_pages": 14,
-  "fetch_errors": 17,
+  "published_pages": 14,
+  "rejected_pages": 22,
+  "fetch_errors": 19,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 121
+   "candidates": 123
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -52,8 +52,9 @@
    "candidates": 0
   },
   "ECOLOG-L (Ecological Society of America list)": {
-   "ok": true,
-   "candidates": 41
+   "ok": false,
+   "candidates": 0,
+   "error": "HTTP 530"
   },
   "EvolDir Graduate Positions": {
    "ok": true,
@@ -128,12 +129,16 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 102,
+   "candidates": 95,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): Agricultural Economics PhD | Precision Technology Sustainabi"
+  "low confidence (0.20): Forest Ecology PhD | Experimental Risk Cues, Deer Behaviour ",
+  "low confidence (0.40): Remote Sensing PhD | Multi-Source Data and AI for Land Resou",
+  "low confidence (0.50): PhD: predicting soil life effects on circular phosphorus fer",
+  "off-topic: PhD and MSc Positions in Particle Physics and Astroparticle ",
+  "low confidence (0.00): Agricultural Systems Modelling and Dairy Sustainability PhD"
  ]
 }
