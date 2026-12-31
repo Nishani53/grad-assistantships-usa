@@ -940,6 +940,17 @@
  "stories": [
   {
    "date": "2026-12-30",
+   "slot": "evening",
+   "kind": "soon",
+   "post_id": "1175260912045087",
+   "positions": [
+    "49cc71b3d558",
+    "57565b489bc2",
+    "76bd9d23367b"
+   ]
+  },
+  {
+   "date": "2026-12-30",
    "slot": "morning",
    "kind": "new",
    "post_id": "1188936117115853",
