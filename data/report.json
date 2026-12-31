@@ -1,23 +1,23 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 325,
- "minutes": 5.5,
+ "listings": 323,
+ "minutes": 4.4,
  "stats": {
-  "opened": 63,
-  "unchanged": 8,
-  "ai_checks": 36,
+  "opened": 70,
+  "unchanged": 13,
+  "ai_checks": 37,
   "rule_checks": 0,
-  "published_pages": 14,
-  "rejected_pages": 22,
-  "fetch_errors": 19,
+  "published_pages": 9,
+  "rejected_pages": 28,
+  "fetch_errors": 20,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 123
+   "candidates": 124
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -52,9 +52,8 @@
    "candidates": 0
   },
   "ECOLOG-L (Ecological Society of America list)": {
-   "ok": false,
-   "candidates": 0,
-   "error": "HTTP 530"
+   "ok": true,
+   "candidates": 41
   },
   "EvolDir Graduate Positions": {
    "ok": true,
@@ -129,16 +128,20 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 95,
+   "candidates": 97,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.20): Forest Ecology PhD | Experimental Risk Cues, Deer Behaviour ",
-  "low confidence (0.40): Remote Sensing PhD | Multi-Source Data and AI for Land Resou",
-  "low confidence (0.50): PhD: predicting soil life effects on circular phosphorus fer",
-  "off-topic: PhD and MSc Positions in Particle Physics and Astroparticle ",
-  "low confidence (0.00): Agricultural Systems Modelling and Dairy Sustainability PhD"
+  "low confidence (0.00): PhD student (m/f/d) | Biodiversity Buffers for Climate Extre",
+  "low confidence (0.50): Optimization of Circular Controlled Environment Agricultural",
+  "low confidence (0.50): Sustainable Protein Fractionation",
+  "low confidence (0.50): How Soil Microbial Composition Shapes Carbon Cycle Feedbacks",
+  "low confidence (0.50): Quantitative Genetics of Infectious Disease Transmission",
+  "low confidence (0.50): Predicting Soil Life Effects on Circular Phosphorus Fertiliz",
+  "low confidence (0.50): Fungal Transformation of Oilseed Press Cakes into Consumer F",
+  "low confidence (0.50): Valorising Agricultural Crop Side Streams into Consumer Food",
+  "off-topic: PhD in Earthquake Engineering"
  ]
 }

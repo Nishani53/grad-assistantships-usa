@@ -93,6 +93,7 @@
   "https://nrsm.umn.edu/",
   "https://oceanpolicy.stanford.edu/team",
   "https://olathe.k-state.edu/research/urban-food/employment/",
+  "https://opendoorhub.com/fully-funded-phd-in-vegetation-remote-sensing-and-ai-starts-fall-2027",
   "https://pathabroad.africa/agriculture-opportunities",
   "https://phdfinder.com/2026/11/29/usa-phd-msc-position-in-turfgrass-science-at-oklahoma-state-university",
   "https://phdhunter.org/opportunities/fully-funded-phd-in-soil-science-2027-entry-19996",
@@ -112,6 +113,7 @@
   "https://warnell.uga.edu/job/field-research-lead-m-s-or-ph-d/",
   "https://warnell.uga.edu/job/geospatial-graduate-assistantships-university-of-calgary/",
   "https://watershed.ucdavis.edu/articles/environment",
+  "https://www.1point3acres.com/home/thread/1200264",
   "https://www.agronomy.k-state.edu/academics/graduate-programs/future-graduate-students/documents/GRA_1002_Kusmec_PhD_Su27.pdf",
   "https://www.agronomy.k-state.edu/academics/graduate-programs/future-graduate-students/graduate-assistantships.html",
   "https://www.applykite.com/en-cn/search/positions/phd/united-states/agriculture",
@@ -131,7 +133,6 @@
   "https://www.applykite.com/search/positions/master/united-states/veterinary-science",
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
-  "https://www.applykite.com/search/positions/phd/canada/environmental-sustainability",
   "https://www.applykite.com/search/positions/phd/united-states/agriculture",
   "https://www.applykite.com/search/positions/phd/united-states/biology",
   "https://www.applykite.com/search/positions/phd/united-states/climate-science",
@@ -159,6 +160,7 @@
   "https://www.egu.eu/jobs/8881/fully-funded-msphd-research-assistantships-in-ai-and-remote-sensing-for-water-resources",
   "https://www.globalsouthopportunities.com/2026/11/01/vegetation",
   "https://www.gvsu.edu/wri",
+  "https://www.inested.com/pub/scholarship/graduate-research-assistantship-in-agricultural-robotics-southern-illi-a21e6bb7d1b8408891fa9ad62336e373",
   "https://www.jobleads.com/us/job/2027-university-of-wyoming-graduate-teaching-assistantship-for-all-graduate-students--laramie--e9e2a8a1cdc956e95d180352deda7e6d1",
   "https://www.joshswaterjobs.com/wp-content/uploads/2026/11/UBC_OldenLab_GradRecruitment2027.pdf",
   "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
@@ -166,7 +168,6 @@
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
   "https://www.owlindex.com/service-explorer/master-explorer/details/71f1ed20-837d-4c4b-b81c-9401387b3434?service_page=2&category-drop=03c1f05f-c731-404c-be80-da12b7090ac8",
   "https://www.owlindex.com/service-explorer/master-explorer/details/90820535-413e-496b-a593-3e4142d0f4b9?service_page=2&category-drop=0cd0dc7f-81b6-40ec-802f-692dbc3e4989",
-  "https://www.owlindex.com/service-explorer/master-explorer/details/a9f662a4-911a-4008-b0f0-ffed3ba6b713?category-drop=100c5cdd-2b04-48cb-a9bc-c069f8604c79",
   "https://www.owlindex.com/service-explorer/phd-explorer/details/197bcd1c-a0d3-4def-a586-d1dcf0700bc5?service_page=2&category-drop=179003e1-4fcb-4083-a5c0-3d064eb85292",
   "https://www.pedersenfisherieslab.com/join",
   "https://www.plattsburgh.edu/admissions/graduate/aid/assistantships.html",
@@ -178,6 +179,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2026-12-31",
+   "positions": 3,
+   "post_id": "749483168464013_1705197531400275"
+  },
   {
    "date": "2026-12-30",
    "positions": 8,
@@ -360,6 +366,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2026-12-31",
+   "url": "https://www.1point3acres.com/home/thread/1200264",
+   "id": "8ee99722050d",
+   "university": "michigan state university",
+   "field": "Agricultural & Biological Engineering",
+   "scheduled_for": "2027-01-03T14:15:00+00:00",
+   "post_id": "1705197568066938"
+  },
+  {
+   "date": "2026-12-31",
+   "url": "https://www.applykite.com/positions/funded-msc-and-phd-opportunities-in-northern-forest-ecology-freshwater-biogeochemistry-and-environmental-change-m88jaredr0",
+   "id": "14327e02d45b",
+   "university": "trent university",
+   "field": "Forestry & Forest Ecology",
+   "scheduled_for": "2027-01-04T01:00:00+00:00",
+   "post_id": "1705197634733598"
+  },
   {
    "date": "2026-12-30",
    "url": "https://uniatlas.org/blog/top-10-fully-funded-masters-programs-in-the-usa-for-international-students-202627-guide",
@@ -938,6 +962,16 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-31",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "2180900869455951",
+   "positions": [
+    "8ee99722050d",
+    "5b6d0aa2cc5d"
+   ]
+  },
   {
    "date": "2026-12-30",
    "slot": "evening",
