@@ -1,23 +1,23 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
- "listings": 323,
- "minutes": 4.4,
+ "listings": 311,
+ "minutes": 4.5,
  "stats": {
-  "opened": 70,
-  "unchanged": 13,
-  "ai_checks": 37,
+  "opened": 48,
+  "unchanged": 11,
+  "ai_checks": 18,
   "rule_checks": 0,
-  "published_pages": 9,
-  "rejected_pages": 28,
-  "fetch_errors": 20,
+  "published_pages": 8,
+  "rejected_pages": 10,
+  "fetch_errors": 19,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 124
+   "candidates": 122
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -128,20 +128,13 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 97,
+   "candidates": 87,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "low confidence (0.00): PhD student (m/f/d) | Biodiversity Buffers for Climate Extre",
-  "low confidence (0.50): Optimization of Circular Controlled Environment Agricultural",
-  "low confidence (0.50): Sustainable Protein Fractionation",
-  "low confidence (0.50): How Soil Microbial Composition Shapes Carbon Cycle Feedbacks",
-  "low confidence (0.50): Quantitative Genetics of Infectious Disease Transmission",
-  "low confidence (0.50): Predicting Soil Life Effects on Circular Phosphorus Fertiliz",
-  "low confidence (0.50): Fungal Transformation of Oilseed Press Cakes into Consumer F",
-  "low confidence (0.50): Valorising Agricultural Crop Side Streams into Consumer Food",
-  "off-topic: PhD in Earthquake Engineering"
+  "off-topic: Microfluidic Biosensors for Real-Time Monitoring of Blood Co",
+  "low confidence (0.20): Island Ecology PhD | Invasive Species, Ecological Connectivi"
  ]
 }
