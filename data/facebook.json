@@ -25,11 +25,13 @@
   "https://eeb.uconn.edu/2026/11/19/two-phd-positions-antarctic-snow-biogeochemistry-cryosphere-remote-sensing-cu-boulder/",
   "https://eeb.uconn.edu/2026/12/04/ms-student-position-in-the-ecology-and-evolution-of-thermal-seasonal-physiology/",
   "https://entomology.umn.edu/people/jacob-simon",
+  "https://eventsmarkaz.com/study-in-canada-2027",
   "https://ffgs.ifas.ufl.edu/jobs/Assistantship-Student",
   "https://findajob.agu.org/jobs/phd/north-america",
   "https://findajob.agu.org/jobs/student-graduate/north-america",
   "https://fireecology.org/jobs-posts/category/Utah",
   "https://freshscholarship.com/gund-phd-research-assistantships-2027",
+  "https://globaldeskspot.com",
   "https://iafss.org/2026/11/phd-position-experiments-for-data-driven-fire-simulation-nyu-ignyte-lab",
   "https://interninsider.me/internships/agriculture-and-agri-food-canada-agriculture-et-agroalimentaire-canada/msc-student-nitrogen-budgeting-in-perennial-cropping-systems-8bce20c1-4539-48ae-87aa-a347e8ddd5bf",
   "https://interninsider.me/internships/the-university-of-georgia/graduate-research-assistant-huang-7df7e3b5-596a-4d7d-9ab9-209606c82eab",
@@ -127,6 +129,7 @@
   "https://www.applykite.com/search/positions/master/canada/ecology",
   "https://www.applykite.com/search/positions/master/canada/environmental-science",
   "https://www.applykite.com/search/positions/master/canada/geology",
+  "https://www.applykite.com/search/positions/master/canada/international-relations",
   "https://www.applykite.com/search/positions/master/united-states/ecology",
   "https://www.applykite.com/search/positions/master/united-states/hydrology",
   "https://www.applykite.com/search/positions/master/united-states/machine-learning",
@@ -134,12 +137,12 @@
   "https://www.applykite.com/search/positions/phd/canada/agriculture",
   "https://www.applykite.com/search/positions/phd/canada/ecology",
   "https://www.applykite.com/search/positions/phd/united-states/agriculture",
-  "https://www.applykite.com/search/positions/phd/united-states/biology",
   "https://www.applykite.com/search/positions/phd/united-states/climate-science",
   "https://www.applykite.com/search/positions/phd/united-states/economics",
   "https://www.applykite.com/search/positions/phd/united-states/neuroscience",
   "https://www.applykite.com/search/positions/phd/united-states/plant-biology",
   "https://www.applykite.com/search/positions/phd/united-states/political-science",
+  "https://www.carleton.edu/biology/biology-opportunities",
   "https://www.ceu.edu/news/2026-12/special-call-phd-position-relational-baltic-seascapes-project",
   "https://www.clemson.edu/cafls/plant-environmental-sciences/students/assistantships.html",
   "https://www.conservation-careers.com/es/job/ph-d-graduate-research-assistantship-rangeland-ecology-cows-and-creeks-2",
@@ -160,7 +163,7 @@
   "https://www.globalsouthopportunities.com/2026/11/01/vegetation",
   "https://www.gvsu.edu/wri",
   "https://www.inested.com/pub/scholarship/graduate-research-assistantship-in-agricultural-robotics-southern-illi-a21e6bb7d1b8408891fa9ad62336e373",
-  "https://www.jobleads.com/us/job/2027-university-of-wyoming-graduate-teaching-assistantship-for-all-graduate-students--laramie--e9e2a8a1cdc956e95d180352deda7e6d1",
+  "https://www.jobleads.com/us/job/2027-suny-esf-phd-research-assistantship-in-the-usa-30-900-stipend--city-of-syracuse--e78ec785bd79126a42f1c2ecc7d7e7f93",
   "https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fgo.ncsu.edu%2Fgeospatialphd&urlhash=LGpt&mt=IjkqZdyZ3W7RAYcFxbvFyDeJvmPSR3C6dC5ZrFKvmCPRckg923B7eA86xqkRKnxf8j2b5nZ4ofz_5ZBVb9ki9B10tY3FwRei3hWKN3rqMQuzL6MLQN54ePmB0-yu1SI-mBo44YzIOvhYls37QRVeWkA5TgvRhnCRtZKVisxO-hg07VoaMHVPUA&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bbn6Ch3JvTfOqHfI055cj5A%3D%3D",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01456.html",
   "https://www.mail-archive.com/ecolog-l@community.esa.org/msg01506.html",
@@ -176,6 +179,11 @@
   "mailto:gail.chmura@mcgill.ca"
  ],
  "history": [
+  {
+   "date": "2027-01-02",
+   "positions": 10,
+   "post_id": "749483168464013_1707435344509827"
+  },
   {
    "date": "2027-01-01",
    "positions": 7,
@@ -368,6 +376,24 @@
   }
  ],
  "spotlight": [
+  {
+   "date": "2027-01-02",
+   "url": "https://eventsmarkaz.com/study-in-canada-2027",
+   "id": "7e584315cadd",
+   "university": "university of guelph",
+   "field": "Plant Science, Breeding & Genetics",
+   "scheduled_for": "2027-01-05T14:15:00+00:00",
+   "post_id": "1707435407843154"
+  },
+  {
+   "date": "2027-01-02",
+   "url": "https://www.jobleads.com/us/job/2027-suny-esf-phd-research-assistantship-in-the-usa-30-900-stipend--city-of-syracuse--e78ec785bd79126a42f1c2ecc7d7e7f93",
+   "id": "5603029dbedc",
+   "university": "suny college of environmental science and forestry",
+   "field": "Forestry & Forest Ecology",
+   "scheduled_for": "2027-01-06T01:00:00+00:00",
+   "post_id": "1707435457843149"
+  },
   {
    "date": "2027-01-01",
    "url": "https://propakistani.pk/edunation/guides/how-to-study-in-the-us-with-the-graduate-assistantship-in-freshwater-ecology-masters-2027",
@@ -982,6 +1008,17 @@
   }
  ],
  "stories": [
+  {
+   "date": "2027-01-02",
+   "slot": "morning",
+   "kind": "new",
+   "post_id": "1865583318100108",
+   "positions": [
+    "7e584315cadd",
+    "5603029dbedc",
+    "f6377acb4210"
+   ]
+  },
   {
    "date": "2027-01-01",
    "slot": "evening",

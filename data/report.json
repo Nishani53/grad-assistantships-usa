@@ -1,23 +1,23 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "checker": "AI",
  "model": "gemini-3.5-flash-lite",
  "listings": 311,
- "minutes": 4.5,
+ "minutes": 5.9,
  "stats": {
-  "opened": 48,
-  "unchanged": 11,
-  "ai_checks": 18,
+  "opened": 59,
+  "unchanged": 13,
+  "ai_checks": 31,
   "rule_checks": 0,
-  "published_pages": 8,
-  "rejected_pages": 10,
-  "fetch_errors": 19,
+  "published_pages": 14,
+  "rejected_pages": 17,
+  "fetch_errors": 15,
   "carried_over": 0
  },
  "sources": {
   "Texas A&M Natural Resources Job Board": {
    "ok": true,
-   "candidates": 122
+   "candidates": 120
   },
   "UGA Warnell Job Board": {
    "ok": true,
@@ -128,13 +128,12 @@
   },
   "Web search (Tavily)": {
    "ok": true,
-   "candidates": 87,
+   "candidates": 112,
    "searches": 30
   }
  },
  "pending": 0,
  "sample_drops": [
-  "off-topic: Microfluidic Biosensors for Real-Time Monitoring of Blood Co",
-  "low confidence (0.20): Island Ecology PhD | Invasive Species, Ecological Connectivi"
+  "off-topic: MSc or PhD opportunity in the Beyond Tokenism research progr"
  ]
 }
