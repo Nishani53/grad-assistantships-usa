@@ -72,8 +72,9 @@ def _rings(d: ImageDraw.ImageDraw, cx: int, cy: int, rmax: int, seed: int, color
         d.line(pts, fill=color, width=3, joint="curve")
 
 
-def share_picture(x: dict) -> bytes:
-    """Draw the preview picture for one position (PNG bytes). No dates that change daily, so the file stays put."""
+def share_picture(x: dict, follow: bool = False) -> bytes:
+    """Draw the preview picture for one position (PNG bytes). No dates that change daily, so the file stays put.
+    follow=True adds the small "follow" label, for the picture posted on the Facebook page."""
     im = _meadow_background()
     d = ImageDraw.Draw(im)
     _rings(d, OG_W - 60, OG_H // 2 + 20, 400, seed=int(x["id"][:6], 16), color="#e9d8c2")
@@ -117,18 +118,29 @@ def share_picture(x: dict) -> bytes:
         chips.append((present.deadline_info(x, date.today())["label"], "#fde6d9", "#9b3d12"))
     head, _ = present.funding_message(x)
     if x.get("stipend") or x.get("funding_status") in ("Funded", "Partially funded"):
-        chips.append((head if len(head) <= 42 else "Funded", "#ffffff", FOREST))
+        pay = f"Stipend: {x['stipend']}" if x.get("stipend") else ""
+        short = next((t for t in (head, pay, x.get("stipend") or "") if t and len(t) <= 42), "Funded")
+        chips.append((short, "#ffffff", FOREST))
     if x.get("international") == "Open to international applicants":
         chips.append(("International students can apply", "#ffffff", FOREST))
     cx, cy, cf = pad, OG_H - 118, fbimage.sans(23, 800)
     for text, bg, fg in chips:
         w = d.textlength(text, font=cf) + 36
+        if cx + w > OG_W - pad and text.startswith("International"):
+            text = "International OK"      # a long stipend leaves less room
+            w = d.textlength(text, font=cf) + 36
         if cx + w > OG_W - pad:
             break
         d.rounded_rectangle([cx, cy, cx + w, cy + 46], radius=12, fill=bg)
         d.text((cx + 18, cy + 9), text, font=cf, fill=fg)
         cx += w + 12
     d.text((pad, OG_H - 50), SITE.replace("https://", "").rstrip("/"), font=fbimage.sans(21, 400), fill="#8a7a69")
+    if follow:
+        from .tags import FOLLOW_SHORT
+        ff = fbimage.sans(24, 800)
+        w = d.textlength(FOLLOW_SHORT, font=ff) + 44
+        d.rounded_rectangle([OG_W - pad - w, OG_H - 64, OG_W - pad, OG_H - 18], radius=23, fill=TERRA)
+        d.text((OG_W - pad - w + 22, OG_H - 56), FOLLOW_SHORT, font=ff, fill="#ffffff")
 
     buf = io.BytesIO()
     im.quantize(colors=96, method=Image.Quantize.MEDIANCUT).save(buf, "PNG", optimize=True)

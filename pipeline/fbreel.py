@@ -109,11 +109,12 @@ def choose(listings: list[dict], record: dict, today: date) -> tuple[str, list[d
 
 def caption(kind: str, picks: list[dict], count: int, n_open: int, today: date, site: str = "ag") -> str:
     from .facebook import hashtags, nice_date
+    from .tags import FOLLOW_TEXT
     what, url = "MS & PhD positions", SITE_URL
     if site == "eng":
-        from .fbeng import FIELD
+        from .tags import many
         what, url = "MS & PhD engineering positions", ENG_URL
-        tags = " ".join(["#Engineering", "#GradSchool", "#PhD"] + [FIELD[x["field"]][1] for x in picks if x.get("field") in FIELD])
+        tags = many(picks, "#Engineering")
     else:
         tags = hashtags(picks)
     if kind == "new":
@@ -127,7 +128,7 @@ def caption(kind: str, picks: list[dict], count: int, n_open: int, today: date, 
         lines.append(f"{i}. {x.get('title', '').strip()} ({where}), {when}")
     return "\n\n".join([head, "\n".join(lines),
                         f"All positions, free, with apply links:\n{url}",
-                        "Know someone applying to grad school? Share this reel with them.",
+                        "Know someone applying to grad school? Share this reel with them.\n" + FOLLOW_TEXT,
                         tags])
 
 

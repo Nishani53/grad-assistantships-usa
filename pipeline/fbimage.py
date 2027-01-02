@@ -8,6 +8,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+from .tags import FOLLOW
+
 FONTS = Path(__file__).resolve().parent.parent / "assets" / "fonts"
 W, H = 1080, 1350
 PAD = 84
@@ -146,8 +148,8 @@ def make_image(featured: list[dict], count: int, total_open: int, today: date, f
 
     # footer
     d.rectangle([0, H - 140, W, H], fill=GOLD)
-    d.text((PAD, H - 116), f"Browse all {total_open} open positions", font=serif(40), fill=SPRUCE_DEEP)
-    d.text((PAD, H - 62), "nareshkhanal.com.np/grad-assistantships-usa", font=sans(28, 600), fill=SPRUCE_DEEP)
+    d.text((PAD, H - 116), FOLLOW, font=serif(40), fill=SPRUCE_DEEP)
+    d.text((PAD, H - 62), f"{total_open} open now: nareshkhanal.com.np/grad-assistantships-usa", font=sans(28, 600), fill=SPRUCE_DEEP)
 
     out.parent.mkdir(parents=True, exist_ok=True)
     im.save(out, "PNG", optimize=True)

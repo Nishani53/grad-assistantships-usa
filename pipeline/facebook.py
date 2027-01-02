@@ -134,12 +134,8 @@ def summary_line(new: list[dict]) -> str:
 
 
 def hashtags(new: list[dict]) -> str:
-    seen = []
-    for x in new:
-        t = FIELD_TAG.get(x.get("field", ""))
-        if t and t not in seen:
-            seen.append(t)
-    return " ".join(["#GradSchool", "#Assistantship", "#PhD"] + seen[:5])
+    from .tags import many
+    return many(new)
 
 
 def featured(new: list[dict]) -> list[dict]:
@@ -171,7 +167,8 @@ def compose(new: list[dict], total_open: int, first: bool = False, today: date |
         parts.append(f"➕ {n - MAX_ITEMS} more on the website.")
     parts.append(f"👉 Full details and apply links, plus all {total_open} open positions you can filter "
                  f"by field, state and degree:\n{SITE_URL}")
-    parts.append("🔁 Know someone applying to grad school? Tag them or share this post.")
+    from .tags import FOLLOW_TEXT
+    parts.append("🔁 Know someone applying to grad school? Tag them or share this post.\n" + FOLLOW_TEXT)
     parts.append(hashtags(new))
     return "\n\n".join(parts)
 

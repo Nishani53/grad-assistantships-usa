@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-from . import present
+from . import present, tags
 from .fbspotlight import _usable, score
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,17 +32,14 @@ GRAPH = "https://graph.facebook.com/" + os.environ.get("FB_GRAPH_VERSION", "v26.
 
 SITES = {
     "ag": {"badge": "🌲 FORESTRY · AGRICULTURE · NATURAL RESOURCES",
-           "url": "https://nareshkhanal.com.np/grad-assistantships-usa/", "local": ROOT / "data" / "listings.json",
-           "tags": "#forestry #agriculture #ecology #wildlife #naturalresources"},
+           "url": "https://nareshkhanal.com.np/grad-assistantships-usa/", "local": ROOT / "data" / "listings.json"},
     "eng": {"badge": "⚙️ ENGINEERING",
-            "url": "https://nareshkhanal.com.np/engineering-assistantships-usa/", "local": None,
-            "tags": "#engineering #engineeringstudent #STEM #research"},
+            "url": "https://nareshkhanal.com.np/engineering-assistantships-usa/", "local": None},
 }
 ORDER = ["ag", "eng"]          # the day's feed posts, in this order
 MAX_AGE_DAYS = 21              # feed posts show positions found in the last 3 weeks
 STORY_REPEAT_DAYS = 7          # a position shown in a story is not shown again for a week
 REEL_MAX_AGE_DAYS = 3          # Facebook reels newer than this are shared to Instagram
-COMMON_TAGS = "#gradschool #phd #phdlife #masters #assistantship #fundedphd #studyinusa #internationalstudents"
 
 
 def today_et() -> date:
@@ -109,8 +106,8 @@ def caption(kind: str, x: dict, today: date) -> str:
     if s:
         lines += ["", s if len(s) <= 400 else s[:397].rsplit(" ", 1)[0] + "…"]
     lines += ["", f"🔗 How to apply: link in bio → search \"{(x.get('university') or '').strip()}\"",
-              "💾 Save this post and share it with a friend who's applying!", "",
-              f"{COMMON_TAGS} {SITES[kind]['tags']}"]
+              "💾 Save this post and share it with a friend who's applying!",
+              tags.FOLLOW_TEXT_IG, "", tags.instagram_one(x, kind == "eng")]
     return "\n".join(lines)[:2150]
 
 
@@ -245,7 +242,8 @@ def reels(record: dict, today: date, ig: str, token: str, preview: bool) -> bool
         src = _check(requests.get(f"{GRAPH}/{vid}", params={"fields": "source,description", "access_token": token},
                                   timeout=30), "reel link")
         text = (src.get("description") or "").split("http")[0].strip()
-        text = (text + "\n\n🔗 Full details: link in bio\n\n" + COMMON_TAGS + " " + SITES[r.get("site") or "ag"]["tags"]).strip()
+        text = (text + "\n\n🔗 Full details: link in bio\n" + tags.FOLLOW_TEXT_IG + "\n\n"
+                + tags.instagram_reel(r.get("site") or "ag")).strip()
         mid = publish(ig, token, {"media_type": "REELS", "video_url": src["source"], "caption": text[:2150],
                                   "share_to_feed": "true"}, wait=600)
         record.setdefault("reels", []).insert(0, vid)

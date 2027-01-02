@@ -24,6 +24,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw
 
+from .tags import FOLLOW, FOLLOW_TEXT, many
 from .facebook import GRAPH, flag, load, nice_date, short_degree
 from .fbimage import GOLD, GOLD_WASH, H, INK, INK_SOFT, LICHEN, PAPER, W, nice_deadline, sans, serif, wrap
 from .fbspotlight import MIN_LEAD, _usable, score, send
@@ -105,9 +106,8 @@ def compose(picks: list[dict], total: int, day: date) -> str:
         lines.append(when + (" · 💰 Funded" if x.get("funding_status") == "Funded" else ""))
         parts.append("\n".join(lines))
     parts.append(f"👉 Details and apply links, plus all {total} open engineering positions:\n{SITE_URL}")
-    parts.append("🔁 Know an engineer applying to grad school? Tag them or share this post.")
-    tags = [FIELD[x["field"]][1] for x in picks if x.get("field") in FIELD]
-    parts.append(" ".join(["#Engineering", "#GradSchool", "#PhD"] + tags))
+    parts.append("🔁 Know an engineer applying to grad school? Tag them or share this post.\n" + FOLLOW_TEXT)
+    parts.append(many(picks, "#Engineering"))
     return "\n\n".join(parts)
 
 
@@ -139,8 +139,8 @@ def picture(picks: list[dict], total: int, day: date) -> bytes:
         d.text((PAD + 28, y + ch - 44), wrap(d, where, sans(23, 400), x1 - PAD - 56, 1)[0], font=sans(23, 400), fill=INK_SOFT)
         y += ch + gap
     d.rectangle([0, H - 140, W, H], fill=GOLD)
-    d.text((PAD, H - 116), f"Browse all {total} engineering positions", font=serif(38), fill=t["bg"])
-    d.text((PAD, H - 62), t["site"], font=sans(28, 600), fill=t["bg"])
+    d.text((PAD, H - 116), FOLLOW, font=serif(38), fill=t["bg"])
+    d.text((PAD, H - 62), f"{total} open now: {t['site']}", font=sans(28, 600), fill=t["bg"])
     buf = io.BytesIO()
     im.save(buf, "PNG")
     return buf.getvalue()

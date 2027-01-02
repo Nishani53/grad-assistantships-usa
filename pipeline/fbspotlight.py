@@ -124,7 +124,8 @@ def pick(new: list[dict], today: date, n: int = SPOTLIGHTS_PER_DAY, already: set
 def compose(x: dict, still_open: bool = False, today: date | None = None) -> str:
     """Post text. still_open=True for an older position shown again on a quiet day."""
     today = today or date.today()
-    from .facebook import FIELD_EMOJI, FIELD_TAG, flag, nice_date, short_degree
+    from . import tags
+    from .facebook import FIELD_EMOJI, flag, nice_date, short_degree
     emoji = FIELD_EMOJI.get(x.get("field", ""), "🎓")
     degree = short_degree(x.get("degree"))
     head = f"⏳ Still open: {degree} position" if still_open else f"{emoji} {degree} opening"
@@ -149,13 +150,9 @@ def compose(x: dict, still_open: bool = False, today: date | None = None) -> str
         s = x["summary"].strip()
         parts.append(s if len(s) <= 280 else s[:277].rsplit(" ", 1)[0] + "…")
     parts.append(f"👉 Details and how to apply:\n{SITE_URL}p/{x['id']}/")
-    parts.append("There's still time to apply. Know someone who'd be perfect for this? Tag them below 👇"
-                 if still_open else "Know someone who'd be perfect for this? Tag them below 👇")
-    tags = ["#GradSchool", "#FundedPhD" if degree in ("PhD", "MS or PhD") else "#GradAssistantship"]
-    if FIELD_TAG.get(x.get("field", "")):
-        tags.append(FIELD_TAG[x["field"]])
-    tags.append("#StudyInCanada" if flag(x) == "🇨🇦" else "#StudyInUSA")
-    parts.append(" ".join(tags))
+    ask = "Know someone who'd be perfect for this? Tag them below 👇"
+    parts.append(("There's still time to apply. " if still_open else "") + ask + "\n" + tags.FOLLOW_TEXT)
+    parts.append(tags.one(x))
     return "\n\n".join(parts)
 
 
@@ -177,11 +174,10 @@ def schedule_times(now: datetime, n: int, taken: set[str] | None = None) -> list
 
 
 def picture(x: dict) -> bytes:
-    f = PAGES / x["id"] / "share.png"
-    if f.exists():
-        return f.read_bytes()
+    """The position's picture with the small "follow" label. The website's own share.png has no label,
+    because that one is also shown on WhatsApp, LinkedIn and X."""
     from .pages import share_picture
-    return share_picture(x)
+    return share_picture(x, follow=True)
 
 
 def send(graph: str, page_id: str, token: str, message: str, image: bytes, when: datetime | None) -> str:

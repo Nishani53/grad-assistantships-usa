@@ -7,6 +7,7 @@ from datetime import date
 
 from PIL import Image, ImageDraw
 
+from .tags import FOLLOW
 from . import present
 from .fbimage import GOLD, GOLD_WASH, INK, INK_SOFT, LICHEN, PAPER, H, W, sans, serif, short_degree, wrap
 import random
@@ -116,7 +117,7 @@ def make_card(kind: str, x: dict, today: date) -> bytes:
     # bottom band
     d.rectangle([0, band_top, W, H], fill=GOLD)
     d.text((PAD, band_top + 32), "How to apply: link in bio", font=serif(46), fill=INK)
-    d.text((PAD, band_top + 100), t["site"], font=sans(28, 600), fill=INK)
+    d.text((PAD, band_top + 100), FOLLOW, font=sans(28, 600), fill=INK)
     buf = io.BytesIO()
     im.save(buf, "PNG")
     return buf.getvalue()
