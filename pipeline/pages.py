@@ -25,6 +25,7 @@ from urllib.parse import quote, urlencode
 from PIL import Image, ImageDraw
 
 from . import config, fbimage, mailer, present, store
+from .searchtitle import search_title
 
 PAGES = Path("p")
 SITEMAP = Path("sitemap.xml")
@@ -228,7 +229,7 @@ def page_html(x: dict, pool: list[dict], today: date, closed_on: str = "") -> st
     where = ", ".join(p for p in [x.get("university"), x.get("department")] if p)
     loc = ", ".join(p for p in [present.place(x), x.get("country")] if p)
     desc = (x.get("summary") or f"{degree} position at {x.get('university', '')}.")[:180]
-    title_tag = f"{x['title']} · {x.get('university', '')}"
+    title_tag = search_title(x, "Grad Assistantships USA")      # only what Google shows; the page keeps the position's own name
     share_text = f"{degree} position: {x['title']} ({x.get('university', '')})"
 
     fund_head, fund_more = present.funding_message(x)
@@ -283,7 +284,7 @@ def page_html(x: dict, pool: list[dict], today: date, closed_on: str = "") -> st
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title_tag)} | Grad Assistantships USA</title>
+<title>{esc(title_tag)}</title>
 <meta name="description" content="{esc(desc)}">
 {robots}
 <link rel="canonical" href="{esc(url)}">
